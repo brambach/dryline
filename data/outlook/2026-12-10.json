@@ -1,0 +1,1607 @@
+{
+ "date": "2026-12-10",
+ "trails": [
+  {
+   "trail_id": "mount-tallac",
+   "issued": "2026-12-10",
+   "days": [
+    {
+     "date": "2026-12-10",
+     "status": "snow",
+     "weather": "Mostly Clear",
+     "swe_in": 0.0,
+     "water_in": 0.0
+    },
+    {
+     "date": "2026-12-11",
+     "status": "snow",
+     "weather": "Sunny, 35°F",
+     "swe_in": 10.49,
+     "water_in": 0.57
+    },
+    {
+     "date": "2026-12-12",
+     "status": "snow",
+     "weather": "Sunny, 27°F",
+     "swe_in": 10.49,
+     "water_in": 0.6
+    },
+    {
+     "date": "2026-12-13",
+     "status": "snow",
+     "weather": "Sunny, 43°F",
+     "swe_in": 10.49,
+     "water_in": 0.6
+    },
+    {
+     "date": "2026-12-14",
+     "status": "snow",
+     "weather": "Sunny, 46°F",
+     "swe_in": 10.25,
+     "water_in": 0.6
+    },
+    {
+     "date": "2026-12-15",
+     "status": "snow",
+     "weather": "Sunny, 45°F",
+     "swe_in": 9.85,
+     "water_in": 0.6
+    },
+    {
+     "date": "2026-12-16",
+     "status": "snow",
+     "weather": "Mostly Sunny, 46°F",
+     "swe_in": 9.51,
+     "water_in": 0.6
+    },
+    {
+     "date": "2026-12-17",
+     "status": "snow",
+     "weather": "Slight Chance Light Snow then Mostly Sunny, 40°F",
+     "swe_in": 9.15,
+     "water_in": 0.6
+    }
+   ],
+   "dry_by": null,
+   "wet_from": null,
+   "horizon": "2026-12-17",
+   "sources": [
+    {
+     "kind": "forecast",
+     "statement": "NWS forecast for this trail's gridpoint (8,848 ft), 14 periods.",
+     "source_name": "NWS forecast",
+     "source_url": "https://api.weather.gov/gridpoints/REV/30,80/forecast",
+     "fetched_at": "2026-12-11T06:47:43.179257Z",
+     "quote": "Tonight: Mostly clear, with a low around 27. Southwest wind 40 to 60 mph, with gusts as high as 90 mph.",
+     "observed_at": "2026-12-10T22:00:00-08:00"
+    }
+   ],
+   "basis": "Not enough warm days in the forecast to melt it out.",
+   "why_none": ""
+  },
+  {
+   "trail_id": "eagle-lake-desolation",
+   "issued": "2026-12-10",
+   "days": [
+    {
+     "date": "2026-12-10",
+     "status": "snow",
+     "weather": "Partly Cloudy",
+     "swe_in": 0.0,
+     "water_in": 0.0
+    },
+    {
+     "date": "2026-12-11",
+     "status": "snow",
+     "weather": "Mostly Sunny, 35°F",
+     "swe_in": 2.33,
+     "water_in": 0.35
+    },
+    {
+     "date": "2026-12-12",
+     "status": "snow",
+     "weather": "Sunny, 28°F",
+     "swe_in": 2.27,
+     "water_in": 0.44
+    },
+    {
+     "date": "2026-12-13",
+     "status": "snow",
+     "weather": "Sunny, 42°F",
+     "swe_in": 2.27,
+     "water_in": 0.44
+    },
+    {
+     "date": "2026-12-14",
+     "status": "snow",
+     "weather": "Sunny, 45°F",
+     "swe_in": 1.92,
+     "water_in": 0.6
+    },
+    {
+     "date": "2026-12-15",
+     "status": "snow",
+     "weather": "Sunny, 44°F",
+     "swe_in": 1.45,
+     "water_in": 0.6
+    },
+    {
+     "date": "2026-12-16",
+     "status": "snow",
+     "weather": "Mostly Sunny, 44°F",
+     "swe_in": 1.02,
+     "water_in": 0.49
+    },
+    {
+     "date": "2026-12-17",
+     "status": "snow",
+     "weather": "Slight Chance Light Snow then Mostly Sunny, 39°F",
+     "swe_in": 0.64,
+     "water_in": 0.39
+    }
+   ],
+   "dry_by": null,
+   "wet_from": null,
+   "horizon": "2026-12-17",
+   "sources": [
+    {
+     "kind": "forecast",
+     "statement": "NWS forecast for this trail's gridpoint (7,799 ft), 14 periods.",
+     "source_name": "NWS forecast",
+     "source_url": "https://api.weather.gov/gridpoints/REV/29,82/forecast",
+     "fetched_at": "2026-12-11T06:47:42.517840Z",
+     "quote": "Tonight: Partly cloudy, with a low around 25. Southwest wind 20 to 30 mph, with gusts as high as 50 mph.",
+     "observed_at": "2026-12-10T22:00:00-08:00"
+    }
+   ],
+   "basis": "Not enough warm days in the forecast to melt it out. Faces northwest, so it dries slower.",
+   "why_none": ""
+  },
+  {
+   "trail_id": "rubicon-trail-dl-bliss",
+   "issued": "2026-12-10",
+   "days": [
+    {
+     "date": "2026-12-10",
+     "status": "snow",
+     "weather": "Mostly Clear",
+     "swe_in": 0.0,
+     "water_in": 0.0
+    },
+    {
+     "date": "2026-12-11",
+     "status": "snow",
+     "weather": "Mostly Sunny, 32°F",
+     "swe_in": 4.45,
+     "water_in": 0.33
+    },
+    {
+     "date": "2026-12-12",
+     "status": "snow",
+     "weather": "Sunny, 23°F",
+     "swe_in": 4.45,
+     "water_in": 0.35
+    },
+    {
+     "date": "2026-12-13",
+     "status": "snow",
+     "weather": "Sunny, 39°F",
+     "swe_in": 4.45,
+     "water_in": 0.35
+    },
+    {
+     "date": "2026-12-14",
+     "status": "snow",
+     "weather": "Sunny, 43°F",
+     "swe_in": 4.11,
+     "water_in": 0.6
+    },
+    {
+     "date": "2026-12-15",
+     "status": "snow",
+     "weather": "Sunny, 42°F",
+     "swe_in": 3.58,
+     "water_in": 0.6
+    },
+    {
+     "date": "2026-12-16",
+     "status": "snow",
+     "weather": "Mostly Sunny, 43°F",
+     "swe_in": 3.09,
+     "water_in": 0.48
+    },
+    {
+     "date": "2026-12-17",
+     "status": "snow",
+     "weather": "Slight Chance Light Snow then Mostly Sunny, 37°F",
+     "swe_in": 2.61,
+     "water_in": 0.38
+    }
+   ],
+   "dry_by": null,
+   "wet_from": null,
+   "horizon": "2026-12-17",
+   "sources": [
+    {
+     "kind": "forecast",
+     "statement": "NWS forecast for this trail's gridpoint (6,230 ft), 14 periods.",
+     "source_name": "NWS forecast",
+     "source_url": "https://api.weather.gov/gridpoints/REV/31,84/forecast",
+     "fetched_at": "2026-12-11T06:47:44.048430Z",
+     "quote": "Tonight: Mostly clear, with a low around 25. Southwest wind 25 to 35 mph, with gusts as high as 55 mph.",
+     "observed_at": "2026-12-10T22:00:00-08:00"
+    }
+   ],
+   "basis": "Not enough warm days in the forecast to melt it out.",
+   "why_none": ""
+  },
+  {
+   "trail_id": "cascade-falls",
+   "issued": "2026-12-10",
+   "days": [
+    {
+     "date": "2026-12-10",
+     "status": "snow",
+     "weather": "Mostly Clear",
+     "swe_in": 0.0,
+     "water_in": 0.0
+    },
+    {
+     "date": "2026-12-11",
+     "status": "snow",
+     "weather": "Sunny, 37°F",
+     "swe_in": 1.67,
+     "water_in": 0.6
+    },
+    {
+     "date": "2026-12-12",
+     "status": "snow",
+     "weather": "Sunny, 30°F",
+     "swe_in": 1.45,
+     "water_in": 0.6
+    },
+    {
+     "date": "2026-12-13",
+     "status": "snow",
+     "weather": "Sunny, 43°F",
+     "swe_in": 1.45,
+     "water_in": 0.6
+    },
+    {
+     "date": "2026-12-14",
+     "status": "snow",
+     "weather": "Sunny, 47°F",
+     "swe_in": 0.93,
+     "water_in": 0.6
+    },
+    {
+     "date": "2026-12-15",
+     "status": "muddy",
+     "weather": "Sunny, 46°F",
+     "swe_in": 0.21,
+     "water_in": 0.46
+    },
+    {
+     "date": "2026-12-16",
+     "status": "muddy",
+     "weather": "Mostly Sunny, 46°F",
+     "swe_in": 0.0,
+     "water_in": 0.34
+    },
+    {
+     "date": "2026-12-17",
+     "status": "dry",
+     "weather": "Slight Chance Light Snow then Mostly Sunny, 41°F",
+     "swe_in": 0.0,
+     "water_in": 0.24
+    }
+   ],
+   "dry_by": "2026-12-17",
+   "wet_from": null,
+   "horizon": "2026-12-17",
+   "sources": [
+    {
+     "kind": "forecast",
+     "statement": "NWS forecast for this trail's gridpoint (7,041 ft), 14 periods.",
+     "source_name": "NWS forecast",
+     "source_url": "https://api.weather.gov/gridpoints/REV/30,82/forecast",
+     "fetched_at": "2026-12-11T06:47:43.489995Z",
+     "quote": "Tonight: Mostly clear, with a low around 30. Southwest wind 15 to 25 mph, with gusts as high as 55 mph.",
+     "observed_at": "2026-12-10T22:00:00-08:00"
+    }
+   ],
+   "basis": "Snow up top melts out by our math, then the ground needs a day or two.",
+   "why_none": ""
+  },
+  {
+   "trail_id": "echo-lakes-to-lake-aloha",
+   "issued": "2026-12-10",
+   "days": [
+    {
+     "date": "2026-12-10",
+     "status": "snow",
+     "weather": "Partly Cloudy",
+     "swe_in": 0.0,
+     "water_in": 0.0
+    },
+    {
+     "date": "2026-12-11",
+     "status": "snow",
+     "weather": "Mostly Sunny, 30°F",
+     "swe_in": 7.9,
+     "water_in": 0.37
+    },
+    {
+     "date": "2026-12-12",
+     "status": "snow",
+     "weather": "Sunny, 24°F",
+     "swe_in": 7.9,
+     "water_in": 0.37
+    },
+    {
+     "date": "2026-12-13",
+     "status": "snow",
+     "weather": "Sunny, 39°F",
+     "swe_in": 7.9,
+     "water_in": 0.37
+    },
+    {
+     "date": "2026-12-14",
+     "status": "snow",
+     "weather": "Sunny, 42°F",
+     "swe_in": 7.58,
+     "water_in": 0.6
+    },
+    {
+     "date": "2026-12-15",
+     "status": "snow",
+     "weather": "Sunny, 42°F",
+     "swe_in": 7.06,
+     "water_in": 0.6
+    },
+    {
+     "date": "2026-12-16",
+     "status": "snow",
+     "weather": "Mostly Sunny then Slight Chance Light Snow, 41°F",
+     "swe_in": 6.55,
+     "water_in": 0.6
+    },
+    {
+     "date": "2026-12-17",
+     "status": "snow",
+     "weather": "Slight Chance Light Snow then Mostly Sunny, 36°F",
+     "swe_in": 6.44,
+     "water_in": 0.6
+    }
+   ],
+   "dry_by": null,
+   "wet_from": null,
+   "horizon": "2026-12-17",
+   "sources": [
+    {
+     "kind": "forecast",
+     "statement": "NWS forecast for this trail's gridpoint (8,399 ft), 14 periods.",
+     "source_name": "NWS forecast",
+     "source_url": "https://api.weather.gov/gridpoints/REV/29,78/forecast",
+     "fetched_at": "2026-12-11T06:47:42.264204Z",
+     "quote": "Tonight: Partly cloudy. Low around 23, with temperatures rising to around 25 overnight. Southwest wind 33 to 48 mph, with gusts as high as 72 mph.",
+     "observed_at": "2026-12-10T22:00:00-08:00"
+    }
+   ],
+   "basis": "Not enough warm days in the forecast to melt it out. South-facing, so it dries fast.",
+   "why_none": ""
+  },
+  {
+   "trail_id": "ellis-peak",
+   "issued": "2026-12-10",
+   "days": [
+    {
+     "date": "2026-12-10",
+     "status": "snow",
+     "weather": "Partly Cloudy",
+     "swe_in": 0.0,
+     "water_in": 0.0
+    },
+    {
+     "date": "2026-12-11",
+     "status": "snow",
+     "weather": "Mostly Sunny, 31°F",
+     "swe_in": 8.02,
+     "water_in": 0.31
+    },
+    {
+     "date": "2026-12-12",
+     "status": "snow",
+     "weather": "Sunny, 24°F",
+     "swe_in": 8.02,
+     "water_in": 0.31
+    },
+    {
+     "date": "2026-12-13",
+     "status": "snow",
+     "weather": "Sunny, 38°F",
+     "swe_in": 8.02,
+     "water_in": 0.31
+    },
+    {
+     "date": "2026-12-14",
+     "status": "snow",
+     "weather": "Sunny, 41°F",
+     "swe_in": 7.79,
+     "water_in": 0.6
+    },
+    {
+     "date": "2026-12-15",
+     "status": "snow",
+     "weather": "Sunny, 41°F",
+     "swe_in": 7.41,
+     "water_in": 0.6
+    },
+    {
+     "date": "2026-12-16",
+     "status": "snow",
+     "weather": "Mostly Sunny, 40°F",
+     "swe_in": 7.02,
+     "water_in": 0.6
+    },
+    {
+     "date": "2026-12-17",
+     "status": "snow",
+     "weather": "Slight Chance Light Snow then Mostly Sunny, 35°F",
+     "swe_in": 6.72,
+     "water_in": 0.6
+    }
+   ],
+   "dry_by": null,
+   "wet_from": null,
+   "horizon": "2026-12-17",
+   "sources": [
+    {
+     "kind": "forecast",
+     "statement": "NWS forecast for this trail's gridpoint (8,350 ft), 14 periods.",
+     "source_name": "NWS forecast",
+     "source_url": "https://api.weather.gov/gridpoints/REV/28,88/forecast",
+     "fetched_at": "2026-12-11T06:47:42.057767Z",
+     "quote": "Tonight: Partly cloudy, with a low around 25. Southwest wind 40 to 55 mph, with gusts as high as 85 mph.",
+     "observed_at": "2026-12-10T22:00:00-08:00"
+    }
+   ],
+   "basis": "Not enough warm days in the forecast to melt it out.",
+   "why_none": ""
+  },
+  {
+   "trail_id": "mr-toads-wild-ride",
+   "issued": "2026-12-10",
+   "days": [
+    {
+     "date": "2026-12-10",
+     "status": "snow",
+     "weather": "Mostly Clear",
+     "swe_in": 0.0,
+     "water_in": 0.0
+    },
+    {
+     "date": "2026-12-11",
+     "status": "snow",
+     "weather": "Sunny, 35°F",
+     "swe_in": 10.55,
+     "water_in": 0.44
+    },
+    {
+     "date": "2026-12-12",
+     "status": "snow",
+     "weather": "Sunny, 27°F",
+     "swe_in": 10.55,
+     "water_in": 0.59
+    },
+    {
+     "date": "2026-12-13",
+     "status": "snow",
+     "weather": "Sunny, 43°F",
+     "swe_in": 10.55,
+     "water_in": 0.59
+    },
+    {
+     "date": "2026-12-14",
+     "status": "snow",
+     "weather": "Sunny, 47°F",
+     "swe_in": 10.22,
+     "water_in": 0.6
+    },
+    {
+     "date": "2026-12-15",
+     "status": "snow",
+     "weather": "Sunny, 46°F",
+     "swe_in": 9.7,
+     "water_in": 0.6
+    },
+    {
+     "date": "2026-12-16",
+     "status": "snow",
+     "weather": "Mostly Sunny, 46°F",
+     "swe_in": 9.22,
+     "water_in": 0.6
+    },
+    {
+     "date": "2026-12-17",
+     "status": "snow",
+     "weather": "Slight Chance Light Snow then Mostly Sunny, 40°F",
+     "swe_in": 8.79,
+     "water_in": 0.6
+    }
+   ],
+   "dry_by": null,
+   "wet_from": null,
+   "horizon": "2026-12-17",
+   "sources": [
+    {
+     "kind": "forecast",
+     "statement": "NWS forecast for this trail's gridpoint (9,111 ft), 14 periods.",
+     "source_name": "NWS forecast",
+     "source_url": "https://api.weather.gov/gridpoints/REV/34,75/forecast",
+     "fetched_at": "2026-12-11T06:47:44.367838Z",
+     "quote": "Tonight: Mostly clear, with a low around 22. West wind 35 to 55 mph, with gusts as high as 85 mph.",
+     "observed_at": "2026-12-10T22:00:00-08:00"
+    }
+   ],
+   "basis": "Not enough warm days in the forecast to melt it out.",
+   "why_none": ""
+  },
+  {
+   "trail_id": "corral-trail",
+   "issued": "2026-12-10",
+   "days": [
+    {
+     "date": "2026-12-10",
+     "status": "snow",
+     "weather": "Mostly Clear",
+     "swe_in": 0.0,
+     "water_in": 0.0
+    },
+    {
+     "date": "2026-12-11",
+     "status": "snow",
+     "weather": "Sunny, 37°F",
+     "swe_in": 2.37,
+     "water_in": 0.46
+    },
+    {
+     "date": "2026-12-12",
+     "status": "snow",
+     "weather": "Sunny, 29°F",
+     "swe_in": 2.16,
+     "water_in": 0.6
+    },
+    {
+     "date": "2026-12-13",
+     "status": "snow",
+     "weather": "Sunny, 43°F",
+     "swe_in": 2.16,
+     "water_in": 0.6
+    },
+    {
+     "date": "2026-12-14",
+     "status": "snow",
+     "weather": "Sunny, 47°F",
+     "swe_in": 1.66,
+     "water_in": 0.6
+    },
+    {
+     "date": "2026-12-15",
+     "status": "snow",
+     "weather": "Sunny, 47°F",
+     "swe_in": 0.96,
+     "water_in": 0.6
+    },
+    {
+     "date": "2026-12-16",
+     "status": "muddy",
+     "weather": "Mostly Sunny, 47°F",
+     "swe_in": 0.25,
+     "water_in": 0.45
+    },
+    {
+     "date": "2026-12-17",
+     "status": "muddy",
+     "weather": "Mostly Sunny, 42°F",
+     "swe_in": 0.0,
+     "water_in": 0.33
+    }
+   ],
+   "dry_by": null,
+   "wet_from": null,
+   "horizon": "2026-12-17",
+   "sources": [
+    {
+     "kind": "forecast",
+     "statement": "NWS forecast for this trail's gridpoint (7,930 ft), 14 periods.",
+     "source_name": "NWS forecast",
+     "source_url": "https://api.weather.gov/gridpoints/REV/35,78/forecast",
+     "fetched_at": "2026-12-11T06:47:44.718194Z",
+     "quote": "Tonight: Mostly clear, with a low around 23. Southwest wind 15 to 25 mph, with gusts as high as 40 mph.",
+     "observed_at": "2026-12-10T22:00:00-08:00"
+    }
+   ],
+   "basis": "Not enough warm days in the forecast to melt it out.",
+   "why_none": ""
+  },
+  {
+   "trail_id": "van-sickle-bi-state-park",
+   "issued": "2026-12-10",
+   "days": [
+    {
+     "date": "2026-12-10",
+     "status": "snow",
+     "weather": "Mostly Clear",
+     "swe_in": 0.0,
+     "water_in": 0.0
+    },
+    {
+     "date": "2026-12-11",
+     "status": "snow",
+     "weather": "Sunny, 37°F",
+     "swe_in": 4.07,
+     "water_in": 0.55
+    },
+    {
+     "date": "2026-12-12",
+     "status": "snow",
+     "weather": "Sunny, 28°F",
+     "swe_in": 3.95,
+     "water_in": 0.6
+    },
+    {
+     "date": "2026-12-13",
+     "status": "snow",
+     "weather": "Sunny, 41°F",
+     "swe_in": 3.95,
+     "water_in": 0.6
+    },
+    {
+     "date": "2026-12-14",
+     "status": "snow",
+     "weather": "Sunny, 46°F",
+     "swe_in": 3.67,
+     "water_in": 0.6
+    },
+    {
+     "date": "2026-12-15",
+     "status": "snow",
+     "weather": "Sunny, 45°F",
+     "swe_in": 3.19,
+     "water_in": 0.6
+    },
+    {
+     "date": "2026-12-16",
+     "status": "snow",
+     "weather": "Mostly Sunny, 45°F",
+     "swe_in": 2.76,
+     "water_in": 0.6
+    },
+    {
+     "date": "2026-12-17",
+     "status": "snow",
+     "weather": "Mostly Sunny, 41°F",
+     "swe_in": 2.36,
+     "water_in": 0.6
+    }
+   ],
+   "dry_by": null,
+   "wet_from": null,
+   "horizon": "2026-12-17",
+   "sources": [
+    {
+     "kind": "forecast",
+     "statement": "NWS forecast for this trail's gridpoint (9,203 ft), 14 periods.",
+     "source_name": "NWS forecast",
+     "source_url": "https://api.weather.gov/gridpoints/REV/37,81/forecast",
+     "fetched_at": "2026-12-11T06:47:45.264926Z",
+     "quote": "Tonight: Mostly clear, with a low around 25. Southwest wind 45 to 60 mph, with gusts as high as 95 mph.",
+     "observed_at": "2026-12-10T22:00:00-08:00"
+    }
+   ],
+   "basis": "Not enough warm days in the forecast to melt it out. Faces northwest, so it dries slower.",
+   "why_none": ""
+  },
+  {
+   "trail_id": "mount-rose-summit",
+   "issued": "2026-12-10",
+   "days": [
+    {
+     "date": "2026-12-10",
+     "status": "snow",
+     "weather": "Partly Cloudy",
+     "swe_in": 0.0,
+     "water_in": 0.0
+    },
+    {
+     "date": "2026-12-11",
+     "status": "snow",
+     "weather": "Sunny, 27°F",
+     "swe_in": 10.49,
+     "water_in": 0.13
+    },
+    {
+     "date": "2026-12-12",
+     "status": "snow",
+     "weather": "Sunny, 20°F",
+     "swe_in": 10.49,
+     "water_in": 0.13
+    },
+    {
+     "date": "2026-12-13",
+     "status": "snow",
+     "weather": "Sunny, 32°F",
+     "swe_in": 10.49,
+     "water_in": 0.13
+    },
+    {
+     "date": "2026-12-14",
+     "status": "snow",
+     "weather": "Sunny, 38°F",
+     "swe_in": 10.49,
+     "water_in": 0.13
+    },
+    {
+     "date": "2026-12-15",
+     "status": "snow",
+     "weather": "Sunny, 37°F",
+     "swe_in": 10.38,
+     "water_in": 0.41
+    },
+    {
+     "date": "2026-12-16",
+     "status": "snow",
+     "weather": "Mostly Sunny, 38°F",
+     "swe_in": 10.31,
+     "water_in": 0.6
+    },
+    {
+     "date": "2026-12-17",
+     "status": "snow",
+     "weather": "Mostly Sunny, 33°F",
+     "swe_in": 10.21,
+     "water_in": 0.6
+    }
+   ],
+   "dry_by": null,
+   "wet_from": null,
+   "horizon": "2026-12-17",
+   "sources": [
+    {
+     "kind": "forecast",
+     "statement": "NWS forecast for this trail's gridpoint (9,718 ft), 14 periods.",
+     "source_name": "NWS forecast",
+     "source_url": "https://api.weather.gov/gridpoints/REV/40,99/forecast",
+     "fetched_at": "2026-12-11T06:47:45.717565Z",
+     "quote": "Tonight: Partly cloudy, with a low around 21. West wind 45 to 55 mph, with gusts as high as 85 mph.",
+     "observed_at": "2026-12-10T22:00:00-08:00"
+    }
+   ],
+   "basis": "Not enough warm days in the forecast to melt it out.",
+   "why_none": ""
+  },
+  {
+   "trail_id": "flume-trail",
+   "issued": "2026-12-10",
+   "days": [
+    {
+     "date": "2026-12-10",
+     "status": "snow",
+     "weather": "Partly Cloudy",
+     "swe_in": 0.0,
+     "water_in": 0.0
+    },
+    {
+     "date": "2026-12-11",
+     "status": "snow",
+     "weather": "Mostly Sunny, 37°F",
+     "swe_in": 6.9,
+     "water_in": 0.43
+    },
+    {
+     "date": "2026-12-12",
+     "status": "snow",
+     "weather": "Sunny, 28°F",
+     "swe_in": 6.8,
+     "water_in": 0.6
+    },
+    {
+     "date": "2026-12-13",
+     "status": "snow",
+     "weather": "Sunny, 40°F",
+     "swe_in": 6.8,
+     "water_in": 0.6
+    },
+    {
+     "date": "2026-12-14",
+     "status": "snow",
+     "weather": "Sunny, 45°F",
+     "swe_in": 6.54,
+     "water_in": 0.6
+    },
+    {
+     "date": "2026-12-15",
+     "status": "snow",
+     "weather": "Sunny, 44°F",
+     "swe_in": 6.03,
+     "water_in": 0.6
+    },
+    {
+     "date": "2026-12-16",
+     "status": "snow",
+     "weather": "Mostly Sunny, 45°F",
+     "swe_in": 5.56,
+     "water_in": 0.6
+    },
+    {
+     "date": "2026-12-17",
+     "status": "snow",
+     "weather": "Mostly Sunny, 41°F",
+     "swe_in": 5.1,
+     "water_in": 0.6
+    }
+   ],
+   "dry_by": null,
+   "wet_from": null,
+   "horizon": "2026-12-17",
+   "sources": [
+    {
+     "kind": "forecast",
+     "statement": "NWS forecast for this trail's gridpoint (8,215 ft), 14 periods.",
+     "source_name": "NWS forecast",
+     "source_url": "https://api.weather.gov/gridpoints/REV/39,90/forecast",
+     "fetched_at": "2026-12-11T06:47:45.442497Z",
+     "quote": "Tonight: Partly cloudy, with a low around 25. West wind 30 to 45 mph, with gusts as high as 65 mph.",
+     "observed_at": "2026-12-10T22:00:00-08:00"
+    }
+   ],
+   "basis": "Not enough warm days in the forecast to melt it out.",
+   "why_none": ""
+  },
+  {
+   "trail_id": "marlette-lake",
+   "issued": "2026-12-10",
+   "days": [
+    {
+     "date": "2026-12-10",
+     "status": "snow",
+     "weather": "Partly Cloudy",
+     "swe_in": 0.0,
+     "water_in": 0.0
+    },
+    {
+     "date": "2026-12-11",
+     "status": "snow",
+     "weather": "Mostly Sunny, 36°F",
+     "swe_in": 6.44,
+     "water_in": 0.39
+    },
+    {
+     "date": "2026-12-12",
+     "status": "snow",
+     "weather": "Sunny, 27°F",
+     "swe_in": 6.34,
+     "water_in": 0.58
+    },
+    {
+     "date": "2026-12-13",
+     "status": "snow",
+     "weather": "Sunny, 39°F",
+     "swe_in": 6.34,
+     "water_in": 0.58
+    },
+    {
+     "date": "2026-12-14",
+     "status": "snow",
+     "weather": "Sunny, 44°F",
+     "swe_in": 6.08,
+     "water_in": 0.6
+    },
+    {
+     "date": "2026-12-15",
+     "status": "snow",
+     "weather": "Sunny, 43°F",
+     "swe_in": 5.58,
+     "water_in": 0.6
+    },
+    {
+     "date": "2026-12-16",
+     "status": "snow",
+     "weather": "Mostly Sunny, 44°F",
+     "swe_in": 5.12,
+     "water_in": 0.6
+    },
+    {
+     "date": "2026-12-17",
+     "status": "snow",
+     "weather": "Mostly Sunny, 40°F",
+     "swe_in": 4.66,
+     "water_in": 0.6
+    }
+   ],
+   "dry_by": null,
+   "wet_from": null,
+   "horizon": "2026-12-17",
+   "sources": [
+    {
+     "kind": "forecast",
+     "statement": "NWS forecast for this trail's gridpoint (8,215 ft), 14 periods.",
+     "source_name": "NWS forecast",
+     "source_url": "https://api.weather.gov/gridpoints/REV/39,90/forecast",
+     "fetched_at": "2026-12-11T06:47:45.442497Z",
+     "quote": "Tonight: Partly cloudy, with a low around 25. West wind 30 to 45 mph, with gusts as high as 65 mph.",
+     "observed_at": "2026-12-10T22:00:00-08:00"
+    }
+   ],
+   "basis": "Not enough warm days in the forecast to melt it out.",
+   "why_none": ""
+  },
+  {
+   "trail_id": "page-meadows",
+   "issued": "2026-12-10",
+   "days": [
+    {
+     "date": "2026-12-10",
+     "status": "snow",
+     "weather": "Partly Cloudy",
+     "swe_in": 0.0,
+     "water_in": 0.0
+    },
+    {
+     "date": "2026-12-11",
+     "status": "snow",
+     "weather": "Mostly Sunny, 36°F",
+     "swe_in": 1.5,
+     "water_in": 0.51
+    },
+    {
+     "date": "2026-12-12",
+     "status": "snow",
+     "weather": "Sunny, 29°F",
+     "swe_in": 1.33,
+     "water_in": 0.6
+    },
+    {
+     "date": "2026-12-13",
+     "status": "snow",
+     "weather": "Sunny, 43°F",
+     "swe_in": 1.33,
+     "water_in": 0.6
+    },
+    {
+     "date": "2026-12-14",
+     "status": "snow",
+     "weather": "Sunny, 47°F",
+     "swe_in": 0.71,
+     "water_in": 0.6
+    },
+    {
+     "date": "2026-12-15",
+     "status": "muddy",
+     "weather": "Sunny, 46°F",
+     "swe_in": 0.0,
+     "water_in": 0.44
+    },
+    {
+     "date": "2026-12-16",
+     "status": "muddy",
+     "weather": "Mostly Sunny then Slight Chance Light Snow, 45°F",
+     "swe_in": 0.0,
+     "water_in": 0.3
+    },
+    {
+     "date": "2026-12-17",
+     "status": "dry",
+     "weather": "Slight Chance Light Snow then Mostly Sunny, 40°F",
+     "swe_in": 0.0,
+     "water_in": 0.25
+    }
+   ],
+   "dry_by": "2026-12-17",
+   "wet_from": null,
+   "horizon": "2026-12-17",
+   "sources": [
+    {
+     "kind": "forecast",
+     "statement": "NWS forecast for this trail's gridpoint (6,988 ft), 14 periods.",
+     "source_name": "NWS forecast",
+     "source_url": "https://api.weather.gov/gridpoints/REV/29,92/forecast",
+     "fetched_at": "2026-12-11T06:47:42.764260Z",
+     "quote": "Tonight: Partly cloudy, with a low around 27. Southwest wind 15 to 20 mph, with gusts as high as 55 mph.",
+     "observed_at": "2026-12-10T22:00:00-08:00"
+    }
+   ],
+   "basis": "Snow up top melts out by our math, then the ground needs a day or two. South-facing, so it dries fast.",
+   "why_none": ""
+  },
+  {
+   "trail_id": "five-lakes",
+   "issued": "2026-12-10",
+   "days": [
+    {
+     "date": "2026-12-10",
+     "status": "snow",
+     "weather": "Mostly Cloudy",
+     "swe_in": 0.0,
+     "water_in": 0.0
+    },
+    {
+     "date": "2026-12-11",
+     "status": "snow",
+     "weather": "Widespread Frost, 33°F",
+     "swe_in": 4.99,
+     "water_in": 0.33
+    },
+    {
+     "date": "2026-12-12",
+     "status": "snow",
+     "weather": "Sunny, 27°F",
+     "swe_in": 4.99,
+     "water_in": 0.38
+    },
+    {
+     "date": "2026-12-13",
+     "status": "snow",
+     "weather": "Widespread Frost then Sunny, 41°F",
+     "swe_in": 4.99,
+     "water_in": 0.38
+    },
+    {
+     "date": "2026-12-14",
+     "status": "snow",
+     "weather": "Widespread Frost then Sunny, 45°F",
+     "swe_in": 4.54,
+     "water_in": 0.6
+    },
+    {
+     "date": "2026-12-15",
+     "status": "snow",
+     "weather": "Sunny, 45°F",
+     "swe_in": 3.87,
+     "water_in": 0.6
+    },
+    {
+     "date": "2026-12-16",
+     "status": "snow",
+     "weather": "Mostly Sunny then Slight Chance Light Snow, 43°F",
+     "swe_in": 3.2,
+     "water_in": 0.45
+    },
+    {
+     "date": "2026-12-17",
+     "status": "snow",
+     "weather": "Slight Chance Light Snow then Mostly Sunny, 38°F",
+     "swe_in": 3.06,
+     "water_in": 0.39
+    }
+   ],
+   "dry_by": null,
+   "wet_from": null,
+   "horizon": "2026-12-17",
+   "sources": [
+    {
+     "kind": "forecast",
+     "statement": "NWS forecast for this trail's gridpoint (7,772 ft), 14 periods.",
+     "source_name": "NWS forecast",
+     "source_url": "https://api.weather.gov/gridpoints/STO/89,86/forecast",
+     "fetched_at": "2026-12-11T06:47:46.558315Z",
+     "quote": "Tonight: Mostly cloudy. Low around 26, with temperatures rising to around 29 overnight. West southwest wind 20 to 28 mph, with gusts as high as 59 mph.",
+     "observed_at": "2026-12-10T22:00:00-08:00"
+    }
+   ],
+   "basis": "Not enough warm days in the forecast to melt it out. Faces southeast and gets morning sun.",
+   "why_none": ""
+  },
+  {
+   "trail_id": "castle-peak",
+   "issued": "2026-12-10",
+   "days": [
+    {
+     "date": "2026-12-10",
+     "status": "snow",
+     "weather": "Mostly Cloudy then Slight Chance Light Snow",
+     "swe_in": 0.0,
+     "water_in": 0.0
+    },
+    {
+     "date": "2026-12-11",
+     "status": "snow",
+     "weather": "Widespread Frost, 27°F",
+     "swe_in": 10.48,
+     "water_in": 0.07
+    },
+    {
+     "date": "2026-12-12",
+     "status": "snow",
+     "weather": "Sunny, 23°F",
+     "swe_in": 10.48,
+     "water_in": 0.07
+    },
+    {
+     "date": "2026-12-13",
+     "status": "snow",
+     "weather": "Sunny, 37°F",
+     "swe_in": 10.48,
+     "water_in": 0.07
+    },
+    {
+     "date": "2026-12-14",
+     "status": "snow",
+     "weather": "Widespread Frost then Sunny, 41°F",
+     "swe_in": 10.41,
+     "water_in": 0.3
+    },
+    {
+     "date": "2026-12-15",
+     "status": "snow",
+     "weather": "Sunny, 40°F",
+     "swe_in": 10.14,
+     "water_in": 0.6
+    },
+    {
+     "date": "2026-12-16",
+     "status": "snow",
+     "weather": "Mostly Sunny then Slight Chance Light Snow, 39°F",
+     "swe_in": 9.92,
+     "water_in": 0.6
+    },
+    {
+     "date": "2026-12-17",
+     "status": "snow",
+     "weather": "Slight Chance Light Snow then Mostly Sunny, 34°F",
+     "swe_in": 9.87,
+     "water_in": 0.6
+    }
+   ],
+   "dry_by": null,
+   "wet_from": null,
+   "horizon": "2026-12-17",
+   "sources": [
+    {
+     "kind": "forecast",
+     "statement": "NWS forecast for this trail's gridpoint (7,510 ft), 14 periods.",
+     "source_name": "NWS forecast",
+     "source_url": "https://api.weather.gov/gridpoints/STO/87,95/forecast",
+     "fetched_at": "2026-12-11T06:47:45.993509Z",
+     "quote": "Tonight: A slight chance of snow between 1am and 3am. Mostly cloudy. Low around 24, with temperatures rising to around 26 overnight. West southwest wind 15 to 22 mph, with gusts as high as 48 mph. Chance of precipitation is 20%.",
+     "observed_at": "2026-12-10T22:00:00-08:00"
+    }
+   ],
+   "basis": "Not enough warm days in the forecast to melt it out.",
+   "why_none": ""
+  },
+  {
+   "trail_id": "mount-judah-loop",
+   "issued": "2026-12-10",
+   "days": [
+    {
+     "date": "2026-12-10",
+     "status": "snow",
+     "weather": "Mostly Cloudy then Slight Chance Light Snow",
+     "swe_in": 0.0,
+     "water_in": 0.0
+    },
+    {
+     "date": "2026-12-11",
+     "status": "snow",
+     "weather": "Widespread Frost, 33°F",
+     "swe_in": 5.4,
+     "water_in": 0.13
+    },
+    {
+     "date": "2026-12-12",
+     "status": "snow",
+     "weather": "Sunny, 27°F",
+     "swe_in": 5.4,
+     "water_in": 0.15
+    },
+    {
+     "date": "2026-12-13",
+     "status": "snow",
+     "weather": "Widespread Frost then Sunny, 42°F",
+     "swe_in": 5.4,
+     "water_in": 0.15
+    },
+    {
+     "date": "2026-12-14",
+     "status": "snow",
+     "weather": "Widespread Frost then Sunny, 46°F",
+     "swe_in": 5.09,
+     "water_in": 0.55
+    },
+    {
+     "date": "2026-12-15",
+     "status": "snow",
+     "weather": "Sunny, 44°F",
+     "swe_in": 4.62,
+     "water_in": 0.6
+    },
+    {
+     "date": "2026-12-16",
+     "status": "snow",
+     "weather": "Mostly Sunny then Slight Chance Light Snow, 44°F",
+     "swe_in": 4.23,
+     "water_in": 0.6
+    },
+    {
+     "date": "2026-12-17",
+     "status": "snow",
+     "weather": "Slight Chance Light Snow then Mostly Sunny, 38°F",
+     "swe_in": 4.08,
+     "water_in": 0.6
+    }
+   ],
+   "dry_by": null,
+   "wet_from": null,
+   "horizon": "2026-12-17",
+   "sources": [
+    {
+     "kind": "forecast",
+     "statement": "NWS forecast for this trail's gridpoint (7,316 ft), 14 periods.",
+     "source_name": "NWS forecast",
+     "source_url": "https://api.weather.gov/gridpoints/STO/88,92/forecast",
+     "fetched_at": "2026-12-11T06:47:46.163279Z",
+     "quote": "Tonight: A slight chance of snow between 1am and 3am. Mostly cloudy. Low around 27, with temperatures rising to around 29 overnight. Southwest wind 15 to 22 mph, with gusts as high as 47 mph. Chance of precipitation is 20%.",
+     "observed_at": "2026-12-10T22:00:00-08:00"
+    }
+   ],
+   "basis": "Not enough warm days in the forecast to melt it out. Faces northwest, so it dries slower.",
+   "why_none": ""
+  },
+  {
+   "trail_id": "donner-lake-rim-trail",
+   "issued": "2026-12-10",
+   "days": [
+    {
+     "date": "2026-12-10",
+     "status": "snow",
+     "weather": "Mostly Cloudy then Slight Chance Light Snow",
+     "swe_in": 0.0,
+     "water_in": 0.0
+    },
+    {
+     "date": "2026-12-11",
+     "status": "snow",
+     "weather": "Mostly Sunny, 34°F",
+     "swe_in": 5.54,
+     "water_in": 0.15
+    },
+    {
+     "date": "2026-12-12",
+     "status": "snow",
+     "weather": "Sunny, 29°F",
+     "swe_in": 5.54,
+     "water_in": 0.26
+    },
+    {
+     "date": "2026-12-13",
+     "status": "snow",
+     "weather": "Sunny, 43°F",
+     "swe_in": 5.54,
+     "water_in": 0.26
+    },
+    {
+     "date": "2026-12-14",
+     "status": "snow",
+     "weather": "Sunny, 47°F",
+     "swe_in": 5.01,
+     "water_in": 0.6
+    },
+    {
+     "date": "2026-12-15",
+     "status": "snow",
+     "weather": "Sunny, 45°F",
+     "swe_in": 4.22,
+     "water_in": 0.6
+    },
+    {
+     "date": "2026-12-16",
+     "status": "snow",
+     "weather": "Mostly Sunny then Slight Chance Light Rain, 45°F",
+     "swe_in": 3.56,
+     "water_in": 0.45
+    },
+    {
+     "date": "2026-12-17",
+     "status": "snow",
+     "weather": "Slight Chance Light Snow then Mostly Sunny, 40°F",
+     "swe_in": 3.39,
+     "water_in": 0.38
+    }
+   ],
+   "dry_by": null,
+   "wet_from": null,
+   "horizon": "2026-12-17",
+   "sources": [
+    {
+     "kind": "forecast",
+     "statement": "NWS forecast for this trail's gridpoint (6,998 ft), 14 periods.",
+     "source_name": "NWS forecast",
+     "source_url": "https://api.weather.gov/gridpoints/REV/27,101/forecast",
+     "fetched_at": "2026-12-11T06:47:41.455809Z",
+     "quote": "Tonight: A slight chance of snow between 1am and 4am. Mostly cloudy, with a low around 27. Southwest wind 20 to 30 mph, with gusts as high as 45 mph. Chance of precipitation is 20%.",
+     "observed_at": "2026-12-10T22:00:00-08:00"
+    }
+   ],
+   "basis": "Not enough warm days in the forecast to melt it out. South-facing, so it dries fast.",
+   "why_none": ""
+  },
+  {
+   "trail_id": "sawtooth-trail",
+   "issued": "2026-12-10",
+   "days": [
+    {
+     "date": "2026-12-10",
+     "status": "snow",
+     "weather": "Mostly Cloudy",
+     "swe_in": 0.0,
+     "water_in": 0.0
+    },
+    {
+     "date": "2026-12-11",
+     "status": "snow",
+     "weather": "Mostly Sunny, 38°F",
+     "swe_in": 1.31,
+     "water_in": 0.29
+    },
+    {
+     "date": "2026-12-12",
+     "status": "snow",
+     "weather": "Sunny, 31°F",
+     "swe_in": 1.08,
+     "water_in": 0.54
+    },
+    {
+     "date": "2026-12-13",
+     "status": "snow",
+     "weather": "Sunny, 45°F",
+     "swe_in": 1.08,
+     "water_in": 0.54
+    },
+    {
+     "date": "2026-12-14",
+     "status": "muddy",
+     "weather": "Sunny, 50°F",
+     "swe_in": 0.48,
+     "water_in": 0.47
+    },
+    {
+     "date": "2026-12-15",
+     "status": "muddy",
+     "weather": "Sunny, 48°F",
+     "swe_in": 0.0,
+     "water_in": 0.32
+    },
+    {
+     "date": "2026-12-16",
+     "status": "dry",
+     "weather": "Mostly Sunny, 48°F",
+     "swe_in": 0.0,
+     "water_in": 0.21
+    },
+    {
+     "date": "2026-12-17",
+     "status": "dry",
+     "weather": "Mostly Sunny, 43°F",
+     "swe_in": 0.0,
+     "water_in": 0.11
+    }
+   ],
+   "dry_by": "2026-12-16",
+   "wet_from": null,
+   "horizon": "2026-12-17",
+   "sources": [
+    {
+     "kind": "forecast",
+     "statement": "NWS forecast for this trail's gridpoint (6,483 ft), 14 periods.",
+     "source_name": "NWS forecast",
+     "source_url": "https://api.weather.gov/gridpoints/REV/30,98/forecast",
+     "fetched_at": "2026-12-11T06:47:43.763982Z",
+     "quote": "Tonight: Mostly cloudy, with a low around 28. Southwest wind 15 to 20 mph, with gusts as high as 30 mph.",
+     "observed_at": "2026-12-10T22:00:00-08:00"
+    }
+   ],
+   "basis": "Snow up top melts out by our math, then the ground needs a day or two.",
+   "why_none": ""
+  },
+  {
+   "trail_id": "trt-brockway-to-martis-peak",
+   "issued": "2026-12-10",
+   "days": [
+    {
+     "date": "2026-12-10",
+     "status": "snow",
+     "weather": "Partly Cloudy",
+     "swe_in": 0.0,
+     "water_in": 0.0
+    },
+    {
+     "date": "2026-12-11",
+     "status": "snow",
+     "weather": "Mostly Sunny, 32°F",
+     "swe_in": 8.44,
+     "water_in": 0.47
+    },
+    {
+     "date": "2026-12-12",
+     "status": "snow",
+     "weather": "Sunny, 25°F",
+     "swe_in": 8.44,
+     "water_in": 0.48
+    },
+    {
+     "date": "2026-12-13",
+     "status": "snow",
+     "weather": "Sunny, 39°F",
+     "swe_in": 8.44,
+     "water_in": 0.48
+    },
+    {
+     "date": "2026-12-14",
+     "status": "snow",
+     "weather": "Sunny, 44°F",
+     "swe_in": 8.18,
+     "water_in": 0.6
+    },
+    {
+     "date": "2026-12-15",
+     "status": "snow",
+     "weather": "Sunny, 43°F",
+     "swe_in": 7.61,
+     "water_in": 0.6
+    },
+    {
+     "date": "2026-12-16",
+     "status": "snow",
+     "weather": "Mostly Sunny, 43°F",
+     "swe_in": 7.11,
+     "water_in": 0.6
+    },
+    {
+     "date": "2026-12-17",
+     "status": "snow",
+     "weather": "Mostly Sunny, 37°F",
+     "swe_in": 6.65,
+     "water_in": 0.6
+    }
+   ],
+   "dry_by": null,
+   "wet_from": null,
+   "horizon": "2026-12-17",
+   "sources": [
+    {
+     "kind": "forecast",
+     "statement": "NWS forecast for this trail's gridpoint (7,910 ft), 14 periods.",
+     "source_name": "NWS forecast",
+     "source_url": "https://api.weather.gov/gridpoints/REV/35,97/forecast",
+     "fetched_at": "2026-12-11T06:47:44.998096Z",
+     "quote": "Tonight: Partly cloudy, with a low around 27. Southwest wind 15 to 20 mph, with gusts as high as 40 mph.",
+     "observed_at": "2026-12-10T22:00:00-08:00"
+    }
+   ],
+   "basis": "Not enough warm days in the forecast to melt it out. South-facing, so it dries fast.",
+   "why_none": ""
+  },
+  {
+   "trail_id": "big-meadow-to-round-lake",
+   "issued": "2026-12-10",
+   "days": [
+    {
+     "date": "2026-12-10",
+     "status": "snow",
+     "weather": "Mostly Clear",
+     "swe_in": 0.0,
+     "water_in": 0.0
+    },
+    {
+     "date": "2026-12-11",
+     "status": "snow",
+     "weather": "Widespread Frost, 35°F",
+     "swe_in": 5.9,
+     "water_in": 0.31
+    },
+    {
+     "date": "2026-12-12",
+     "status": "snow",
+     "weather": "Widespread Frost, 28°F",
+     "swe_in": 5.87,
+     "water_in": 0.38
+    },
+    {
+     "date": "2026-12-13",
+     "status": "snow",
+     "weather": "Sunny, 45°F",
+     "swe_in": 5.87,
+     "water_in": 0.38
+    },
+    {
+     "date": "2026-12-14",
+     "status": "snow",
+     "weather": "Widespread Frost then Sunny, 48°F",
+     "swe_in": 5.42,
+     "water_in": 0.6
+    },
+    {
+     "date": "2026-12-15",
+     "status": "snow",
+     "weather": "Sunny, 47°F",
+     "swe_in": 4.86,
+     "water_in": 0.6
+    },
+    {
+     "date": "2026-12-16",
+     "status": "snow",
+     "weather": "Mostly Sunny then Slight Chance Light Snow, 47°F",
+     "swe_in": 4.33,
+     "water_in": 0.6
+    },
+    {
+     "date": "2026-12-17",
+     "status": "snow",
+     "weather": "Slight Chance Light Snow then Mostly Sunny, 41°F",
+     "swe_in": 4.14,
+     "water_in": 0.6
+    }
+   ],
+   "dry_by": null,
+   "wet_from": null,
+   "horizon": "2026-12-17",
+   "sources": [
+    {
+     "kind": "forecast",
+     "statement": "NWS forecast for this trail's gridpoint (8,153 ft), 14 periods.",
+     "source_name": "NWS forecast",
+     "source_url": "https://api.weather.gov/gridpoints/STO/94,66/forecast",
+     "fetched_at": "2026-12-11T06:47:47.044209Z",
+     "quote": "Tonight: Mostly clear, with a low around 24. West southwest wind 12 to 18 mph, with gusts as high as 53 mph.",
+     "observed_at": "2026-12-10T22:00:00-08:00"
+    }
+   ],
+   "basis": "Not enough warm days in the forecast to melt it out. Faces northwest, so it dries slower.",
+   "why_none": ""
+  }
+ ],
+ "snow_lines": [
+  {
+   "date": "2026-12-10",
+   "snow_line_ft": 6300,
+   "kind": "today"
+  },
+  {
+   "date": "2026-12-11",
+   "snow_line_ft": 6400,
+   "kind": "forecast"
+  },
+  {
+   "date": "2026-12-12",
+   "snow_line_ft": 6500,
+   "kind": "forecast"
+  },
+  {
+   "date": "2026-12-13",
+   "snow_line_ft": 6500,
+   "kind": "forecast"
+  },
+  {
+   "date": "2026-12-14",
+   "snow_line_ft": 6500,
+   "kind": "forecast"
+  },
+  {
+   "date": "2026-12-15",
+   "snow_line_ft": 6600,
+   "kind": "forecast"
+  },
+  {
+   "date": "2026-12-16",
+   "snow_line_ft": 6900,
+   "kind": "forecast"
+  },
+  {
+   "date": "2026-12-17",
+   "snow_line_ft": 6900,
+   "kind": "forecast"
+  }
+ ]
+}
