@@ -2,131 +2,131 @@
  {
   "trail_id": "mount-tallac",
   "trail_name": "Mount Tallac (via Mt. Tallac Trailhead)",
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "status": "snow",
   "claims": [
    {
     "kind": "snow",
-    "statement": "Snow likely above ~6,750 ft (trail tops out at 9,739 ft): Ward Creek #3 SNOTEL (6,750 ft, 27 km away) reported 18 in of snow on Dec 19.",
+    "statement": "Snow likely above ~6,060 ft (trail tops out at 9,739 ft): Spratt Creek SNOTEL (6,060 ft, 36 km away) reported 8 in of snow on Dec 20.",
     "source_name": "NRCS SNOTEL",
-    "source_url": "https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=540%3ACA%3ASNTL%2C340%3ANV%3ASNTL%2C539%3ACA%3ASNTL%2C541%3ACA%3ASNTL%2C428%3ACA%3ASNTL%2C652%3ANV%3ASNTL%2C834%3ACA%3ASNTL%2C1242%3ANV%3ASNTL%2C784%3ACA%3ASNTL%2C809%3ACA%3ASNTL%2C615%3ANV%3ASNTL%2C848%3ACA%3ASNTL%2C724%3ACA%3ASNTL%2C473%3ACA%3ASNTL%2C518%3ACA%3ASNTL%2C508%3ACA%3ASNTL%2C463%3ACA%3ASNTL%2C1050%3ACA%3ASNTL%2C1051%3ACA%3ASNTL%2C1067%3ACA%3ASNTL%2C1049%3ACA%3ASNTL%2C778%3ACA%3ASNTL%2C1331%3ACA%3ASNTL%2C356%3ACA%3ASNTL&elements=SNWD%2CWTEQ%2CPRCP&duration=DAILY&beginDate=2026-12-13&endDate=2026-12-20",
-    "fetched_at": "2026-12-20T17:55:56.562910Z",
-    "quote": "848:CA:SNTL 2026-12-19 SNWD=18 in, WTEQ=6.3 in",
+    "source_url": "https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=540%3ACA%3ASNTL%2C340%3ANV%3ASNTL%2C539%3ACA%3ASNTL%2C541%3ACA%3ASNTL%2C428%3ACA%3ASNTL%2C652%3ANV%3ASNTL%2C834%3ACA%3ASNTL%2C1242%3ANV%3ASNTL%2C784%3ACA%3ASNTL%2C809%3ACA%3ASNTL%2C615%3ANV%3ASNTL%2C848%3ACA%3ASNTL%2C724%3ACA%3ASNTL%2C473%3ACA%3ASNTL%2C518%3ACA%3ASNTL%2C508%3ACA%3ASNTL%2C463%3ACA%3ASNTL%2C1050%3ACA%3ASNTL%2C1051%3ACA%3ASNTL%2C1067%3ACA%3ASNTL%2C1049%3ACA%3ASNTL%2C778%3ACA%3ASNTL%2C1331%3ACA%3ASNTL%2C356%3ACA%3ASNTL&elements=SNWD%2CWTEQ%2CPRCP&duration=DAILY&beginDate=2026-12-14&endDate=2026-12-21",
+    "fetched_at": "2026-12-21T21:50:05.669560Z",
+    "quote": "778:CA:SNTL 2026-12-20 SNWD=8 in, WTEQ=0.6 in",
     "observed_at": null
    }
   ],
   "context": [
    {
     "kind": "precip",
-    "statement": "Little rain: 0.10 in on Dec 18–19 at Fallen Leaf (SNOTEL, 2 km away).",
+    "statement": "Likely muddy: 0.60 in of precipitation on Dec 19–20 at Fallen Leaf (SNOTEL, 2 km away).",
     "source_name": "NRCS SNOTEL",
-    "source_url": "https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=540%3ACA%3ASNTL%2C340%3ANV%3ASNTL%2C539%3ACA%3ASNTL%2C541%3ACA%3ASNTL%2C428%3ACA%3ASNTL%2C652%3ANV%3ASNTL%2C834%3ACA%3ASNTL%2C1242%3ANV%3ASNTL%2C784%3ACA%3ASNTL%2C809%3ACA%3ASNTL%2C615%3ANV%3ASNTL%2C848%3ACA%3ASNTL%2C724%3ACA%3ASNTL%2C473%3ACA%3ASNTL%2C518%3ACA%3ASNTL%2C508%3ACA%3ASNTL%2C463%3ACA%3ASNTL%2C1050%3ACA%3ASNTL%2C1051%3ACA%3ASNTL%2C1067%3ACA%3ASNTL%2C1049%3ACA%3ASNTL%2C778%3ACA%3ASNTL%2C1331%3ACA%3ASNTL%2C356%3ACA%3ASNTL&elements=SNWD%2CWTEQ%2CPRCP&duration=DAILY&beginDate=2026-12-13&endDate=2026-12-20",
-    "fetched_at": "2026-12-20T17:55:56.562910Z",
-    "quote": "473:CA:SNTL PRCP 2026-12-18=0.1 in, 2026-12-19=0 in",
-    "observed_at": "2026-12-20T00:00:00-08:00"
+    "source_url": "https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=540%3ACA%3ASNTL%2C340%3ANV%3ASNTL%2C539%3ACA%3ASNTL%2C541%3ACA%3ASNTL%2C428%3ACA%3ASNTL%2C652%3ANV%3ASNTL%2C834%3ACA%3ASNTL%2C1242%3ANV%3ASNTL%2C784%3ACA%3ASNTL%2C809%3ACA%3ASNTL%2C615%3ANV%3ASNTL%2C848%3ACA%3ASNTL%2C724%3ACA%3ASNTL%2C473%3ACA%3ASNTL%2C518%3ACA%3ASNTL%2C508%3ACA%3ASNTL%2C463%3ACA%3ASNTL%2C1050%3ACA%3ASNTL%2C1051%3ACA%3ASNTL%2C1067%3ACA%3ASNTL%2C1049%3ACA%3ASNTL%2C778%3ACA%3ASNTL%2C1331%3ACA%3ASNTL%2C356%3ACA%3ASNTL&elements=SNWD%2CWTEQ%2CPRCP&duration=DAILY&beginDate=2026-12-14&endDate=2026-12-21",
+    "fetched_at": "2026-12-21T21:50:05.669560Z",
+    "quote": "473:CA:SNTL PRCP 2026-12-19=0 in, 2026-12-20=0.6 in",
+    "observed_at": "2026-12-21T00:00:00-08:00"
    },
    {
     "kind": "precip",
-    "statement": "No measurable rain in the 47 h to 8:53am Dec 20 at South Lake Tahoe, Lake Tahoe Airport (NWS, 7 km away).",
+    "statement": "Likely muddy: 0.55 in of precipitation in the 48 h to 12:53pm Dec 21 at South Lake Tahoe, Lake Tahoe Airport (NWS, 7 km away).",
     "source_name": "NWS observations",
-    "source_url": "https://api.weather.gov/stations/KTVL/observations?start=2026-12-18T16%3A55%3A56Z",
-    "fetched_at": "2026-12-20T17:56:04.430190Z",
-    "quote": "KTVL: 36 routine METARs with AO2 from 181853Z to 201653Z; precipitation groups: none",
-    "observed_at": "2026-12-20T16:53:00Z"
+    "source_url": "https://api.weather.gov/stations/KTVL/observations?start=2026-12-19T20%3A50%3A05Z",
+    "fetched_at": "2026-12-21T21:50:17.007524Z",
+    "quote": "KTVL: 36 routine METARs with AO2 from 192153Z to 212053Z; precipitation groups: P0000@202253Z, P0000@202353Z, P0002@210053Z, P0000@210153Z, P0005@210253Z, P0007@210453Z, P0009@210545Z, P0001@210746Z, P0005@210848Z, P0010@210947Z, P0003@211250Z, P0007@211351Z, P0005@211446Z, P000…",
+    "observed_at": "2026-12-21T20:53:00Z"
    }
   ],
   "missing": [],
   "forecast": {
    "kind": "forecast",
-   "statement": "NWS Today: Partly Sunny then Heavy Snow, high 44°F.",
+   "statement": "NWS This Afternoon: Chance Light Snow, high 21°F.",
    "source_name": "NWS forecast",
    "source_url": "https://api.weather.gov/gridpoints/REV/30,80/forecast",
-   "fetched_at": "2026-12-20T17:55:59.900411Z",
-   "quote": "Today: Partly Sunny then Heavy Snow, high 44°F",
-   "observed_at": "2026-12-20T09:00:00-08:00"
+   "fetched_at": "2026-12-21T21:50:12.410360Z",
+   "quote": "This Afternoon: Chance Light Snow, high 21°F",
+   "observed_at": "2026-12-21T13:00:00-08:00"
   }
  },
  {
   "trail_id": "eagle-lake-desolation",
   "trail_name": "Eagle Lake (Desolation Wilderness) via Eagle Falls",
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "status": "snow",
   "claims": [
    {
     "kind": "snow",
-    "statement": "Snow likely above ~6,500 ft (trail tops out at 7,023 ft): Truckee #2 SNOTEL (6,500 ft, 39 km away) reported 11 in of snow on Dec 19.",
+    "statement": "Snow likely above ~6,250 ft (trail tops out at 7,023 ft): Fallen Leaf SNOTEL (6,250 ft, 5 km away) reported 6 in of snow on Dec 20.",
     "source_name": "NRCS SNOTEL",
-    "source_url": "https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=540%3ACA%3ASNTL%2C340%3ANV%3ASNTL%2C539%3ACA%3ASNTL%2C541%3ACA%3ASNTL%2C428%3ACA%3ASNTL%2C652%3ANV%3ASNTL%2C834%3ACA%3ASNTL%2C1242%3ANV%3ASNTL%2C784%3ACA%3ASNTL%2C809%3ACA%3ASNTL%2C615%3ANV%3ASNTL%2C848%3ACA%3ASNTL%2C724%3ACA%3ASNTL%2C473%3ACA%3ASNTL%2C518%3ACA%3ASNTL%2C508%3ACA%3ASNTL%2C463%3ACA%3ASNTL%2C1050%3ACA%3ASNTL%2C1051%3ACA%3ASNTL%2C1067%3ACA%3ASNTL%2C1049%3ACA%3ASNTL%2C778%3ACA%3ASNTL%2C1331%3ACA%3ASNTL%2C356%3ACA%3ASNTL&elements=SNWD%2CWTEQ%2CPRCP&duration=DAILY&beginDate=2026-12-13&endDate=2026-12-20",
-    "fetched_at": "2026-12-20T17:55:56.562910Z",
-    "quote": "834:CA:SNTL 2026-12-19 SNWD=11 in, WTEQ=3.4 in",
+    "source_url": "https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=540%3ACA%3ASNTL%2C340%3ANV%3ASNTL%2C539%3ACA%3ASNTL%2C541%3ACA%3ASNTL%2C428%3ACA%3ASNTL%2C652%3ANV%3ASNTL%2C834%3ACA%3ASNTL%2C1242%3ANV%3ASNTL%2C784%3ACA%3ASNTL%2C809%3ACA%3ASNTL%2C615%3ANV%3ASNTL%2C848%3ACA%3ASNTL%2C724%3ACA%3ASNTL%2C473%3ACA%3ASNTL%2C518%3ACA%3ASNTL%2C508%3ACA%3ASNTL%2C463%3ACA%3ASNTL%2C1050%3ACA%3ASNTL%2C1051%3ACA%3ASNTL%2C1067%3ACA%3ASNTL%2C1049%3ACA%3ASNTL%2C778%3ACA%3ASNTL%2C1331%3ACA%3ASNTL%2C356%3ACA%3ASNTL&elements=SNWD%2CWTEQ%2CPRCP&duration=DAILY&beginDate=2026-12-14&endDate=2026-12-21",
+    "fetched_at": "2026-12-21T21:50:05.669560Z",
+    "quote": "473:CA:SNTL 2026-12-20 SNWD=6 in, WTEQ=0.6 in",
     "observed_at": null
    }
   ],
   "context": [
    {
     "kind": "precip",
-    "statement": "Little rain: 0.10 in on Dec 18–19 at Fallen Leaf (SNOTEL, 5 km away).",
+    "statement": "Likely muddy: 0.60 in of precipitation on Dec 19–20 at Fallen Leaf (SNOTEL, 5 km away).",
     "source_name": "NRCS SNOTEL",
-    "source_url": "https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=540%3ACA%3ASNTL%2C340%3ANV%3ASNTL%2C539%3ACA%3ASNTL%2C541%3ACA%3ASNTL%2C428%3ACA%3ASNTL%2C652%3ANV%3ASNTL%2C834%3ACA%3ASNTL%2C1242%3ANV%3ASNTL%2C784%3ACA%3ASNTL%2C809%3ACA%3ASNTL%2C615%3ANV%3ASNTL%2C848%3ACA%3ASNTL%2C724%3ACA%3ASNTL%2C473%3ACA%3ASNTL%2C518%3ACA%3ASNTL%2C508%3ACA%3ASNTL%2C463%3ACA%3ASNTL%2C1050%3ACA%3ASNTL%2C1051%3ACA%3ASNTL%2C1067%3ACA%3ASNTL%2C1049%3ACA%3ASNTL%2C778%3ACA%3ASNTL%2C1331%3ACA%3ASNTL%2C356%3ACA%3ASNTL&elements=SNWD%2CWTEQ%2CPRCP&duration=DAILY&beginDate=2026-12-13&endDate=2026-12-20",
-    "fetched_at": "2026-12-20T17:55:56.562910Z",
-    "quote": "473:CA:SNTL PRCP 2026-12-18=0.1 in, 2026-12-19=0 in",
-    "observed_at": "2026-12-20T00:00:00-08:00"
+    "source_url": "https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=540%3ACA%3ASNTL%2C340%3ANV%3ASNTL%2C539%3ACA%3ASNTL%2C541%3ACA%3ASNTL%2C428%3ACA%3ASNTL%2C652%3ANV%3ASNTL%2C834%3ACA%3ASNTL%2C1242%3ANV%3ASNTL%2C784%3ACA%3ASNTL%2C809%3ACA%3ASNTL%2C615%3ANV%3ASNTL%2C848%3ACA%3ASNTL%2C724%3ACA%3ASNTL%2C473%3ACA%3ASNTL%2C518%3ACA%3ASNTL%2C508%3ACA%3ASNTL%2C463%3ACA%3ASNTL%2C1050%3ACA%3ASNTL%2C1051%3ACA%3ASNTL%2C1067%3ACA%3ASNTL%2C1049%3ACA%3ASNTL%2C778%3ACA%3ASNTL%2C1331%3ACA%3ASNTL%2C356%3ACA%3ASNTL&elements=SNWD%2CWTEQ%2CPRCP&duration=DAILY&beginDate=2026-12-14&endDate=2026-12-21",
+    "fetched_at": "2026-12-21T21:50:05.669560Z",
+    "quote": "473:CA:SNTL PRCP 2026-12-19=0 in, 2026-12-20=0.6 in",
+    "observed_at": "2026-12-21T00:00:00-08:00"
    },
    {
     "kind": "precip",
-    "statement": "No measurable rain in the 47 h to 8:53am Dec 20 at South Lake Tahoe, Lake Tahoe Airport (NWS, 12 km away).",
+    "statement": "Likely muddy: 0.55 in of precipitation in the 48 h to 12:53pm Dec 21 at South Lake Tahoe, Lake Tahoe Airport (NWS, 12 km away).",
     "source_name": "NWS observations",
-    "source_url": "https://api.weather.gov/stations/KTVL/observations?start=2026-12-18T16%3A55%3A56Z",
-    "fetched_at": "2026-12-20T17:56:04.430190Z",
-    "quote": "KTVL: 36 routine METARs with AO2 from 181853Z to 201653Z; precipitation groups: none",
-    "observed_at": "2026-12-20T16:53:00Z"
+    "source_url": "https://api.weather.gov/stations/KTVL/observations?start=2026-12-19T20%3A50%3A05Z",
+    "fetched_at": "2026-12-21T21:50:17.007524Z",
+    "quote": "KTVL: 36 routine METARs with AO2 from 192153Z to 212053Z; precipitation groups: P0000@202253Z, P0000@202353Z, P0002@210053Z, P0000@210153Z, P0005@210253Z, P0007@210453Z, P0009@210545Z, P0001@210746Z, P0005@210848Z, P0010@210947Z, P0003@211250Z, P0007@211351Z, P0005@211446Z, P000…",
+    "observed_at": "2026-12-21T20:53:00Z"
    }
   ],
   "missing": [],
   "forecast": {
    "kind": "forecast",
-   "statement": "NWS Today: Partly Sunny then Heavy Snow, high 38°F.",
+   "statement": "NWS This Afternoon: Chance Light Snow, high 19°F.",
    "source_name": "NWS forecast",
    "source_url": "https://api.weather.gov/gridpoints/REV/29,82/forecast",
-   "fetched_at": "2026-12-20T17:55:59.359432Z",
-   "quote": "Today: Partly Sunny then Heavy Snow, high 38°F",
-   "observed_at": "2026-12-20T09:00:00-08:00"
+   "fetched_at": "2026-12-21T21:50:11.452049Z",
+   "quote": "This Afternoon: Chance Light Snow, high 19°F",
+   "observed_at": "2026-12-21T13:00:00-08:00"
   }
  },
  {
   "trail_id": "rubicon-trail-dl-bliss",
   "trail_name": "Rubicon Trail (D.L. Bliss to Emerald Bay)",
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "status": "snow",
   "claims": [
    {
     "kind": "snow",
-    "statement": "Snow likely above ~6,500 ft (trail tops out at 6,602 ft): Truckee #2 SNOTEL (6,500 ft, 34 km away) reported 11 in of snow on Dec 19.",
+    "statement": "Snow likely above ~6,250 ft (trail tops out at 6,602 ft): Fallen Leaf SNOTEL (6,250 ft, 7 km away) reported 6 in of snow on Dec 20.",
     "source_name": "NRCS SNOTEL",
-    "source_url": "https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=540%3ACA%3ASNTL%2C340%3ANV%3ASNTL%2C539%3ACA%3ASNTL%2C541%3ACA%3ASNTL%2C428%3ACA%3ASNTL%2C652%3ANV%3ASNTL%2C834%3ACA%3ASNTL%2C1242%3ANV%3ASNTL%2C784%3ACA%3ASNTL%2C809%3ACA%3ASNTL%2C615%3ANV%3ASNTL%2C848%3ACA%3ASNTL%2C724%3ACA%3ASNTL%2C473%3ACA%3ASNTL%2C518%3ACA%3ASNTL%2C508%3ACA%3ASNTL%2C463%3ACA%3ASNTL%2C1050%3ACA%3ASNTL%2C1051%3ACA%3ASNTL%2C1067%3ACA%3ASNTL%2C1049%3ACA%3ASNTL%2C778%3ACA%3ASNTL%2C1331%3ACA%3ASNTL%2C356%3ACA%3ASNTL&elements=SNWD%2CWTEQ%2CPRCP&duration=DAILY&beginDate=2026-12-13&endDate=2026-12-20",
-    "fetched_at": "2026-12-20T17:55:56.562910Z",
-    "quote": "834:CA:SNTL 2026-12-19 SNWD=11 in, WTEQ=3.4 in",
+    "source_url": "https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=540%3ACA%3ASNTL%2C340%3ANV%3ASNTL%2C539%3ACA%3ASNTL%2C541%3ACA%3ASNTL%2C428%3ACA%3ASNTL%2C652%3ANV%3ASNTL%2C834%3ACA%3ASNTL%2C1242%3ANV%3ASNTL%2C784%3ACA%3ASNTL%2C809%3ACA%3ASNTL%2C615%3ANV%3ASNTL%2C848%3ACA%3ASNTL%2C724%3ACA%3ASNTL%2C473%3ACA%3ASNTL%2C518%3ACA%3ASNTL%2C508%3ACA%3ASNTL%2C463%3ACA%3ASNTL%2C1050%3ACA%3ASNTL%2C1051%3ACA%3ASNTL%2C1067%3ACA%3ASNTL%2C1049%3ACA%3ASNTL%2C778%3ACA%3ASNTL%2C1331%3ACA%3ASNTL%2C356%3ACA%3ASNTL&elements=SNWD%2CWTEQ%2CPRCP&duration=DAILY&beginDate=2026-12-14&endDate=2026-12-21",
+    "fetched_at": "2026-12-21T21:50:05.669560Z",
+    "quote": "473:CA:SNTL 2026-12-20 SNWD=6 in, WTEQ=0.6 in",
     "observed_at": null
    }
   ],
   "context": [
    {
     "kind": "precip",
-    "statement": "No measurable rain on Dec 18–19 at Rubicon #2 (SNOTEL, 3 km away).",
+    "statement": "Likely muddy: 0.70 in of precipitation on Dec 19–20 at Rubicon #2 (SNOTEL, 3 km away).",
     "source_name": "NRCS SNOTEL",
-    "source_url": "https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=540%3ACA%3ASNTL%2C340%3ANV%3ASNTL%2C539%3ACA%3ASNTL%2C541%3ACA%3ASNTL%2C428%3ACA%3ASNTL%2C652%3ANV%3ASNTL%2C834%3ACA%3ASNTL%2C1242%3ANV%3ASNTL%2C784%3ACA%3ASNTL%2C809%3ACA%3ASNTL%2C615%3ANV%3ASNTL%2C848%3ACA%3ASNTL%2C724%3ACA%3ASNTL%2C473%3ACA%3ASNTL%2C518%3ACA%3ASNTL%2C508%3ACA%3ASNTL%2C463%3ACA%3ASNTL%2C1050%3ACA%3ASNTL%2C1051%3ACA%3ASNTL%2C1067%3ACA%3ASNTL%2C1049%3ACA%3ASNTL%2C778%3ACA%3ASNTL%2C1331%3ACA%3ASNTL%2C356%3ACA%3ASNTL&elements=SNWD%2CWTEQ%2CPRCP&duration=DAILY&beginDate=2026-12-13&endDate=2026-12-20",
-    "fetched_at": "2026-12-20T17:55:56.562910Z",
-    "quote": "724:CA:SNTL PRCP 2026-12-18=0 in, 2026-12-19=0 in",
-    "observed_at": "2026-12-20T00:00:00-08:00"
+    "source_url": "https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=540%3ACA%3ASNTL%2C340%3ANV%3ASNTL%2C539%3ACA%3ASNTL%2C541%3ACA%3ASNTL%2C428%3ACA%3ASNTL%2C652%3ANV%3ASNTL%2C834%3ACA%3ASNTL%2C1242%3ANV%3ASNTL%2C784%3ACA%3ASNTL%2C809%3ACA%3ASNTL%2C615%3ANV%3ASNTL%2C848%3ACA%3ASNTL%2C724%3ACA%3ASNTL%2C473%3ACA%3ASNTL%2C518%3ACA%3ASNTL%2C508%3ACA%3ASNTL%2C463%3ACA%3ASNTL%2C1050%3ACA%3ASNTL%2C1051%3ACA%3ASNTL%2C1067%3ACA%3ASNTL%2C1049%3ACA%3ASNTL%2C778%3ACA%3ASNTL%2C1331%3ACA%3ASNTL%2C356%3ACA%3ASNTL&elements=SNWD%2CWTEQ%2CPRCP&duration=DAILY&beginDate=2026-12-14&endDate=2026-12-21",
+    "fetched_at": "2026-12-21T21:50:05.669560Z",
+    "quote": "724:CA:SNTL PRCP 2026-12-19=0 in, 2026-12-20=0.7 in",
+    "observed_at": "2026-12-21T00:00:00-08:00"
    },
    {
     "kind": "precip",
-    "statement": "No measurable rain in the 47 h to 8:53am Dec 20 at South Lake Tahoe, Lake Tahoe Airport (NWS, 13 km away).",
+    "statement": "Likely muddy: 0.55 in of precipitation in the 48 h to 12:53pm Dec 21 at South Lake Tahoe, Lake Tahoe Airport (NWS, 13 km away).",
     "source_name": "NWS observations",
-    "source_url": "https://api.weather.gov/stations/KTVL/observations?start=2026-12-18T16%3A55%3A56Z",
-    "fetched_at": "2026-12-20T17:56:04.430190Z",
-    "quote": "KTVL: 36 routine METARs with AO2 from 181853Z to 201653Z; precipitation groups: none",
-    "observed_at": "2026-12-20T16:53:00Z"
+    "source_url": "https://api.weather.gov/stations/KTVL/observations?start=2026-12-19T20%3A50%3A05Z",
+    "fetched_at": "2026-12-21T21:50:17.007524Z",
+    "quote": "KTVL: 36 routine METARs with AO2 from 192153Z to 212053Z; precipitation groups: P0000@202253Z, P0000@202353Z, P0002@210053Z, P0000@210153Z, P0005@210253Z, P0007@210453Z, P0009@210545Z, P0001@210746Z, P0005@210848Z, P0010@210947Z, P0003@211250Z, P0007@211351Z, P0005@211446Z, P000…",
+    "observed_at": "2026-12-21T20:53:00Z"
    }
   ],
   "missing": [
@@ -137,74 +137,74 @@
   ],
   "forecast": {
    "kind": "forecast",
-   "statement": "NWS Today: Partly Sunny then Rain And Snow, high 42°F.",
+   "statement": "NWS This Afternoon: Chance Light Snow, high 23°F.",
    "source_name": "NWS forecast",
    "source_url": "https://api.weather.gov/gridpoints/REV/31,84/forecast",
-   "fetched_at": "2026-12-20T17:56:00.336399Z",
-   "quote": "Today: Partly Sunny then Rain And Snow, high 42°F",
-   "observed_at": "2026-12-20T09:00:00-08:00"
+   "fetched_at": "2026-12-21T21:50:13.495301Z",
+   "quote": "This Afternoon: Chance Light Snow, high 23°F",
+   "observed_at": "2026-12-21T13:00:00-08:00"
   }
  },
  {
   "trail_id": "cascade-falls",
   "trail_name": "Cascade Falls (Bayview Trailhead)",
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "status": "snow",
   "claims": [
    {
     "kind": "snow",
-    "statement": "Snow likely above ~6,500 ft (trail tops out at 6,927 ft): Little Valley SNOTEL (6,500 ft, 39 km away) reported 4 in of snow on Dec 19.",
+    "statement": "Snow likely above ~6,060 ft (trail tops out at 6,927 ft): Spratt Creek SNOTEL (6,060 ft, 39 km away) reported 8 in of snow on Dec 20.",
     "source_name": "NRCS SNOTEL",
-    "source_url": "https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=540%3ACA%3ASNTL%2C340%3ANV%3ASNTL%2C539%3ACA%3ASNTL%2C541%3ACA%3ASNTL%2C428%3ACA%3ASNTL%2C652%3ANV%3ASNTL%2C834%3ACA%3ASNTL%2C1242%3ANV%3ASNTL%2C784%3ACA%3ASNTL%2C809%3ACA%3ASNTL%2C615%3ANV%3ASNTL%2C848%3ACA%3ASNTL%2C724%3ACA%3ASNTL%2C473%3ACA%3ASNTL%2C518%3ACA%3ASNTL%2C508%3ACA%3ASNTL%2C463%3ACA%3ASNTL%2C1050%3ACA%3ASNTL%2C1051%3ACA%3ASNTL%2C1067%3ACA%3ASNTL%2C1049%3ACA%3ASNTL%2C778%3ACA%3ASNTL%2C1331%3ACA%3ASNTL%2C356%3ACA%3ASNTL&elements=SNWD%2CWTEQ%2CPRCP&duration=DAILY&beginDate=2026-12-13&endDate=2026-12-20",
-    "fetched_at": "2026-12-20T17:55:56.562910Z",
-    "quote": "1242:NV:SNTL 2026-12-19 SNWD=4 in, WTEQ=1.9 in",
+    "source_url": "https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=540%3ACA%3ASNTL%2C340%3ANV%3ASNTL%2C539%3ACA%3ASNTL%2C541%3ACA%3ASNTL%2C428%3ACA%3ASNTL%2C652%3ANV%3ASNTL%2C834%3ACA%3ASNTL%2C1242%3ANV%3ASNTL%2C784%3ACA%3ASNTL%2C809%3ACA%3ASNTL%2C615%3ANV%3ASNTL%2C848%3ACA%3ASNTL%2C724%3ACA%3ASNTL%2C473%3ACA%3ASNTL%2C518%3ACA%3ASNTL%2C508%3ACA%3ASNTL%2C463%3ACA%3ASNTL%2C1050%3ACA%3ASNTL%2C1051%3ACA%3ASNTL%2C1067%3ACA%3ASNTL%2C1049%3ACA%3ASNTL%2C778%3ACA%3ASNTL%2C1331%3ACA%3ASNTL%2C356%3ACA%3ASNTL&elements=SNWD%2CWTEQ%2CPRCP&duration=DAILY&beginDate=2026-12-14&endDate=2026-12-21",
+    "fetched_at": "2026-12-21T21:50:05.669560Z",
+    "quote": "778:CA:SNTL 2026-12-20 SNWD=8 in, WTEQ=0.6 in",
     "observed_at": null
    }
   ],
   "context": [
    {
     "kind": "precip",
-    "statement": "Little rain: 0.10 in on Dec 18–19 at Fallen Leaf (SNOTEL, 4 km away).",
+    "statement": "Likely muddy: 0.60 in of precipitation on Dec 19–20 at Fallen Leaf (SNOTEL, 4 km away).",
     "source_name": "NRCS SNOTEL",
-    "source_url": "https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=540%3ACA%3ASNTL%2C340%3ANV%3ASNTL%2C539%3ACA%3ASNTL%2C541%3ACA%3ASNTL%2C428%3ACA%3ASNTL%2C652%3ANV%3ASNTL%2C834%3ACA%3ASNTL%2C1242%3ANV%3ASNTL%2C784%3ACA%3ASNTL%2C809%3ACA%3ASNTL%2C615%3ANV%3ASNTL%2C848%3ACA%3ASNTL%2C724%3ACA%3ASNTL%2C473%3ACA%3ASNTL%2C518%3ACA%3ASNTL%2C508%3ACA%3ASNTL%2C463%3ACA%3ASNTL%2C1050%3ACA%3ASNTL%2C1051%3ACA%3ASNTL%2C1067%3ACA%3ASNTL%2C1049%3ACA%3ASNTL%2C778%3ACA%3ASNTL%2C1331%3ACA%3ASNTL%2C356%3ACA%3ASNTL&elements=SNWD%2CWTEQ%2CPRCP&duration=DAILY&beginDate=2026-12-13&endDate=2026-12-20",
-    "fetched_at": "2026-12-20T17:55:56.562910Z",
-    "quote": "473:CA:SNTL PRCP 2026-12-18=0.1 in, 2026-12-19=0 in",
-    "observed_at": "2026-12-20T00:00:00-08:00"
+    "source_url": "https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=540%3ACA%3ASNTL%2C340%3ANV%3ASNTL%2C539%3ACA%3ASNTL%2C541%3ACA%3ASNTL%2C428%3ACA%3ASNTL%2C652%3ANV%3ASNTL%2C834%3ACA%3ASNTL%2C1242%3ANV%3ASNTL%2C784%3ACA%3ASNTL%2C809%3ACA%3ASNTL%2C615%3ANV%3ASNTL%2C848%3ACA%3ASNTL%2C724%3ACA%3ASNTL%2C473%3ACA%3ASNTL%2C518%3ACA%3ASNTL%2C508%3ACA%3ASNTL%2C463%3ACA%3ASNTL%2C1050%3ACA%3ASNTL%2C1051%3ACA%3ASNTL%2C1067%3ACA%3ASNTL%2C1049%3ACA%3ASNTL%2C778%3ACA%3ASNTL%2C1331%3ACA%3ASNTL%2C356%3ACA%3ASNTL&elements=SNWD%2CWTEQ%2CPRCP&duration=DAILY&beginDate=2026-12-14&endDate=2026-12-21",
+    "fetched_at": "2026-12-21T21:50:05.669560Z",
+    "quote": "473:CA:SNTL PRCP 2026-12-19=0 in, 2026-12-20=0.6 in",
+    "observed_at": "2026-12-21T00:00:00-08:00"
    },
    {
     "kind": "precip",
-    "statement": "No measurable rain in the 47 h to 8:53am Dec 20 at South Lake Tahoe, Lake Tahoe Airport (NWS, 10 km away).",
+    "statement": "Likely muddy: 0.55 in of precipitation in the 48 h to 12:53pm Dec 21 at South Lake Tahoe, Lake Tahoe Airport (NWS, 10 km away).",
     "source_name": "NWS observations",
-    "source_url": "https://api.weather.gov/stations/KTVL/observations?start=2026-12-18T16%3A55%3A56Z",
-    "fetched_at": "2026-12-20T17:56:04.430190Z",
-    "quote": "KTVL: 36 routine METARs with AO2 from 181853Z to 201653Z; precipitation groups: none",
-    "observed_at": "2026-12-20T16:53:00Z"
+    "source_url": "https://api.weather.gov/stations/KTVL/observations?start=2026-12-19T20%3A50%3A05Z",
+    "fetched_at": "2026-12-21T21:50:17.007524Z",
+    "quote": "KTVL: 36 routine METARs with AO2 from 192153Z to 212053Z; precipitation groups: P0000@202253Z, P0000@202353Z, P0002@210053Z, P0000@210153Z, P0005@210253Z, P0007@210453Z, P0009@210545Z, P0001@210746Z, P0005@210848Z, P0010@210947Z, P0003@211250Z, P0007@211351Z, P0005@211446Z, P000…",
+    "observed_at": "2026-12-21T20:53:00Z"
    }
   ],
   "missing": [],
   "forecast": {
    "kind": "forecast",
-   "statement": "NWS Today: Partly Sunny then Heavy Snow, high 43°F.",
+   "statement": "NWS This Afternoon: Chance Light Snow, high 25°F.",
    "source_name": "NWS forecast",
    "source_url": "https://api.weather.gov/gridpoints/REV/30,82/forecast",
-   "fetched_at": "2026-12-20T17:56:00.054651Z",
-   "quote": "Today: Partly Sunny then Heavy Snow, high 43°F",
-   "observed_at": "2026-12-20T09:00:00-08:00"
+   "fetched_at": "2026-12-21T21:50:12.856946Z",
+   "quote": "This Afternoon: Chance Light Snow, high 25°F",
+   "observed_at": "2026-12-21T13:00:00-08:00"
   }
  },
  {
   "trail_id": "echo-lakes-to-lake-aloha",
   "trail_name": "Echo Lakes to Lake Aloha (PCT/TRT)",
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "status": "snow",
   "claims": [
    {
     "kind": "snow",
-    "statement": "Snow likely above ~6,750 ft (trail tops out at 8,337 ft): Ward Creek #3 SNOTEL (6,750 ft, 32 km away) reported 18 in of snow on Dec 19.",
+    "statement": "Snow likely above ~6,750 ft (trail tops out at 8,337 ft): Ward Creek #3 SNOTEL (6,750 ft, 32 km away) reported 28 in of snow on Dec 20.",
     "source_name": "NRCS SNOTEL",
-    "source_url": "https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=540%3ACA%3ASNTL%2C340%3ANV%3ASNTL%2C539%3ACA%3ASNTL%2C541%3ACA%3ASNTL%2C428%3ACA%3ASNTL%2C652%3ANV%3ASNTL%2C834%3ACA%3ASNTL%2C1242%3ANV%3ASNTL%2C784%3ACA%3ASNTL%2C809%3ACA%3ASNTL%2C615%3ANV%3ASNTL%2C848%3ACA%3ASNTL%2C724%3ACA%3ASNTL%2C473%3ACA%3ASNTL%2C518%3ACA%3ASNTL%2C508%3ACA%3ASNTL%2C463%3ACA%3ASNTL%2C1050%3ACA%3ASNTL%2C1051%3ACA%3ASNTL%2C1067%3ACA%3ASNTL%2C1049%3ACA%3ASNTL%2C778%3ACA%3ASNTL%2C1331%3ACA%3ASNTL%2C356%3ACA%3ASNTL&elements=SNWD%2CWTEQ%2CPRCP&duration=DAILY&beginDate=2026-12-13&endDate=2026-12-20",
-    "fetched_at": "2026-12-20T17:55:56.562910Z",
-    "quote": "848:CA:SNTL 2026-12-19 SNWD=18 in, WTEQ=6.3 in",
+    "source_url": "https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=540%3ACA%3ASNTL%2C340%3ANV%3ASNTL%2C539%3ACA%3ASNTL%2C541%3ACA%3ASNTL%2C428%3ACA%3ASNTL%2C652%3ANV%3ASNTL%2C834%3ACA%3ASNTL%2C1242%3ANV%3ASNTL%2C784%3ACA%3ASNTL%2C809%3ACA%3ASNTL%2C615%3ANV%3ASNTL%2C848%3ACA%3ASNTL%2C724%3ACA%3ASNTL%2C473%3ACA%3ASNTL%2C518%3ACA%3ASNTL%2C508%3ACA%3ASNTL%2C463%3ACA%3ASNTL%2C1050%3ACA%3ASNTL%2C1051%3ACA%3ASNTL%2C1067%3ACA%3ASNTL%2C1049%3ACA%3ASNTL%2C778%3ACA%3ASNTL%2C1331%3ACA%3ASNTL%2C356%3ACA%3ASNTL&elements=SNWD%2CWTEQ%2CPRCP&duration=DAILY&beginDate=2026-12-14&endDate=2026-12-21",
+    "fetched_at": "2026-12-21T21:50:05.669560Z",
+    "quote": "848:CA:SNTL 2026-12-20 SNWD=28 in, WTEQ=7.4 in",
     "observed_at": null
    },
    {
@@ -212,7 +212,7 @@
     "statement": "Tahoe Rim Trail Association, EchotoBP (updated Dec 17): “All Trail Segments are covered in snow, please prepare accordingly! Echo Peak SNOTEL data is available here.”",
     "source_name": "Tahoe Rim Trail Association",
     "source_url": "https://tahoerimtrail.org/current-trail-conditions/",
-    "fetched_at": "2026-12-20T17:56:08.856791Z",
+    "fetched_at": "2026-12-21T21:50:22.071415Z",
     "quote": "All Trail Segments are covered in snow, please prepare accordingly! Echo Peak SNOTEL data is available here.",
     "observed_at": null
    }
@@ -220,85 +220,94 @@
   "context": [
    {
     "kind": "precip",
-    "statement": "No measurable rain on Dec 18–19 at Hagans Meadow (SNOTEL, 9 km away).",
+    "statement": "Likely muddy: 0.90 in of precipitation on Dec 19–20 at Echo Peak (SNOTEL, 3 km away).",
     "source_name": "NRCS SNOTEL",
-    "source_url": "https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=540%3ACA%3ASNTL%2C340%3ANV%3ASNTL%2C539%3ACA%3ASNTL%2C541%3ACA%3ASNTL%2C428%3ACA%3ASNTL%2C652%3ANV%3ASNTL%2C834%3ACA%3ASNTL%2C1242%3ANV%3ASNTL%2C784%3ACA%3ASNTL%2C809%3ACA%3ASNTL%2C615%3ANV%3ASNTL%2C848%3ACA%3ASNTL%2C724%3ACA%3ASNTL%2C473%3ACA%3ASNTL%2C518%3ACA%3ASNTL%2C508%3ACA%3ASNTL%2C463%3ACA%3ASNTL%2C1050%3ACA%3ASNTL%2C1051%3ACA%3ASNTL%2C1067%3ACA%3ASNTL%2C1049%3ACA%3ASNTL%2C778%3ACA%3ASNTL%2C1331%3ACA%3ASNTL%2C356%3ACA%3ASNTL&elements=SNWD%2CWTEQ%2CPRCP&duration=DAILY&beginDate=2026-12-13&endDate=2026-12-20",
-    "fetched_at": "2026-12-20T17:55:56.562910Z",
-    "quote": "508:CA:SNTL PRCP 2026-12-18=0 in, 2026-12-19=0 in",
-    "observed_at": "2026-12-20T00:00:00-08:00"
+    "source_url": "https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=540%3ACA%3ASNTL%2C340%3ANV%3ASNTL%2C539%3ACA%3ASNTL%2C541%3ACA%3ASNTL%2C428%3ACA%3ASNTL%2C652%3ANV%3ASNTL%2C834%3ACA%3ASNTL%2C1242%3ANV%3ASNTL%2C784%3ACA%3ASNTL%2C809%3ACA%3ASNTL%2C615%3ANV%3ASNTL%2C848%3ACA%3ASNTL%2C724%3ACA%3ASNTL%2C473%3ACA%3ASNTL%2C518%3ACA%3ASNTL%2C508%3ACA%3ASNTL%2C463%3ACA%3ASNTL%2C1050%3ACA%3ASNTL%2C1051%3ACA%3ASNTL%2C1067%3ACA%3ASNTL%2C1049%3ACA%3ASNTL%2C778%3ACA%3ASNTL%2C1331%3ACA%3ASNTL%2C356%3ACA%3ASNTL&elements=SNWD%2CWTEQ%2CPRCP&duration=DAILY&beginDate=2026-12-14&endDate=2026-12-21",
+    "fetched_at": "2026-12-21T21:50:05.669560Z",
+    "quote": "463:CA:SNTL PRCP 2026-12-19=0 in, 2026-12-20=0.9 in",
+    "observed_at": "2026-12-21T00:00:00-08:00"
    },
    {
     "kind": "precip",
-    "statement": "No measurable rain in the 47 h to 8:53am Dec 20 at South Lake Tahoe, Lake Tahoe Airport (NWS, 8 km away).",
+    "statement": "Likely muddy: 0.55 in of precipitation in the 48 h to 12:53pm Dec 21 at South Lake Tahoe, Lake Tahoe Airport (NWS, 8 km away).",
     "source_name": "NWS observations",
-    "source_url": "https://api.weather.gov/stations/KTVL/observations?start=2026-12-18T16%3A55%3A56Z",
-    "fetched_at": "2026-12-20T17:56:04.430190Z",
-    "quote": "KTVL: 36 routine METARs with AO2 from 181853Z to 201653Z; precipitation groups: none",
-    "observed_at": "2026-12-20T16:53:00Z"
+    "source_url": "https://api.weather.gov/stations/KTVL/observations?start=2026-12-19T20%3A50%3A05Z",
+    "fetched_at": "2026-12-21T21:50:17.007524Z",
+    "quote": "KTVL: 36 routine METARs with AO2 from 192153Z to 212053Z; precipitation groups: P0000@202253Z, P0000@202353Z, P0002@210053Z, P0000@210153Z, P0005@210253Z, P0007@210453Z, P0009@210545Z, P0001@210746Z, P0005@210848Z, P0010@210947Z, P0003@211250Z, P0007@211351Z, P0005@211446Z, P000…",
+    "observed_at": "2026-12-21T20:53:00Z"
    }
   ],
   "missing": [],
   "forecast": {
    "kind": "forecast",
-   "statement": "NWS Today: Mostly Cloudy then Heavy Snow, high 36°F.",
+   "statement": "NWS This Afternoon: Chance Light Snow, high 18°F.",
    "source_name": "NWS forecast",
    "source_url": "https://api.weather.gov/gridpoints/REV/29,78/forecast",
-   "fetched_at": "2026-12-20T17:55:59.202305Z",
-   "quote": "Today: Mostly Cloudy then Heavy Snow, high 36°F",
-   "observed_at": "2026-12-20T09:00:00-08:00"
+   "fetched_at": "2026-12-21T21:50:10.717904Z",
+   "quote": "This Afternoon: Chance Light Snow, high 18°F",
+   "observed_at": "2026-12-21T13:00:00-08:00"
   }
  },
  {
   "trail_id": "ellis-peak",
   "trail_name": "Ellis Peak",
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "status": "snow",
   "claims": [
    {
     "kind": "snow",
-    "statement": "Snow likely above ~6,890 ft (trail tops out at 8,730 ft): Css Lab SNOTEL (6,890 ft, 31 km away) reported 21 in of snow on Dec 19.",
+    "statement": "Snow likely above ~6,890 ft (trail tops out at 8,730 ft): Css Lab SNOTEL (6,890 ft, 31 km away) reported 28 in of snow on Dec 20.",
     "source_name": "NRCS SNOTEL",
-    "source_url": "https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=540%3ACA%3ASNTL%2C340%3ANV%3ASNTL%2C539%3ACA%3ASNTL%2C541%3ACA%3ASNTL%2C428%3ACA%3ASNTL%2C652%3ANV%3ASNTL%2C834%3ACA%3ASNTL%2C1242%3ANV%3ASNTL%2C784%3ACA%3ASNTL%2C809%3ACA%3ASNTL%2C615%3ANV%3ASNTL%2C848%3ACA%3ASNTL%2C724%3ACA%3ASNTL%2C473%3ACA%3ASNTL%2C518%3ACA%3ASNTL%2C508%3ACA%3ASNTL%2C463%3ACA%3ASNTL%2C1050%3ACA%3ASNTL%2C1051%3ACA%3ASNTL%2C1067%3ACA%3ASNTL%2C1049%3ACA%3ASNTL%2C778%3ACA%3ASNTL%2C1331%3ACA%3ASNTL%2C356%3ACA%3ASNTL&elements=SNWD%2CWTEQ%2CPRCP&duration=DAILY&beginDate=2026-12-13&endDate=2026-12-20",
-    "fetched_at": "2026-12-20T17:55:56.562910Z",
-    "quote": "428:CA:SNTL 2026-12-19 SNWD=21 in, WTEQ=5.8 in",
+    "source_url": "https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=540%3ACA%3ASNTL%2C340%3ANV%3ASNTL%2C539%3ACA%3ASNTL%2C541%3ACA%3ASNTL%2C428%3ACA%3ASNTL%2C652%3ANV%3ASNTL%2C834%3ACA%3ASNTL%2C1242%3ANV%3ASNTL%2C784%3ACA%3ASNTL%2C809%3ACA%3ASNTL%2C615%3ANV%3ASNTL%2C848%3ACA%3ASNTL%2C724%3ACA%3ASNTL%2C473%3ACA%3ASNTL%2C518%3ACA%3ASNTL%2C508%3ACA%3ASNTL%2C463%3ACA%3ASNTL%2C1050%3ACA%3ASNTL%2C1051%3ACA%3ASNTL%2C1067%3ACA%3ASNTL%2C1049%3ACA%3ASNTL%2C778%3ACA%3ASNTL%2C1331%3ACA%3ASNTL%2C356%3ACA%3ASNTL&elements=SNWD%2CWTEQ%2CPRCP&duration=DAILY&beginDate=2026-12-14&endDate=2026-12-21",
+    "fetched_at": "2026-12-21T21:50:05.669560Z",
+    "quote": "428:CA:SNTL 2026-12-20 SNWD=28 in, WTEQ=6.5 in",
     "observed_at": null
    }
   ],
   "context": [
    {
     "kind": "precip",
-    "statement": "No measurable rain in the 47 h to 8:53am Dec 20 at South Lake Tahoe, Lake Tahoe Airport (NWS, 26 km away).",
+    "statement": "Likely muddy: 0.90 in of precipitation on Dec 19–20 at Ward Creek #3 (SNOTEL, 7 km away).",
+    "source_name": "NRCS SNOTEL",
+    "source_url": "https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=540%3ACA%3ASNTL%2C340%3ANV%3ASNTL%2C539%3ACA%3ASNTL%2C541%3ACA%3ASNTL%2C428%3ACA%3ASNTL%2C652%3ANV%3ASNTL%2C834%3ACA%3ASNTL%2C1242%3ANV%3ASNTL%2C784%3ACA%3ASNTL%2C809%3ACA%3ASNTL%2C615%3ANV%3ASNTL%2C848%3ACA%3ASNTL%2C724%3ACA%3ASNTL%2C473%3ACA%3ASNTL%2C518%3ACA%3ASNTL%2C508%3ACA%3ASNTL%2C463%3ACA%3ASNTL%2C1050%3ACA%3ASNTL%2C1051%3ACA%3ASNTL%2C1067%3ACA%3ASNTL%2C1049%3ACA%3ASNTL%2C778%3ACA%3ASNTL%2C1331%3ACA%3ASNTL%2C356%3ACA%3ASNTL&elements=SNWD%2CWTEQ%2CPRCP&duration=DAILY&beginDate=2026-12-14&endDate=2026-12-21",
+    "fetched_at": "2026-12-21T21:50:05.669560Z",
+    "quote": "848:CA:SNTL PRCP 2026-12-19=0 in, 2026-12-20=0.9 in",
+    "observed_at": "2026-12-21T00:00:00-08:00"
+   },
+   {
+    "kind": "precip",
+    "statement": "Likely muddy: 0.55 in of precipitation in the 48 h to 12:53pm Dec 21 at South Lake Tahoe, Lake Tahoe Airport (NWS, 26 km away).",
     "source_name": "NWS observations",
-    "source_url": "https://api.weather.gov/stations/KTVL/observations?start=2026-12-18T16%3A55%3A56Z",
-    "fetched_at": "2026-12-20T17:56:04.430190Z",
-    "quote": "KTVL: 36 routine METARs with AO2 from 181853Z to 201653Z; precipitation groups: none",
-    "observed_at": "2026-12-20T16:53:00Z"
+    "source_url": "https://api.weather.gov/stations/KTVL/observations?start=2026-12-19T20%3A50%3A05Z",
+    "fetched_at": "2026-12-21T21:50:17.007524Z",
+    "quote": "KTVL: 36 routine METARs with AO2 from 192153Z to 212053Z; precipitation groups: P0000@202253Z, P0000@202353Z, P0002@210053Z, P0000@210153Z, P0005@210253Z, P0007@210453Z, P0009@210545Z, P0001@210746Z, P0005@210848Z, P0010@210947Z, P0003@211250Z, P0007@211351Z, P0005@211446Z, P000…",
+    "observed_at": "2026-12-21T20:53:00Z"
    }
   ],
   "missing": [],
   "forecast": {
    "kind": "forecast",
-   "statement": "NWS Today: Partly Sunny then Heavy Snow, high 40°F.",
+   "statement": "NWS This Afternoon: Light Snow Likely, high 20°F.",
    "source_name": "NWS forecast",
    "source_url": "https://api.weather.gov/gridpoints/REV/28,88/forecast",
-   "fetched_at": "2026-12-20T17:55:59.056759Z",
-   "quote": "Today: Partly Sunny then Heavy Snow, high 40°F",
-   "observed_at": "2026-12-20T09:00:00-08:00"
+   "fetched_at": "2026-12-21T21:50:09.270216Z",
+   "quote": "This Afternoon: Light Snow Likely, high 20°F",
+   "observed_at": "2026-12-21T13:00:00-08:00"
   }
  },
  {
   "trail_id": "mr-toads-wild-ride",
   "trail_name": "Mr. Toad's Wild Ride (Saxon Creek Trail) via Big Meadow/TRT",
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "status": "snow",
   "claims": [
    {
     "kind": "snow",
-    "statement": "Snow likely above ~7,560 ft (trail tops out at 8,954 ft): Rubicon #2 SNOTEL (7,560 ft, 25 km away) reported 12 in of snow on Dec 19.",
+    "statement": "Snow likely above ~6,060 ft (trail tops out at 8,954 ft): Spratt Creek SNOTEL (6,060 ft, 21 km away) reported 8 in of snow on Dec 20.",
     "source_name": "NRCS SNOTEL",
-    "source_url": "https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=540%3ACA%3ASNTL%2C340%3ANV%3ASNTL%2C539%3ACA%3ASNTL%2C541%3ACA%3ASNTL%2C428%3ACA%3ASNTL%2C652%3ANV%3ASNTL%2C834%3ACA%3ASNTL%2C1242%3ANV%3ASNTL%2C784%3ACA%3ASNTL%2C809%3ACA%3ASNTL%2C615%3ANV%3ASNTL%2C848%3ACA%3ASNTL%2C724%3ACA%3ASNTL%2C473%3ACA%3ASNTL%2C518%3ACA%3ASNTL%2C508%3ACA%3ASNTL%2C463%3ACA%3ASNTL%2C1050%3ACA%3ASNTL%2C1051%3ACA%3ASNTL%2C1067%3ACA%3ASNTL%2C1049%3ACA%3ASNTL%2C778%3ACA%3ASNTL%2C1331%3ACA%3ASNTL%2C356%3ACA%3ASNTL&elements=SNWD%2CWTEQ%2CPRCP&duration=DAILY&beginDate=2026-12-13&endDate=2026-12-20",
-    "fetched_at": "2026-12-20T17:55:56.562910Z",
-    "quote": "724:CA:SNTL 2026-12-19 SNWD=12 in, WTEQ=5.3 in",
+    "source_url": "https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=540%3ACA%3ASNTL%2C340%3ANV%3ASNTL%2C539%3ACA%3ASNTL%2C541%3ACA%3ASNTL%2C428%3ACA%3ASNTL%2C652%3ANV%3ASNTL%2C834%3ACA%3ASNTL%2C1242%3ANV%3ASNTL%2C784%3ACA%3ASNTL%2C809%3ACA%3ASNTL%2C615%3ANV%3ASNTL%2C848%3ACA%3ASNTL%2C724%3ACA%3ASNTL%2C473%3ACA%3ASNTL%2C518%3ACA%3ASNTL%2C508%3ACA%3ASNTL%2C463%3ACA%3ASNTL%2C1050%3ACA%3ASNTL%2C1051%3ACA%3ASNTL%2C1067%3ACA%3ASNTL%2C1049%3ACA%3ASNTL%2C778%3ACA%3ASNTL%2C1331%3ACA%3ASNTL%2C356%3ACA%3ASNTL&elements=SNWD%2CWTEQ%2CPRCP&duration=DAILY&beginDate=2026-12-14&endDate=2026-12-21",
+    "fetched_at": "2026-12-21T21:50:05.669560Z",
+    "quote": "778:CA:SNTL 2026-12-20 SNWD=8 in, WTEQ=0.6 in",
     "observed_at": null
    },
    {
@@ -306,7 +315,7 @@
     "statement": "Tahoe Rim Trail Association, KBStoBM (updated Dec 17): “All Trail Segments are covered in snow, please prepare accordingly! Heavenly Valley SNOTEL data available here Horse Meadow SNOTEL data available here”",
     "source_name": "Tahoe Rim Trail Association",
     "source_url": "https://tahoerimtrail.org/current-trail-conditions/",
-    "fetched_at": "2026-12-20T17:56:08.856791Z",
+    "fetched_at": "2026-12-21T21:50:22.071415Z",
     "quote": "All Trail Segments are covered in snow, please prepare accordingly! Heavenly Valley SNOTEL data available here Horse Meadow SNOTEL data available here",
     "observed_at": null
    }
@@ -314,94 +323,94 @@
   "context": [
    {
     "kind": "precip",
-    "statement": "No measurable rain on Dec 18–19 at Hagans Meadow (SNOTEL, 5 km away).",
+    "statement": "Likely muddy: 1.00 in of precipitation on Dec 19–20 at Hagans Meadow (SNOTEL, 5 km away).",
     "source_name": "NRCS SNOTEL",
-    "source_url": "https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=540%3ACA%3ASNTL%2C340%3ANV%3ASNTL%2C539%3ACA%3ASNTL%2C541%3ACA%3ASNTL%2C428%3ACA%3ASNTL%2C652%3ANV%3ASNTL%2C834%3ACA%3ASNTL%2C1242%3ANV%3ASNTL%2C784%3ACA%3ASNTL%2C809%3ACA%3ASNTL%2C615%3ANV%3ASNTL%2C848%3ACA%3ASNTL%2C724%3ACA%3ASNTL%2C473%3ACA%3ASNTL%2C518%3ACA%3ASNTL%2C508%3ACA%3ASNTL%2C463%3ACA%3ASNTL%2C1050%3ACA%3ASNTL%2C1051%3ACA%3ASNTL%2C1067%3ACA%3ASNTL%2C1049%3ACA%3ASNTL%2C778%3ACA%3ASNTL%2C1331%3ACA%3ASNTL%2C356%3ACA%3ASNTL&elements=SNWD%2CWTEQ%2CPRCP&duration=DAILY&beginDate=2026-12-13&endDate=2026-12-20",
-    "fetched_at": "2026-12-20T17:55:56.562910Z",
-    "quote": "508:CA:SNTL PRCP 2026-12-18=0 in, 2026-12-19=0 in",
-    "observed_at": "2026-12-20T00:00:00-08:00"
+    "source_url": "https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=540%3ACA%3ASNTL%2C340%3ANV%3ASNTL%2C539%3ACA%3ASNTL%2C541%3ACA%3ASNTL%2C428%3ACA%3ASNTL%2C652%3ANV%3ASNTL%2C834%3ACA%3ASNTL%2C1242%3ANV%3ASNTL%2C784%3ACA%3ASNTL%2C809%3ACA%3ASNTL%2C615%3ANV%3ASNTL%2C848%3ACA%3ASNTL%2C724%3ACA%3ASNTL%2C473%3ACA%3ASNTL%2C518%3ACA%3ASNTL%2C508%3ACA%3ASNTL%2C463%3ACA%3ASNTL%2C1050%3ACA%3ASNTL%2C1051%3ACA%3ASNTL%2C1067%3ACA%3ASNTL%2C1049%3ACA%3ASNTL%2C778%3ACA%3ASNTL%2C1331%3ACA%3ASNTL%2C356%3ACA%3ASNTL&elements=SNWD%2CWTEQ%2CPRCP&duration=DAILY&beginDate=2026-12-14&endDate=2026-12-21",
+    "fetched_at": "2026-12-21T21:50:05.669560Z",
+    "quote": "508:CA:SNTL PRCP 2026-12-19=0 in, 2026-12-20=1 in",
+    "observed_at": "2026-12-21T00:00:00-08:00"
    },
    {
     "kind": "precip",
-    "statement": "No measurable rain in the 47 h to 8:53am Dec 20 at South Lake Tahoe, Lake Tahoe Airport (NWS, 10 km away).",
+    "statement": "Likely muddy: 0.55 in of precipitation in the 48 h to 12:53pm Dec 21 at South Lake Tahoe, Lake Tahoe Airport (NWS, 10 km away).",
     "source_name": "NWS observations",
-    "source_url": "https://api.weather.gov/stations/KTVL/observations?start=2026-12-18T16%3A55%3A56Z",
-    "fetched_at": "2026-12-20T17:56:04.430190Z",
-    "quote": "KTVL: 36 routine METARs with AO2 from 181853Z to 201653Z; precipitation groups: none",
-    "observed_at": "2026-12-20T16:53:00Z"
+    "source_url": "https://api.weather.gov/stations/KTVL/observations?start=2026-12-19T20%3A50%3A05Z",
+    "fetched_at": "2026-12-21T21:50:17.007524Z",
+    "quote": "KTVL: 36 routine METARs with AO2 from 192153Z to 212053Z; precipitation groups: P0000@202253Z, P0000@202353Z, P0002@210053Z, P0000@210153Z, P0005@210253Z, P0007@210453Z, P0009@210545Z, P0001@210746Z, P0005@210848Z, P0010@210947Z, P0003@211250Z, P0007@211351Z, P0005@211446Z, P000…",
+    "observed_at": "2026-12-21T20:53:00Z"
    }
   ],
   "missing": [],
   "forecast": {
    "kind": "forecast",
-   "statement": "NWS Today: Partly Sunny then Heavy Snow, high 39°F.",
+   "statement": "NWS This Afternoon: Chance Light Snow, high 18°F.",
    "source_name": "NWS forecast",
    "source_url": "https://api.weather.gov/gridpoints/REV/34,75/forecast",
-   "fetched_at": "2026-12-20T17:56:00.710877Z",
-   "quote": "Today: Partly Sunny then Heavy Snow, high 39°F",
-   "observed_at": "2026-12-20T09:00:00-08:00"
+   "fetched_at": "2026-12-21T21:50:13.734444Z",
+   "quote": "This Afternoon: Chance Light Snow, high 18°F",
+   "observed_at": "2026-12-21T13:00:00-08:00"
   }
  },
  {
   "trail_id": "corral-trail",
   "trail_name": "Corral Trail (South Lake Tahoe)",
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "status": "snow",
   "claims": [
    {
     "kind": "snow",
-    "statement": "Snow likely above ~6,750 ft (trail tops out at 7,054 ft): Ward Creek #3 SNOTEL (6,750 ft, 35 km away) reported 18 in of snow on Dec 19.",
+    "statement": "Snow likely above ~6,060 ft (trail tops out at 7,054 ft): Spratt Creek SNOTEL (6,060 ft, 25 km away) reported 8 in of snow on Dec 20.",
     "source_name": "NRCS SNOTEL",
-    "source_url": "https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=540%3ACA%3ASNTL%2C340%3ANV%3ASNTL%2C539%3ACA%3ASNTL%2C541%3ACA%3ASNTL%2C428%3ACA%3ASNTL%2C652%3ANV%3ASNTL%2C834%3ACA%3ASNTL%2C1242%3ANV%3ASNTL%2C784%3ACA%3ASNTL%2C809%3ACA%3ASNTL%2C615%3ANV%3ASNTL%2C848%3ACA%3ASNTL%2C724%3ACA%3ASNTL%2C473%3ACA%3ASNTL%2C518%3ACA%3ASNTL%2C508%3ACA%3ASNTL%2C463%3ACA%3ASNTL%2C1050%3ACA%3ASNTL%2C1051%3ACA%3ASNTL%2C1067%3ACA%3ASNTL%2C1049%3ACA%3ASNTL%2C778%3ACA%3ASNTL%2C1331%3ACA%3ASNTL%2C356%3ACA%3ASNTL&elements=SNWD%2CWTEQ%2CPRCP&duration=DAILY&beginDate=2026-12-13&endDate=2026-12-20",
-    "fetched_at": "2026-12-20T17:55:56.562910Z",
-    "quote": "848:CA:SNTL 2026-12-19 SNWD=18 in, WTEQ=6.3 in",
+    "source_url": "https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=540%3ACA%3ASNTL%2C340%3ANV%3ASNTL%2C539%3ACA%3ASNTL%2C541%3ACA%3ASNTL%2C428%3ACA%3ASNTL%2C652%3ANV%3ASNTL%2C834%3ACA%3ASNTL%2C1242%3ANV%3ASNTL%2C784%3ACA%3ASNTL%2C809%3ACA%3ASNTL%2C615%3ANV%3ASNTL%2C848%3ACA%3ASNTL%2C724%3ACA%3ASNTL%2C473%3ACA%3ASNTL%2C518%3ACA%3ASNTL%2C508%3ACA%3ASNTL%2C463%3ACA%3ASNTL%2C1050%3ACA%3ASNTL%2C1051%3ACA%3ASNTL%2C1067%3ACA%3ASNTL%2C1049%3ACA%3ASNTL%2C778%3ACA%3ASNTL%2C1331%3ACA%3ASNTL%2C356%3ACA%3ASNTL&elements=SNWD%2CWTEQ%2CPRCP&duration=DAILY&beginDate=2026-12-14&endDate=2026-12-21",
+    "fetched_at": "2026-12-21T21:50:05.669560Z",
+    "quote": "778:CA:SNTL 2026-12-20 SNWD=8 in, WTEQ=0.6 in",
     "observed_at": null
    }
   ],
   "context": [
    {
     "kind": "precip",
-    "statement": "No measurable rain on Dec 18–19 at Hagans Meadow (SNOTEL, 2 km away).",
+    "statement": "Likely muddy: 1.00 in of precipitation on Dec 19–20 at Hagans Meadow (SNOTEL, 2 km away).",
     "source_name": "NRCS SNOTEL",
-    "source_url": "https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=540%3ACA%3ASNTL%2C340%3ANV%3ASNTL%2C539%3ACA%3ASNTL%2C541%3ACA%3ASNTL%2C428%3ACA%3ASNTL%2C652%3ANV%3ASNTL%2C834%3ACA%3ASNTL%2C1242%3ANV%3ASNTL%2C784%3ACA%3ASNTL%2C809%3ACA%3ASNTL%2C615%3ANV%3ASNTL%2C848%3ACA%3ASNTL%2C724%3ACA%3ASNTL%2C473%3ACA%3ASNTL%2C518%3ACA%3ASNTL%2C508%3ACA%3ASNTL%2C463%3ACA%3ASNTL%2C1050%3ACA%3ASNTL%2C1051%3ACA%3ASNTL%2C1067%3ACA%3ASNTL%2C1049%3ACA%3ASNTL%2C778%3ACA%3ASNTL%2C1331%3ACA%3ASNTL%2C356%3ACA%3ASNTL&elements=SNWD%2CWTEQ%2CPRCP&duration=DAILY&beginDate=2026-12-13&endDate=2026-12-20",
-    "fetched_at": "2026-12-20T17:55:56.562910Z",
-    "quote": "508:CA:SNTL PRCP 2026-12-18=0 in, 2026-12-19=0 in",
-    "observed_at": "2026-12-20T00:00:00-08:00"
+    "source_url": "https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=540%3ACA%3ASNTL%2C340%3ANV%3ASNTL%2C539%3ACA%3ASNTL%2C541%3ACA%3ASNTL%2C428%3ACA%3ASNTL%2C652%3ANV%3ASNTL%2C834%3ACA%3ASNTL%2C1242%3ANV%3ASNTL%2C784%3ACA%3ASNTL%2C809%3ACA%3ASNTL%2C615%3ANV%3ASNTL%2C848%3ACA%3ASNTL%2C724%3ACA%3ASNTL%2C473%3ACA%3ASNTL%2C518%3ACA%3ASNTL%2C508%3ACA%3ASNTL%2C463%3ACA%3ASNTL%2C1050%3ACA%3ASNTL%2C1051%3ACA%3ASNTL%2C1067%3ACA%3ASNTL%2C1049%3ACA%3ASNTL%2C778%3ACA%3ASNTL%2C1331%3ACA%3ASNTL%2C356%3ACA%3ASNTL&elements=SNWD%2CWTEQ%2CPRCP&duration=DAILY&beginDate=2026-12-14&endDate=2026-12-21",
+    "fetched_at": "2026-12-21T21:50:05.669560Z",
+    "quote": "508:CA:SNTL PRCP 2026-12-19=0 in, 2026-12-20=1 in",
+    "observed_at": "2026-12-21T00:00:00-08:00"
    },
    {
     "kind": "precip",
-    "statement": "No measurable rain in the 47 h to 8:53am Dec 20 at South Lake Tahoe, Lake Tahoe Airport (NWS, 2 km away).",
+    "statement": "Likely muddy: 0.55 in of precipitation in the 48 h to 12:53pm Dec 21 at South Lake Tahoe, Lake Tahoe Airport (NWS, 2 km away).",
     "source_name": "NWS observations",
-    "source_url": "https://api.weather.gov/stations/KTVL/observations?start=2026-12-18T16%3A55%3A56Z",
-    "fetched_at": "2026-12-20T17:56:04.430190Z",
-    "quote": "KTVL: 36 routine METARs with AO2 from 181853Z to 201653Z; precipitation groups: none",
-    "observed_at": "2026-12-20T16:53:00Z"
+    "source_url": "https://api.weather.gov/stations/KTVL/observations?start=2026-12-19T20%3A50%3A05Z",
+    "fetched_at": "2026-12-21T21:50:17.007524Z",
+    "quote": "KTVL: 36 routine METARs with AO2 from 192153Z to 212053Z; precipitation groups: P0000@202253Z, P0000@202353Z, P0002@210053Z, P0000@210153Z, P0005@210253Z, P0007@210453Z, P0009@210545Z, P0001@210746Z, P0005@210848Z, P0010@210947Z, P0003@211250Z, P0007@211351Z, P0005@211446Z, P000…",
+    "observed_at": "2026-12-21T20:53:00Z"
    }
   ],
   "missing": [],
   "forecast": {
    "kind": "forecast",
-   "statement": "NWS Today: Partly Sunny then Heavy Snow, high 42°F.",
+   "statement": "NWS This Afternoon: Chance Light Snow, high 22°F.",
    "source_name": "NWS forecast",
    "source_url": "https://api.weather.gov/gridpoints/REV/35,78/forecast",
-   "fetched_at": "2026-12-20T17:56:00.874857Z",
-   "quote": "Today: Partly Sunny then Heavy Snow, high 42°F",
-   "observed_at": "2026-12-20T09:00:00-08:00"
+   "fetched_at": "2026-12-21T21:50:13.914578Z",
+   "quote": "This Afternoon: Chance Light Snow, high 22°F",
+   "observed_at": "2026-12-21T13:00:00-08:00"
   }
  },
  {
   "trail_id": "van-sickle-bi-state-park",
   "trail_name": "Van Sickle Trail (Van Sickle Bi-State Park to TRT)",
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "status": "snow",
   "claims": [
    {
     "kind": "snow",
-    "statement": "Snow likely above ~6,500 ft (trail tops out at 7,792 ft): Little Valley SNOTEL (6,500 ft, 33 km away) reported 4 in of snow on Dec 19.",
+    "statement": "Snow likely above ~6,060 ft (trail tops out at 7,792 ft): Spratt Creek SNOTEL (6,060 ft, 33 km away) reported 8 in of snow on Dec 20.",
     "source_name": "NRCS SNOTEL",
-    "source_url": "https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=540%3ACA%3ASNTL%2C340%3ANV%3ASNTL%2C539%3ACA%3ASNTL%2C541%3ACA%3ASNTL%2C428%3ACA%3ASNTL%2C652%3ANV%3ASNTL%2C834%3ACA%3ASNTL%2C1242%3ANV%3ASNTL%2C784%3ACA%3ASNTL%2C809%3ACA%3ASNTL%2C615%3ANV%3ASNTL%2C848%3ACA%3ASNTL%2C724%3ACA%3ASNTL%2C473%3ACA%3ASNTL%2C518%3ACA%3ASNTL%2C508%3ACA%3ASNTL%2C463%3ACA%3ASNTL%2C1050%3ACA%3ASNTL%2C1051%3ACA%3ASNTL%2C1067%3ACA%3ASNTL%2C1049%3ACA%3ASNTL%2C778%3ACA%3ASNTL%2C1331%3ACA%3ASNTL%2C356%3ACA%3ASNTL&elements=SNWD%2CWTEQ%2CPRCP&duration=DAILY&beginDate=2026-12-13&endDate=2026-12-20",
-    "fetched_at": "2026-12-20T17:55:56.562910Z",
-    "quote": "1242:NV:SNTL 2026-12-19 SNWD=4 in, WTEQ=1.9 in",
+    "source_url": "https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=540%3ACA%3ASNTL%2C340%3ANV%3ASNTL%2C539%3ACA%3ASNTL%2C541%3ACA%3ASNTL%2C428%3ACA%3ASNTL%2C652%3ANV%3ASNTL%2C834%3ACA%3ASNTL%2C1242%3ANV%3ASNTL%2C784%3ACA%3ASNTL%2C809%3ACA%3ASNTL%2C615%3ANV%3ASNTL%2C848%3ACA%3ASNTL%2C724%3ACA%3ASNTL%2C473%3ACA%3ASNTL%2C518%3ACA%3ASNTL%2C508%3ACA%3ASNTL%2C463%3ACA%3ASNTL%2C1050%3ACA%3ASNTL%2C1051%3ACA%3ASNTL%2C1067%3ACA%3ASNTL%2C1049%3ACA%3ASNTL%2C778%3ACA%3ASNTL%2C1331%3ACA%3ASNTL%2C356%3ACA%3ASNTL&elements=SNWD%2CWTEQ%2CPRCP&duration=DAILY&beginDate=2026-12-14&endDate=2026-12-21",
+    "fetched_at": "2026-12-21T21:50:05.669560Z",
+    "quote": "778:CA:SNTL 2026-12-20 SNWD=8 in, WTEQ=0.6 in",
     "observed_at": null
    },
    {
@@ -409,7 +418,7 @@
     "statement": "Tahoe Rim Trail Association, KBNtoKBS (updated Dec 17): “All Trail Segments are covered in snow, please prepare accordingly!”",
     "source_name": "Tahoe Rim Trail Association",
     "source_url": "https://tahoerimtrail.org/current-trail-conditions/",
-    "fetched_at": "2026-12-20T17:56:08.856791Z",
+    "fetched_at": "2026-12-21T21:50:22.071415Z",
     "quote": "All Trail Segments are covered in snow, please prepare accordingly!",
     "observed_at": null
    }
@@ -417,21 +426,21 @@
   "context": [
    {
     "kind": "precip",
-    "statement": "Little rain: 0.10 in on Dec 18–19 at Heavenly Valley (SNOTEL, 4 km away).",
+    "statement": "Likely muddy: 1.00 in of precipitation on Dec 19–20 at Heavenly Valley (SNOTEL, 4 km away).",
     "source_name": "NRCS SNOTEL",
-    "source_url": "https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=540%3ACA%3ASNTL%2C340%3ANV%3ASNTL%2C539%3ACA%3ASNTL%2C541%3ACA%3ASNTL%2C428%3ACA%3ASNTL%2C652%3ANV%3ASNTL%2C834%3ACA%3ASNTL%2C1242%3ANV%3ASNTL%2C784%3ACA%3ASNTL%2C809%3ACA%3ASNTL%2C615%3ANV%3ASNTL%2C848%3ACA%3ASNTL%2C724%3ACA%3ASNTL%2C473%3ACA%3ASNTL%2C518%3ACA%3ASNTL%2C508%3ACA%3ASNTL%2C463%3ACA%3ASNTL%2C1050%3ACA%3ASNTL%2C1051%3ACA%3ASNTL%2C1067%3ACA%3ASNTL%2C1049%3ACA%3ASNTL%2C778%3ACA%3ASNTL%2C1331%3ACA%3ASNTL%2C356%3ACA%3ASNTL&elements=SNWD%2CWTEQ%2CPRCP&duration=DAILY&beginDate=2026-12-13&endDate=2026-12-20",
-    "fetched_at": "2026-12-20T17:55:56.562910Z",
-    "quote": "518:CA:SNTL PRCP 2026-12-18=0 in, 2026-12-19=0.1 in",
-    "observed_at": "2026-12-20T00:00:00-08:00"
+    "source_url": "https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=540%3ACA%3ASNTL%2C340%3ANV%3ASNTL%2C539%3ACA%3ASNTL%2C541%3ACA%3ASNTL%2C428%3ACA%3ASNTL%2C652%3ANV%3ASNTL%2C834%3ACA%3ASNTL%2C1242%3ANV%3ASNTL%2C784%3ACA%3ASNTL%2C809%3ACA%3ASNTL%2C615%3ANV%3ASNTL%2C848%3ACA%3ASNTL%2C724%3ACA%3ASNTL%2C473%3ACA%3ASNTL%2C518%3ACA%3ASNTL%2C508%3ACA%3ASNTL%2C463%3ACA%3ASNTL%2C1050%3ACA%3ASNTL%2C1051%3ACA%3ASNTL%2C1067%3ACA%3ASNTL%2C1049%3ACA%3ASNTL%2C778%3ACA%3ASNTL%2C1331%3ACA%3ASNTL%2C356%3ACA%3ASNTL&elements=SNWD%2CWTEQ%2CPRCP&duration=DAILY&beginDate=2026-12-14&endDate=2026-12-21",
+    "fetched_at": "2026-12-21T21:50:05.669560Z",
+    "quote": "518:CA:SNTL PRCP 2026-12-19=0 in, 2026-12-20=1 in",
+    "observed_at": "2026-12-21T00:00:00-08:00"
    },
    {
     "kind": "precip",
-    "statement": "No measurable rain in the 47 h to 8:53am Dec 20 at South Lake Tahoe, Lake Tahoe Airport (NWS, 8 km away).",
+    "statement": "Likely muddy: 0.55 in of precipitation in the 48 h to 12:53pm Dec 21 at South Lake Tahoe, Lake Tahoe Airport (NWS, 8 km away).",
     "source_name": "NWS observations",
-    "source_url": "https://api.weather.gov/stations/KTVL/observations?start=2026-12-18T16%3A55%3A56Z",
-    "fetched_at": "2026-12-20T17:56:04.430190Z",
-    "quote": "KTVL: 36 routine METARs with AO2 from 181853Z to 201653Z; precipitation groups: none",
-    "observed_at": "2026-12-20T16:53:00Z"
+    "source_url": "https://api.weather.gov/stations/KTVL/observations?start=2026-12-19T20%3A50%3A05Z",
+    "fetched_at": "2026-12-21T21:50:17.007524Z",
+    "quote": "KTVL: 36 routine METARs with AO2 from 192153Z to 212053Z; precipitation groups: P0000@202253Z, P0000@202353Z, P0002@210053Z, P0000@210153Z, P0005@210253Z, P0007@210453Z, P0009@210545Z, P0001@210746Z, P0005@210848Z, P0010@210947Z, P0003@211250Z, P0007@211351Z, P0005@211446Z, P000…",
+    "observed_at": "2026-12-21T20:53:00Z"
    }
   ],
   "missing": [
@@ -442,27 +451,27 @@
   ],
   "forecast": {
    "kind": "forecast",
-   "statement": "NWS Today: Partly Sunny then Snow, high 42°F.",
+   "statement": "NWS This Afternoon: Chance Light Snow, high 21°F.",
    "source_name": "NWS forecast",
    "source_url": "https://api.weather.gov/gridpoints/REV/37,81/forecast",
-   "fetched_at": "2026-12-20T17:56:01.575344Z",
-   "quote": "Today: Partly Sunny then Snow, high 42°F",
-   "observed_at": "2026-12-20T09:00:00-08:00"
+   "fetched_at": "2026-12-21T21:50:14.411863Z",
+   "quote": "This Afternoon: Chance Light Snow, high 21°F",
+   "observed_at": "2026-12-21T13:00:00-08:00"
   }
  },
  {
   "trail_id": "mount-rose-summit",
   "trail_name": "Mount Rose Summit Trail",
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "status": "snow",
   "claims": [
    {
     "kind": "snow",
-    "statement": "Snow likely above ~8,010 ft (trail tops out at 10,785 ft): Palisades Tahoe SNOTEL (8,010 ft, 34 km away) reported 27 in of snow on Dec 19.",
+    "statement": "Snow likely above ~8,010 ft (trail tops out at 10,785 ft): Palisades Tahoe SNOTEL (8,010 ft, 34 km away) reported 33 in of snow on Dec 20.",
     "source_name": "NRCS SNOTEL",
-    "source_url": "https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=540%3ACA%3ASNTL%2C340%3ANV%3ASNTL%2C539%3ACA%3ASNTL%2C541%3ACA%3ASNTL%2C428%3ACA%3ASNTL%2C652%3ANV%3ASNTL%2C834%3ACA%3ASNTL%2C1242%3ANV%3ASNTL%2C784%3ACA%3ASNTL%2C809%3ACA%3ASNTL%2C615%3ANV%3ASNTL%2C848%3ACA%3ASNTL%2C724%3ACA%3ASNTL%2C473%3ACA%3ASNTL%2C518%3ACA%3ASNTL%2C508%3ACA%3ASNTL%2C463%3ACA%3ASNTL%2C1050%3ACA%3ASNTL%2C1051%3ACA%3ASNTL%2C1067%3ACA%3ASNTL%2C1049%3ACA%3ASNTL%2C778%3ACA%3ASNTL%2C1331%3ACA%3ASNTL%2C356%3ACA%3ASNTL&elements=SNWD%2CWTEQ%2CPRCP&duration=DAILY&beginDate=2026-12-13&endDate=2026-12-20",
-    "fetched_at": "2026-12-20T17:55:56.562910Z",
-    "quote": "784:CA:SNTL 2026-12-19 SNWD=27 in, WTEQ=9.7 in",
+    "source_url": "https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=540%3ACA%3ASNTL%2C340%3ANV%3ASNTL%2C539%3ACA%3ASNTL%2C541%3ACA%3ASNTL%2C428%3ACA%3ASNTL%2C652%3ANV%3ASNTL%2C834%3ACA%3ASNTL%2C1242%3ANV%3ASNTL%2C784%3ACA%3ASNTL%2C809%3ACA%3ASNTL%2C615%3ANV%3ASNTL%2C848%3ACA%3ASNTL%2C724%3ACA%3ASNTL%2C473%3ACA%3ASNTL%2C518%3ACA%3ASNTL%2C508%3ACA%3ASNTL%2C463%3ACA%3ASNTL%2C1050%3ACA%3ASNTL%2C1051%3ACA%3ASNTL%2C1067%3ACA%3ASNTL%2C1049%3ACA%3ASNTL%2C778%3ACA%3ASNTL%2C1331%3ACA%3ASNTL%2C356%3ACA%3ASNTL&elements=SNWD%2CWTEQ%2CPRCP&duration=DAILY&beginDate=2026-12-14&endDate=2026-12-21",
+    "fetched_at": "2026-12-21T21:50:05.669560Z",
+    "quote": "784:CA:SNTL 2026-12-20 SNWD=33 in, WTEQ=10.4 in",
     "observed_at": null
    },
    {
@@ -470,7 +479,7 @@
     "statement": "Tahoe Rim Trail Association, BrockwaytoRose (updated Dec 17): “All Trail Segments are covered in snow, please prepare accordingly! Mt. Rose Ski Area SNOTEL data is available here .”",
     "source_name": "Tahoe Rim Trail Association",
     "source_url": "https://tahoerimtrail.org/current-trail-conditions/",
-    "fetched_at": "2026-12-20T17:56:08.856791Z",
+    "fetched_at": "2026-12-21T21:50:22.071415Z",
     "quote": "All Trail Segments are covered in snow, please prepare accordingly! Mt. Rose Ski Area SNOTEL data is available here .",
     "observed_at": null
    }
@@ -478,50 +487,50 @@
   "context": [
    {
     "kind": "precip",
-    "statement": "Little rain: 0.10 in on Dec 18–19 at Mt Rose Ski Area (SNOTEL, 0 km away).",
+    "statement": "Likely muddy: 1.00 in of precipitation on Dec 19–20 at Mt Rose Ski Area (SNOTEL, 0 km away).",
     "source_name": "NRCS SNOTEL",
-    "source_url": "https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=540%3ACA%3ASNTL%2C340%3ANV%3ASNTL%2C539%3ACA%3ASNTL%2C541%3ACA%3ASNTL%2C428%3ACA%3ASNTL%2C652%3ANV%3ASNTL%2C834%3ACA%3ASNTL%2C1242%3ANV%3ASNTL%2C784%3ACA%3ASNTL%2C809%3ACA%3ASNTL%2C615%3ANV%3ASNTL%2C848%3ACA%3ASNTL%2C724%3ACA%3ASNTL%2C473%3ACA%3ASNTL%2C518%3ACA%3ASNTL%2C508%3ACA%3ASNTL%2C463%3ACA%3ASNTL%2C1050%3ACA%3ASNTL%2C1051%3ACA%3ASNTL%2C1067%3ACA%3ASNTL%2C1049%3ACA%3ASNTL%2C778%3ACA%3ASNTL%2C1331%3ACA%3ASNTL%2C356%3ACA%3ASNTL&elements=SNWD%2CWTEQ%2CPRCP&duration=DAILY&beginDate=2026-12-13&endDate=2026-12-20",
-    "fetched_at": "2026-12-20T17:55:56.562910Z",
-    "quote": "652:NV:SNTL PRCP 2026-12-18=0 in, 2026-12-19=0.1 in",
-    "observed_at": "2026-12-20T00:00:00-08:00"
+    "source_url": "https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=540%3ACA%3ASNTL%2C340%3ANV%3ASNTL%2C539%3ACA%3ASNTL%2C541%3ACA%3ASNTL%2C428%3ACA%3ASNTL%2C652%3ANV%3ASNTL%2C834%3ACA%3ASNTL%2C1242%3ANV%3ASNTL%2C784%3ACA%3ASNTL%2C809%3ACA%3ASNTL%2C615%3ANV%3ASNTL%2C848%3ACA%3ASNTL%2C724%3ACA%3ASNTL%2C473%3ACA%3ASNTL%2C518%3ACA%3ASNTL%2C508%3ACA%3ASNTL%2C463%3ACA%3ASNTL%2C1050%3ACA%3ASNTL%2C1051%3ACA%3ASNTL%2C1067%3ACA%3ASNTL%2C1049%3ACA%3ASNTL%2C778%3ACA%3ASNTL%2C1331%3ACA%3ASNTL%2C356%3ACA%3ASNTL&elements=SNWD%2CWTEQ%2CPRCP&duration=DAILY&beginDate=2026-12-14&endDate=2026-12-21",
+    "fetched_at": "2026-12-21T21:50:05.669560Z",
+    "quote": "652:NV:SNTL PRCP 2026-12-19=0 in, 2026-12-20=1 in",
+    "observed_at": "2026-12-21T00:00:00-08:00"
    }
   ],
   "missing": [],
   "forecast": {
    "kind": "forecast",
-   "statement": "NWS Today: Mostly Sunny then Snow, high 38°F.",
+   "statement": "NWS This Afternoon: Chance Light Snow, high 18°F.",
    "source_name": "NWS forecast",
    "source_url": "https://api.weather.gov/gridpoints/REV/40,99/forecast",
-   "fetched_at": "2026-12-20T17:56:02.023167Z",
-   "quote": "Today: Mostly Sunny then Snow, high 38°F",
-   "observed_at": "2026-12-20T09:00:00-08:00"
+   "fetched_at": "2026-12-21T21:50:14.893788Z",
+   "quote": "This Afternoon: Chance Light Snow, high 18°F",
+   "observed_at": "2026-12-21T13:00:00-08:00"
   }
  },
  {
   "trail_id": "flume-trail",
   "trail_name": "Flume Trail (Spooner Lake to Tunnel Creek)",
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "status": "snow",
   "claims": [
    {
     "kind": "snow",
-    "statement": "Snow likely above ~6,500 ft (trail tops out at 8,143 ft): Truckee #2 SNOTEL (6,500 ft, 30 km away) reported 11 in of snow on Dec 19.",
+    "statement": "Snow likely above ~6,250 ft (trail tops out at 8,143 ft): Fallen Leaf SNOTEL (6,250 ft, 23 km away) reported 6 in of snow on Dec 20.",
     "source_name": "NRCS SNOTEL",
-    "source_url": "https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=540%3ACA%3ASNTL%2C340%3ANV%3ASNTL%2C539%3ACA%3ASNTL%2C541%3ACA%3ASNTL%2C428%3ACA%3ASNTL%2C652%3ANV%3ASNTL%2C834%3ACA%3ASNTL%2C1242%3ANV%3ASNTL%2C784%3ACA%3ASNTL%2C809%3ACA%3ASNTL%2C615%3ANV%3ASNTL%2C848%3ACA%3ASNTL%2C724%3ACA%3ASNTL%2C473%3ACA%3ASNTL%2C518%3ACA%3ASNTL%2C508%3ACA%3ASNTL%2C463%3ACA%3ASNTL%2C1050%3ACA%3ASNTL%2C1051%3ACA%3ASNTL%2C1067%3ACA%3ASNTL%2C1049%3ACA%3ASNTL%2C778%3ACA%3ASNTL%2C1331%3ACA%3ASNTL%2C356%3ACA%3ASNTL&elements=SNWD%2CWTEQ%2CPRCP&duration=DAILY&beginDate=2026-12-13&endDate=2026-12-20",
-    "fetched_at": "2026-12-20T17:55:56.562910Z",
-    "quote": "834:CA:SNTL 2026-12-19 SNWD=11 in, WTEQ=3.4 in",
+    "source_url": "https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=540%3ACA%3ASNTL%2C340%3ANV%3ASNTL%2C539%3ACA%3ASNTL%2C541%3ACA%3ASNTL%2C428%3ACA%3ASNTL%2C652%3ANV%3ASNTL%2C834%3ACA%3ASNTL%2C1242%3ANV%3ASNTL%2C784%3ACA%3ASNTL%2C809%3ACA%3ASNTL%2C615%3ANV%3ASNTL%2C848%3ACA%3ASNTL%2C724%3ACA%3ASNTL%2C473%3ACA%3ASNTL%2C518%3ACA%3ASNTL%2C508%3ACA%3ASNTL%2C463%3ACA%3ASNTL%2C1050%3ACA%3ASNTL%2C1051%3ACA%3ASNTL%2C1067%3ACA%3ASNTL%2C1049%3ACA%3ASNTL%2C778%3ACA%3ASNTL%2C1331%3ACA%3ASNTL%2C356%3ACA%3ASNTL&elements=SNWD%2CWTEQ%2CPRCP&duration=DAILY&beginDate=2026-12-14&endDate=2026-12-21",
+    "fetched_at": "2026-12-21T21:50:05.669560Z",
+    "quote": "473:CA:SNTL 2026-12-20 SNWD=6 in, WTEQ=0.6 in",
     "observed_at": null
    }
   ],
   "context": [
    {
     "kind": "precip",
-    "statement": "Little rain: 0.20 in on Dec 18–19 at Marlette Lake (SNOTEL, 1 km away).",
+    "statement": "Likely muddy: 0.60 in of precipitation on Dec 19–20 at Marlette Lake (SNOTEL, 1 km away).",
     "source_name": "NRCS SNOTEL",
-    "source_url": "https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=540%3ACA%3ASNTL%2C340%3ANV%3ASNTL%2C539%3ACA%3ASNTL%2C541%3ACA%3ASNTL%2C428%3ACA%3ASNTL%2C652%3ANV%3ASNTL%2C834%3ACA%3ASNTL%2C1242%3ANV%3ASNTL%2C784%3ACA%3ASNTL%2C809%3ACA%3ASNTL%2C615%3ANV%3ASNTL%2C848%3ACA%3ASNTL%2C724%3ACA%3ASNTL%2C473%3ACA%3ASNTL%2C518%3ACA%3ASNTL%2C508%3ACA%3ASNTL%2C463%3ACA%3ASNTL%2C1050%3ACA%3ASNTL%2C1051%3ACA%3ASNTL%2C1067%3ACA%3ASNTL%2C1049%3ACA%3ASNTL%2C778%3ACA%3ASNTL%2C1331%3ACA%3ASNTL%2C356%3ACA%3ASNTL&elements=SNWD%2CWTEQ%2CPRCP&duration=DAILY&beginDate=2026-12-13&endDate=2026-12-20",
-    "fetched_at": "2026-12-20T17:55:56.562910Z",
-    "quote": "615:NV:SNTL PRCP 2026-12-18=0.1 in, 2026-12-19=0.1 in",
-    "observed_at": "2026-12-20T00:00:00-08:00"
+    "source_url": "https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=540%3ACA%3ASNTL%2C340%3ANV%3ASNTL%2C539%3ACA%3ASNTL%2C541%3ACA%3ASNTL%2C428%3ACA%3ASNTL%2C652%3ANV%3ASNTL%2C834%3ACA%3ASNTL%2C1242%3ANV%3ASNTL%2C784%3ACA%3ASNTL%2C809%3ACA%3ASNTL%2C615%3ANV%3ASNTL%2C848%3ACA%3ASNTL%2C724%3ACA%3ASNTL%2C473%3ACA%3ASNTL%2C518%3ACA%3ASNTL%2C508%3ACA%3ASNTL%2C463%3ACA%3ASNTL%2C1050%3ACA%3ASNTL%2C1051%3ACA%3ASNTL%2C1067%3ACA%3ASNTL%2C1049%3ACA%3ASNTL%2C778%3ACA%3ASNTL%2C1331%3ACA%3ASNTL%2C356%3ACA%3ASNTL&elements=SNWD%2CWTEQ%2CPRCP&duration=DAILY&beginDate=2026-12-14&endDate=2026-12-21",
+    "fetched_at": "2026-12-21T21:50:05.669560Z",
+    "quote": "615:NV:SNTL PRCP 2026-12-19=0 in, 2026-12-20=0.6 in",
+    "observed_at": "2026-12-21T00:00:00-08:00"
    }
   ],
   "missing": [
@@ -532,39 +541,39 @@
   ],
   "forecast": {
    "kind": "forecast",
-   "statement": "NWS Today: Mostly Sunny then Snow, high 44°F.",
+   "statement": "NWS This Afternoon: Chance Light Snow, high 23°F.",
    "source_name": "NWS forecast",
    "source_url": "https://api.weather.gov/gridpoints/REV/39,90/forecast",
-   "fetched_at": "2026-12-20T17:56:01.718119Z",
-   "quote": "Today: Mostly Sunny then Snow, high 44°F",
-   "observed_at": "2026-12-20T09:00:00-08:00"
+   "fetched_at": "2026-12-21T21:50:14.719049Z",
+   "quote": "This Afternoon: Chance Light Snow, high 23°F",
+   "observed_at": "2026-12-21T13:00:00-08:00"
   }
  },
  {
   "trail_id": "marlette-lake",
   "trail_name": "Marlette Lake via North Canyon (Spooner)",
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "status": "snow",
   "claims": [
    {
     "kind": "snow",
-    "statement": "Snow likely above ~6,500 ft (trail tops out at 8,168 ft): Truckee #2 SNOTEL (6,500 ft, 30 km away) reported 11 in of snow on Dec 19.",
+    "statement": "Snow likely above ~6,250 ft (trail tops out at 8,168 ft): Fallen Leaf SNOTEL (6,250 ft, 23 km away) reported 6 in of snow on Dec 20.",
     "source_name": "NRCS SNOTEL",
-    "source_url": "https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=540%3ACA%3ASNTL%2C340%3ANV%3ASNTL%2C539%3ACA%3ASNTL%2C541%3ACA%3ASNTL%2C428%3ACA%3ASNTL%2C652%3ANV%3ASNTL%2C834%3ACA%3ASNTL%2C1242%3ANV%3ASNTL%2C784%3ACA%3ASNTL%2C809%3ACA%3ASNTL%2C615%3ANV%3ASNTL%2C848%3ACA%3ASNTL%2C724%3ACA%3ASNTL%2C473%3ACA%3ASNTL%2C518%3ACA%3ASNTL%2C508%3ACA%3ASNTL%2C463%3ACA%3ASNTL%2C1050%3ACA%3ASNTL%2C1051%3ACA%3ASNTL%2C1067%3ACA%3ASNTL%2C1049%3ACA%3ASNTL%2C778%3ACA%3ASNTL%2C1331%3ACA%3ASNTL%2C356%3ACA%3ASNTL&elements=SNWD%2CWTEQ%2CPRCP&duration=DAILY&beginDate=2026-12-13&endDate=2026-12-20",
-    "fetched_at": "2026-12-20T17:55:56.562910Z",
-    "quote": "834:CA:SNTL 2026-12-19 SNWD=11 in, WTEQ=3.4 in",
+    "source_url": "https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=540%3ACA%3ASNTL%2C340%3ANV%3ASNTL%2C539%3ACA%3ASNTL%2C541%3ACA%3ASNTL%2C428%3ACA%3ASNTL%2C652%3ANV%3ASNTL%2C834%3ACA%3ASNTL%2C1242%3ANV%3ASNTL%2C784%3ACA%3ASNTL%2C809%3ACA%3ASNTL%2C615%3ANV%3ASNTL%2C848%3ACA%3ASNTL%2C724%3ACA%3ASNTL%2C473%3ACA%3ASNTL%2C518%3ACA%3ASNTL%2C508%3ACA%3ASNTL%2C463%3ACA%3ASNTL%2C1050%3ACA%3ASNTL%2C1051%3ACA%3ASNTL%2C1067%3ACA%3ASNTL%2C1049%3ACA%3ASNTL%2C778%3ACA%3ASNTL%2C1331%3ACA%3ASNTL%2C356%3ACA%3ASNTL&elements=SNWD%2CWTEQ%2CPRCP&duration=DAILY&beginDate=2026-12-14&endDate=2026-12-21",
+    "fetched_at": "2026-12-21T21:50:05.669560Z",
+    "quote": "473:CA:SNTL 2026-12-20 SNWD=6 in, WTEQ=0.6 in",
     "observed_at": null
    }
   ],
   "context": [
    {
     "kind": "precip",
-    "statement": "Little rain: 0.20 in on Dec 18–19 at Marlette Lake (SNOTEL, 1 km away).",
+    "statement": "Likely muddy: 0.60 in of precipitation on Dec 19–20 at Marlette Lake (SNOTEL, 1 km away).",
     "source_name": "NRCS SNOTEL",
-    "source_url": "https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=540%3ACA%3ASNTL%2C340%3ANV%3ASNTL%2C539%3ACA%3ASNTL%2C541%3ACA%3ASNTL%2C428%3ACA%3ASNTL%2C652%3ANV%3ASNTL%2C834%3ACA%3ASNTL%2C1242%3ANV%3ASNTL%2C784%3ACA%3ASNTL%2C809%3ACA%3ASNTL%2C615%3ANV%3ASNTL%2C848%3ACA%3ASNTL%2C724%3ACA%3ASNTL%2C473%3ACA%3ASNTL%2C518%3ACA%3ASNTL%2C508%3ACA%3ASNTL%2C463%3ACA%3ASNTL%2C1050%3ACA%3ASNTL%2C1051%3ACA%3ASNTL%2C1067%3ACA%3ASNTL%2C1049%3ACA%3ASNTL%2C778%3ACA%3ASNTL%2C1331%3ACA%3ASNTL%2C356%3ACA%3ASNTL&elements=SNWD%2CWTEQ%2CPRCP&duration=DAILY&beginDate=2026-12-13&endDate=2026-12-20",
-    "fetched_at": "2026-12-20T17:55:56.562910Z",
-    "quote": "615:NV:SNTL PRCP 2026-12-18=0.1 in, 2026-12-19=0.1 in",
-    "observed_at": "2026-12-20T00:00:00-08:00"
+    "source_url": "https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=540%3ACA%3ASNTL%2C340%3ANV%3ASNTL%2C539%3ACA%3ASNTL%2C541%3ACA%3ASNTL%2C428%3ACA%3ASNTL%2C652%3ANV%3ASNTL%2C834%3ACA%3ASNTL%2C1242%3ANV%3ASNTL%2C784%3ACA%3ASNTL%2C809%3ACA%3ASNTL%2C615%3ANV%3ASNTL%2C848%3ACA%3ASNTL%2C724%3ACA%3ASNTL%2C473%3ACA%3ASNTL%2C518%3ACA%3ASNTL%2C508%3ACA%3ASNTL%2C463%3ACA%3ASNTL%2C1050%3ACA%3ASNTL%2C1051%3ACA%3ASNTL%2C1067%3ACA%3ASNTL%2C1049%3ACA%3ASNTL%2C778%3ACA%3ASNTL%2C1331%3ACA%3ASNTL%2C356%3ACA%3ASNTL&elements=SNWD%2CWTEQ%2CPRCP&duration=DAILY&beginDate=2026-12-14&endDate=2026-12-21",
+    "fetched_at": "2026-12-21T21:50:05.669560Z",
+    "quote": "615:NV:SNTL PRCP 2026-12-19=0 in, 2026-12-20=0.6 in",
+    "observed_at": "2026-12-21T00:00:00-08:00"
    }
   ],
   "missing": [
@@ -575,27 +584,27 @@
   ],
   "forecast": {
    "kind": "forecast",
-   "statement": "NWS Today: Mostly Sunny then Snow, high 44°F.",
+   "statement": "NWS This Afternoon: Chance Light Snow, high 23°F.",
    "source_name": "NWS forecast",
    "source_url": "https://api.weather.gov/gridpoints/REV/39,90/forecast",
-   "fetched_at": "2026-12-20T17:56:01.718119Z",
-   "quote": "Today: Mostly Sunny then Snow, high 44°F",
-   "observed_at": "2026-12-20T09:00:00-08:00"
+   "fetched_at": "2026-12-21T21:50:14.719049Z",
+   "quote": "This Afternoon: Chance Light Snow, high 23°F",
+   "observed_at": "2026-12-21T13:00:00-08:00"
   }
  },
  {
   "trail_id": "page-meadows",
   "trail_name": "Page Meadows (TRT from Ward Creek)",
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "status": "snow",
   "claims": [
    {
     "kind": "snow",
-    "statement": "Snow likely above ~6,440 ft (trail tops out at 7,002 ft): Independence Creek SNOTEL (6,440 ft, 38 km away) reported 5 in of snow on Dec 19.",
+    "statement": "Snow likely above ~6,250 ft (trail tops out at 7,002 ft): Fallen Leaf SNOTEL (6,250 ft, 26 km away) reported 6 in of snow on Dec 20.",
     "source_name": "NRCS SNOTEL",
-    "source_url": "https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=540%3ACA%3ASNTL%2C340%3ANV%3ASNTL%2C539%3ACA%3ASNTL%2C541%3ACA%3ASNTL%2C428%3ACA%3ASNTL%2C652%3ANV%3ASNTL%2C834%3ACA%3ASNTL%2C1242%3ANV%3ASNTL%2C784%3ACA%3ASNTL%2C809%3ACA%3ASNTL%2C615%3ANV%3ASNTL%2C848%3ACA%3ASNTL%2C724%3ACA%3ASNTL%2C473%3ACA%3ASNTL%2C518%3ACA%3ASNTL%2C508%3ACA%3ASNTL%2C463%3ACA%3ASNTL%2C1050%3ACA%3ASNTL%2C1051%3ACA%3ASNTL%2C1067%3ACA%3ASNTL%2C1049%3ACA%3ASNTL%2C778%3ACA%3ASNTL%2C1331%3ACA%3ASNTL%2C356%3ACA%3ASNTL&elements=SNWD%2CWTEQ%2CPRCP&duration=DAILY&beginDate=2026-12-13&endDate=2026-12-20",
-    "fetched_at": "2026-12-20T17:55:56.562910Z",
-    "quote": "540:CA:SNTL 2026-12-19 SNWD=5 in, WTEQ=1 in",
+    "source_url": "https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=540%3ACA%3ASNTL%2C340%3ANV%3ASNTL%2C539%3ACA%3ASNTL%2C541%3ACA%3ASNTL%2C428%3ACA%3ASNTL%2C652%3ANV%3ASNTL%2C834%3ACA%3ASNTL%2C1242%3ANV%3ASNTL%2C784%3ACA%3ASNTL%2C809%3ACA%3ASNTL%2C615%3ANV%3ASNTL%2C848%3ACA%3ASNTL%2C724%3ACA%3ASNTL%2C473%3ACA%3ASNTL%2C518%3ACA%3ASNTL%2C508%3ACA%3ASNTL%2C463%3ACA%3ASNTL%2C1050%3ACA%3ASNTL%2C1051%3ACA%3ASNTL%2C1067%3ACA%3ASNTL%2C1049%3ACA%3ASNTL%2C778%3ACA%3ASNTL%2C1331%3ACA%3ASNTL%2C356%3ACA%3ASNTL&elements=SNWD%2CWTEQ%2CPRCP&duration=DAILY&beginDate=2026-12-14&endDate=2026-12-21",
+    "fetched_at": "2026-12-21T21:50:05.669560Z",
+    "quote": "473:CA:SNTL 2026-12-20 SNWD=6 in, WTEQ=0.6 in",
     "observed_at": null
    },
    {
@@ -603,167 +612,190 @@
     "statement": "Tahoe Rim Trail Association, BPtoTC (updated Dec 17): “All Trail Segments are covered in snow, please prepare accordingly! Ward Creek SNOTEL data is available here.”",
     "source_name": "Tahoe Rim Trail Association",
     "source_url": "https://tahoerimtrail.org/current-trail-conditions/",
-    "fetched_at": "2026-12-20T17:56:08.856791Z",
+    "fetched_at": "2026-12-21T21:50:22.071415Z",
     "quote": "All Trail Segments are covered in snow, please prepare accordingly! Ward Creek SNOTEL data is available here.",
     "observed_at": null
    }
   ],
-  "context": [],
-  "missing": [
+  "context": [
    {
-    "what": "No gauge within 40 km had complete, recent precipitation data (SNOTEL daily within 30 h, ASOS hourly within 6 h)",
-    "tried_url": "https://api.weather.gov/"
+    "kind": "precip",
+    "statement": "Likely muddy: 0.80 in of precipitation on Dec 19–20 at Tahoe City Cross (SNOTEL, 3 km away).",
+    "source_name": "NRCS SNOTEL",
+    "source_url": "https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=540%3ACA%3ASNTL%2C340%3ANV%3ASNTL%2C539%3ACA%3ASNTL%2C541%3ACA%3ASNTL%2C428%3ACA%3ASNTL%2C652%3ANV%3ASNTL%2C834%3ACA%3ASNTL%2C1242%3ANV%3ASNTL%2C784%3ACA%3ASNTL%2C809%3ACA%3ASNTL%2C615%3ANV%3ASNTL%2C848%3ACA%3ASNTL%2C724%3ACA%3ASNTL%2C473%3ACA%3ASNTL%2C518%3ACA%3ASNTL%2C508%3ACA%3ASNTL%2C463%3ACA%3ASNTL%2C1050%3ACA%3ASNTL%2C1051%3ACA%3ASNTL%2C1067%3ACA%3ASNTL%2C1049%3ACA%3ASNTL%2C778%3ACA%3ASNTL%2C1331%3ACA%3ASNTL%2C356%3ACA%3ASNTL&elements=SNWD%2CWTEQ%2CPRCP&duration=DAILY&beginDate=2026-12-14&endDate=2026-12-21",
+    "fetched_at": "2026-12-21T21:50:05.669560Z",
+    "quote": "809:CA:SNTL PRCP 2026-12-19=0 in, 2026-12-20=0.8 in",
+    "observed_at": "2026-12-21T00:00:00-08:00"
+   },
+   {
+    "kind": "precip",
+    "statement": "Likely muddy: 0.55 in of precipitation in the 48 h to 12:53pm Dec 21 at South Lake Tahoe, Lake Tahoe Airport (NWS, 32 km away).",
+    "source_name": "NWS observations",
+    "source_url": "https://api.weather.gov/stations/KTVL/observations?start=2026-12-19T20%3A50%3A05Z",
+    "fetched_at": "2026-12-21T21:50:17.007524Z",
+    "quote": "KTVL: 36 routine METARs with AO2 from 192153Z to 212053Z; precipitation groups: P0000@202253Z, P0000@202353Z, P0002@210053Z, P0000@210153Z, P0005@210253Z, P0007@210453Z, P0009@210545Z, P0001@210746Z, P0005@210848Z, P0010@210947Z, P0003@211250Z, P0007@211351Z, P0005@211446Z, P000…",
+    "observed_at": "2026-12-21T20:53:00Z"
    }
   ],
+  "missing": [],
   "forecast": {
    "kind": "forecast",
-   "statement": "NWS Today: Partly Sunny then Heavy Snow, high 43°F.",
+   "statement": "NWS This Afternoon: Light Snow Likely, high 24°F.",
    "source_name": "NWS forecast",
    "source_url": "https://api.weather.gov/gridpoints/REV/29,92/forecast",
-   "fetched_at": "2026-12-20T17:55:59.757063Z",
-   "quote": "Today: Partly Sunny then Heavy Snow, high 43°F",
-   "observed_at": "2026-12-20T09:00:00-08:00"
+   "fetched_at": "2026-12-21T21:50:11.810064Z",
+   "quote": "This Afternoon: Light Snow Likely, high 24°F",
+   "observed_at": "2026-12-21T13:00:00-08:00"
   }
  },
  {
   "trail_id": "five-lakes",
   "trail_name": "Five Lakes Trail (Alpine Meadows)",
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "status": "snow",
   "claims": [
    {
     "kind": "snow",
-    "statement": "Snow likely above ~6,440 ft (trail tops out at 7,579 ft): Independence Creek SNOTEL (6,440 ft, 35 km away) reported 5 in of snow on Dec 19.",
+    "statement": "Snow likely above ~6,250 ft (trail tops out at 7,579 ft): Fallen Leaf SNOTEL (6,250 ft, 31 km away) reported 6 in of snow on Dec 20.",
     "source_name": "NRCS SNOTEL",
-    "source_url": "https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=540%3ACA%3ASNTL%2C340%3ANV%3ASNTL%2C539%3ACA%3ASNTL%2C541%3ACA%3ASNTL%2C428%3ACA%3ASNTL%2C652%3ANV%3ASNTL%2C834%3ACA%3ASNTL%2C1242%3ANV%3ASNTL%2C784%3ACA%3ASNTL%2C809%3ACA%3ASNTL%2C615%3ANV%3ASNTL%2C848%3ACA%3ASNTL%2C724%3ACA%3ASNTL%2C473%3ACA%3ASNTL%2C518%3ACA%3ASNTL%2C508%3ACA%3ASNTL%2C463%3ACA%3ASNTL%2C1050%3ACA%3ASNTL%2C1051%3ACA%3ASNTL%2C1067%3ACA%3ASNTL%2C1049%3ACA%3ASNTL%2C778%3ACA%3ASNTL%2C1331%3ACA%3ASNTL%2C356%3ACA%3ASNTL&elements=SNWD%2CWTEQ%2CPRCP&duration=DAILY&beginDate=2026-12-13&endDate=2026-12-20",
-    "fetched_at": "2026-12-20T17:55:56.562910Z",
-    "quote": "540:CA:SNTL 2026-12-19 SNWD=5 in, WTEQ=1 in",
+    "source_url": "https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=540%3ACA%3ASNTL%2C340%3ANV%3ASNTL%2C539%3ACA%3ASNTL%2C541%3ACA%3ASNTL%2C428%3ACA%3ASNTL%2C652%3ANV%3ASNTL%2C834%3ACA%3ASNTL%2C1242%3ANV%3ASNTL%2C784%3ACA%3ASNTL%2C809%3ACA%3ASNTL%2C615%3ANV%3ASNTL%2C848%3ACA%3ASNTL%2C724%3ACA%3ASNTL%2C473%3ACA%3ASNTL%2C518%3ACA%3ASNTL%2C508%3ACA%3ASNTL%2C463%3ACA%3ASNTL%2C1050%3ACA%3ASNTL%2C1051%3ACA%3ASNTL%2C1067%3ACA%3ASNTL%2C1049%3ACA%3ASNTL%2C778%3ACA%3ASNTL%2C1331%3ACA%3ASNTL%2C356%3ACA%3ASNTL&elements=SNWD%2CWTEQ%2CPRCP&duration=DAILY&beginDate=2026-12-14&endDate=2026-12-21",
+    "fetched_at": "2026-12-21T21:50:05.669560Z",
+    "quote": "473:CA:SNTL 2026-12-20 SNWD=6 in, WTEQ=0.6 in",
     "observed_at": null
    }
   ],
   "context": [
    {
     "kind": "precip",
-    "statement": "No measurable rain on Dec 18–19 at Palisades Tahoe (SNOTEL, 2 km away).",
+    "statement": "Likely muddy: 0.50 in of precipitation on Dec 19–20 at Palisades Tahoe (SNOTEL, 2 km away).",
     "source_name": "NRCS SNOTEL",
-    "source_url": "https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=540%3ACA%3ASNTL%2C340%3ANV%3ASNTL%2C539%3ACA%3ASNTL%2C541%3ACA%3ASNTL%2C428%3ACA%3ASNTL%2C652%3ANV%3ASNTL%2C834%3ACA%3ASNTL%2C1242%3ANV%3ASNTL%2C784%3ACA%3ASNTL%2C809%3ACA%3ASNTL%2C615%3ANV%3ASNTL%2C848%3ACA%3ASNTL%2C724%3ACA%3ASNTL%2C473%3ACA%3ASNTL%2C518%3ACA%3ASNTL%2C508%3ACA%3ASNTL%2C463%3ACA%3ASNTL%2C1050%3ACA%3ASNTL%2C1051%3ACA%3ASNTL%2C1067%3ACA%3ASNTL%2C1049%3ACA%3ASNTL%2C778%3ACA%3ASNTL%2C1331%3ACA%3ASNTL%2C356%3ACA%3ASNTL&elements=SNWD%2CWTEQ%2CPRCP&duration=DAILY&beginDate=2026-12-13&endDate=2026-12-20",
-    "fetched_at": "2026-12-20T17:55:56.562910Z",
-    "quote": "784:CA:SNTL PRCP 2026-12-18=0 in, 2026-12-19=0 in",
-    "observed_at": "2026-12-20T00:00:00-08:00"
+    "source_url": "https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=540%3ACA%3ASNTL%2C340%3ANV%3ASNTL%2C539%3ACA%3ASNTL%2C541%3ACA%3ASNTL%2C428%3ACA%3ASNTL%2C652%3ANV%3ASNTL%2C834%3ACA%3ASNTL%2C1242%3ANV%3ASNTL%2C784%3ACA%3ASNTL%2C809%3ACA%3ASNTL%2C615%3ANV%3ASNTL%2C848%3ACA%3ASNTL%2C724%3ACA%3ASNTL%2C473%3ACA%3ASNTL%2C518%3ACA%3ASNTL%2C508%3ACA%3ASNTL%2C463%3ACA%3ASNTL%2C1050%3ACA%3ASNTL%2C1051%3ACA%3ASNTL%2C1067%3ACA%3ASNTL%2C1049%3ACA%3ASNTL%2C778%3ACA%3ASNTL%2C1331%3ACA%3ASNTL%2C356%3ACA%3ASNTL&elements=SNWD%2CWTEQ%2CPRCP&duration=DAILY&beginDate=2026-12-14&endDate=2026-12-21",
+    "fetched_at": "2026-12-21T21:50:05.669560Z",
+    "quote": "784:CA:SNTL PRCP 2026-12-19=0 in, 2026-12-20=0.5 in",
+    "observed_at": "2026-12-21T00:00:00-08:00"
+   },
+   {
+    "kind": "precip",
+    "statement": "Likely muddy: 0.55 in of precipitation in the 48 h to 12:53pm Dec 21 at South Lake Tahoe, Lake Tahoe Airport (NWS, 37 km away).",
+    "source_name": "NWS observations",
+    "source_url": "https://api.weather.gov/stations/KTVL/observations?start=2026-12-19T20%3A50%3A05Z",
+    "fetched_at": "2026-12-21T21:50:17.007524Z",
+    "quote": "KTVL: 36 routine METARs with AO2 from 192153Z to 212053Z; precipitation groups: P0000@202253Z, P0000@202353Z, P0002@210053Z, P0000@210153Z, P0005@210253Z, P0007@210453Z, P0009@210545Z, P0001@210746Z, P0005@210848Z, P0010@210947Z, P0003@211250Z, P0007@211351Z, P0005@211446Z, P000…",
+    "observed_at": "2026-12-21T20:53:00Z"
    }
   ],
   "missing": [],
   "forecast": {
    "kind": "forecast",
-   "statement": "NWS Today: Mostly Cloudy then Heavy Snow, high 40°F.",
+   "statement": "NWS This Afternoon: Light Snow Likely, high 22°F.",
    "source_name": "NWS forecast",
    "source_url": "https://api.weather.gov/gridpoints/STO/89,86/forecast",
-   "fetched_at": "2026-12-20T17:56:02.534233Z",
-   "quote": "Today: Mostly Cloudy then Heavy Snow, high 40°F",
-   "observed_at": "2026-12-20T09:00:00-08:00"
+   "fetched_at": "2026-12-21T21:50:15.622277Z",
+   "quote": "This Afternoon: Light Snow Likely, high 22°F",
+   "observed_at": "2026-12-21T13:00:00-08:00"
   }
  },
  {
   "trail_id": "castle-peak",
   "trail_name": "Castle Peak (Donner Summit)",
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "status": "snow",
   "claims": [
    {
     "kind": "snow",
-    "statement": "Snow likely above ~6,440 ft (trail tops out at 9,109 ft): Independence Creek SNOTEL (6,440 ft, 15 km away) reported 5 in of snow on Dec 19.",
+    "statement": "Snow likely above ~6,440 ft (trail tops out at 9,109 ft): Independence Creek SNOTEL (6,440 ft, 15 km away) reported 10 in of snow on Dec 20.",
     "source_name": "NRCS SNOTEL",
-    "source_url": "https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=540%3ACA%3ASNTL%2C340%3ANV%3ASNTL%2C539%3ACA%3ASNTL%2C541%3ACA%3ASNTL%2C428%3ACA%3ASNTL%2C652%3ANV%3ASNTL%2C834%3ACA%3ASNTL%2C1242%3ANV%3ASNTL%2C784%3ACA%3ASNTL%2C809%3ACA%3ASNTL%2C615%3ANV%3ASNTL%2C848%3ACA%3ASNTL%2C724%3ACA%3ASNTL%2C473%3ACA%3ASNTL%2C518%3ACA%3ASNTL%2C508%3ACA%3ASNTL%2C463%3ACA%3ASNTL%2C1050%3ACA%3ASNTL%2C1051%3ACA%3ASNTL%2C1067%3ACA%3ASNTL%2C1049%3ACA%3ASNTL%2C778%3ACA%3ASNTL%2C1331%3ACA%3ASNTL%2C356%3ACA%3ASNTL&elements=SNWD%2CWTEQ%2CPRCP&duration=DAILY&beginDate=2026-12-13&endDate=2026-12-20",
-    "fetched_at": "2026-12-20T17:55:56.562910Z",
-    "quote": "540:CA:SNTL 2026-12-19 SNWD=5 in, WTEQ=1 in",
+    "source_url": "https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=540%3ACA%3ASNTL%2C340%3ANV%3ASNTL%2C539%3ACA%3ASNTL%2C541%3ACA%3ASNTL%2C428%3ACA%3ASNTL%2C652%3ANV%3ASNTL%2C834%3ACA%3ASNTL%2C1242%3ANV%3ASNTL%2C784%3ACA%3ASNTL%2C809%3ACA%3ASNTL%2C615%3ANV%3ASNTL%2C848%3ACA%3ASNTL%2C724%3ACA%3ASNTL%2C473%3ACA%3ASNTL%2C518%3ACA%3ASNTL%2C508%3ACA%3ASNTL%2C463%3ACA%3ASNTL%2C1050%3ACA%3ASNTL%2C1051%3ACA%3ASNTL%2C1067%3ACA%3ASNTL%2C1049%3ACA%3ASNTL%2C778%3ACA%3ASNTL%2C1331%3ACA%3ASNTL%2C356%3ACA%3ASNTL&elements=SNWD%2CWTEQ%2CPRCP&duration=DAILY&beginDate=2026-12-14&endDate=2026-12-21",
+    "fetched_at": "2026-12-21T21:50:05.669560Z",
+    "quote": "540:CA:SNTL 2026-12-20 SNWD=10 in, WTEQ=1.4 in",
     "observed_at": null
    }
   ],
   "context": [
    {
     "kind": "precip",
-    "statement": "Little rain: 0.10 in on Dec 18–19 at Css Lab (SNOTEL, 2 km away).",
+    "statement": "Likely muddy: 0.90 in of precipitation on Dec 19–20 at Css Lab (SNOTEL, 2 km away).",
     "source_name": "NRCS SNOTEL",
-    "source_url": "https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=540%3ACA%3ASNTL%2C340%3ANV%3ASNTL%2C539%3ACA%3ASNTL%2C541%3ACA%3ASNTL%2C428%3ACA%3ASNTL%2C652%3ANV%3ASNTL%2C834%3ACA%3ASNTL%2C1242%3ANV%3ASNTL%2C784%3ACA%3ASNTL%2C809%3ACA%3ASNTL%2C615%3ANV%3ASNTL%2C848%3ACA%3ASNTL%2C724%3ACA%3ASNTL%2C473%3ACA%3ASNTL%2C518%3ACA%3ASNTL%2C508%3ACA%3ASNTL%2C463%3ACA%3ASNTL%2C1050%3ACA%3ASNTL%2C1051%3ACA%3ASNTL%2C1067%3ACA%3ASNTL%2C1049%3ACA%3ASNTL%2C778%3ACA%3ASNTL%2C1331%3ACA%3ASNTL%2C356%3ACA%3ASNTL&elements=SNWD%2CWTEQ%2CPRCP&duration=DAILY&beginDate=2026-12-13&endDate=2026-12-20",
-    "fetched_at": "2026-12-20T17:55:56.562910Z",
-    "quote": "428:CA:SNTL PRCP 2026-12-18=0.1 in, 2026-12-19=0 in",
-    "observed_at": "2026-12-20T00:00:00-08:00"
+    "source_url": "https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=540%3ACA%3ASNTL%2C340%3ANV%3ASNTL%2C539%3ACA%3ASNTL%2C541%3ACA%3ASNTL%2C428%3ACA%3ASNTL%2C652%3ANV%3ASNTL%2C834%3ACA%3ASNTL%2C1242%3ANV%3ASNTL%2C784%3ACA%3ASNTL%2C809%3ACA%3ASNTL%2C615%3ANV%3ASNTL%2C848%3ACA%3ASNTL%2C724%3ACA%3ASNTL%2C473%3ACA%3ASNTL%2C518%3ACA%3ASNTL%2C508%3ACA%3ASNTL%2C463%3ACA%3ASNTL%2C1050%3ACA%3ASNTL%2C1051%3ACA%3ASNTL%2C1067%3ACA%3ASNTL%2C1049%3ACA%3ASNTL%2C778%3ACA%3ASNTL%2C1331%3ACA%3ASNTL%2C356%3ACA%3ASNTL&elements=SNWD%2CWTEQ%2CPRCP&duration=DAILY&beginDate=2026-12-14&endDate=2026-12-21",
+    "fetched_at": "2026-12-21T21:50:05.669560Z",
+    "quote": "428:CA:SNTL PRCP 2026-12-19=0 in, 2026-12-20=0.9 in",
+    "observed_at": "2026-12-21T00:00:00-08:00"
    }
   ],
   "missing": [],
   "forecast": {
    "kind": "forecast",
-   "statement": "NWS Today: Mostly Cloudy then Chance Light Snow, high 37°F.",
+   "statement": "NWS This Afternoon: Light Snow Likely, high 19°F.",
    "source_name": "NWS forecast",
    "source_url": "https://api.weather.gov/gridpoints/STO/87,95/forecast",
-   "fetched_at": "2026-12-20T17:56:02.198778Z",
-   "quote": "Today: Mostly Cloudy then Chance Light Snow, high 37°F",
-   "observed_at": "2026-12-20T09:00:00-08:00"
+   "fetched_at": "2026-12-21T21:50:15.149644Z",
+   "quote": "This Afternoon: Light Snow Likely, high 19°F",
+   "observed_at": "2026-12-21T13:00:00-08:00"
   }
  },
  {
   "trail_id": "mount-judah-loop",
   "trail_name": "Mount Judah Loop (PCT, Donner Summit)",
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "status": "snow",
   "claims": [
    {
     "kind": "snow",
-    "statement": "Snow likely above ~6,440 ft (trail tops out at 8,243 ft): Independence Creek SNOTEL (6,440 ft, 20 km away) reported 5 in of snow on Dec 19.",
+    "statement": "Snow likely above ~6,440 ft (trail tops out at 8,243 ft): Independence Creek SNOTEL (6,440 ft, 20 km away) reported 10 in of snow on Dec 20.",
     "source_name": "NRCS SNOTEL",
-    "source_url": "https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=540%3ACA%3ASNTL%2C340%3ANV%3ASNTL%2C539%3ACA%3ASNTL%2C541%3ACA%3ASNTL%2C428%3ACA%3ASNTL%2C652%3ANV%3ASNTL%2C834%3ACA%3ASNTL%2C1242%3ANV%3ASNTL%2C784%3ACA%3ASNTL%2C809%3ACA%3ASNTL%2C615%3ANV%3ASNTL%2C848%3ACA%3ASNTL%2C724%3ACA%3ASNTL%2C473%3ACA%3ASNTL%2C518%3ACA%3ASNTL%2C508%3ACA%3ASNTL%2C463%3ACA%3ASNTL%2C1050%3ACA%3ASNTL%2C1051%3ACA%3ASNTL%2C1067%3ACA%3ASNTL%2C1049%3ACA%3ASNTL%2C778%3ACA%3ASNTL%2C1331%3ACA%3ASNTL%2C356%3ACA%3ASNTL&elements=SNWD%2CWTEQ%2CPRCP&duration=DAILY&beginDate=2026-12-13&endDate=2026-12-20",
-    "fetched_at": "2026-12-20T17:55:56.562910Z",
-    "quote": "540:CA:SNTL 2026-12-19 SNWD=5 in, WTEQ=1 in",
+    "source_url": "https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=540%3ACA%3ASNTL%2C340%3ANV%3ASNTL%2C539%3ACA%3ASNTL%2C541%3ACA%3ASNTL%2C428%3ACA%3ASNTL%2C652%3ANV%3ASNTL%2C834%3ACA%3ASNTL%2C1242%3ANV%3ASNTL%2C784%3ACA%3ASNTL%2C809%3ACA%3ASNTL%2C615%3ANV%3ASNTL%2C848%3ACA%3ASNTL%2C724%3ACA%3ASNTL%2C473%3ACA%3ASNTL%2C518%3ACA%3ASNTL%2C508%3ACA%3ASNTL%2C463%3ACA%3ASNTL%2C1050%3ACA%3ASNTL%2C1051%3ACA%3ASNTL%2C1067%3ACA%3ASNTL%2C1049%3ACA%3ASNTL%2C778%3ACA%3ASNTL%2C1331%3ACA%3ASNTL%2C356%3ACA%3ASNTL&elements=SNWD%2CWTEQ%2CPRCP&duration=DAILY&beginDate=2026-12-14&endDate=2026-12-21",
+    "fetched_at": "2026-12-21T21:50:05.669560Z",
+    "quote": "540:CA:SNTL 2026-12-20 SNWD=10 in, WTEQ=1.4 in",
     "observed_at": null
    }
   ],
   "context": [
    {
     "kind": "precip",
-    "statement": "Little rain: 0.10 in on Dec 18–19 at Css Lab (SNOTEL, 4 km away).",
+    "statement": "Likely muddy: 0.90 in of precipitation on Dec 19–20 at Css Lab (SNOTEL, 4 km away).",
     "source_name": "NRCS SNOTEL",
-    "source_url": "https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=540%3ACA%3ASNTL%2C340%3ANV%3ASNTL%2C539%3ACA%3ASNTL%2C541%3ACA%3ASNTL%2C428%3ACA%3ASNTL%2C652%3ANV%3ASNTL%2C834%3ACA%3ASNTL%2C1242%3ANV%3ASNTL%2C784%3ACA%3ASNTL%2C809%3ACA%3ASNTL%2C615%3ANV%3ASNTL%2C848%3ACA%3ASNTL%2C724%3ACA%3ASNTL%2C473%3ACA%3ASNTL%2C518%3ACA%3ASNTL%2C508%3ACA%3ASNTL%2C463%3ACA%3ASNTL%2C1050%3ACA%3ASNTL%2C1051%3ACA%3ASNTL%2C1067%3ACA%3ASNTL%2C1049%3ACA%3ASNTL%2C778%3ACA%3ASNTL%2C1331%3ACA%3ASNTL%2C356%3ACA%3ASNTL&elements=SNWD%2CWTEQ%2CPRCP&duration=DAILY&beginDate=2026-12-13&endDate=2026-12-20",
-    "fetched_at": "2026-12-20T17:55:56.562910Z",
-    "quote": "428:CA:SNTL PRCP 2026-12-18=0.1 in, 2026-12-19=0 in",
-    "observed_at": "2026-12-20T00:00:00-08:00"
+    "source_url": "https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=540%3ACA%3ASNTL%2C340%3ANV%3ASNTL%2C539%3ACA%3ASNTL%2C541%3ACA%3ASNTL%2C428%3ACA%3ASNTL%2C652%3ANV%3ASNTL%2C834%3ACA%3ASNTL%2C1242%3ANV%3ASNTL%2C784%3ACA%3ASNTL%2C809%3ACA%3ASNTL%2C615%3ANV%3ASNTL%2C848%3ACA%3ASNTL%2C724%3ACA%3ASNTL%2C473%3ACA%3ASNTL%2C518%3ACA%3ASNTL%2C508%3ACA%3ASNTL%2C463%3ACA%3ASNTL%2C1050%3ACA%3ASNTL%2C1051%3ACA%3ASNTL%2C1067%3ACA%3ASNTL%2C1049%3ACA%3ASNTL%2C778%3ACA%3ASNTL%2C1331%3ACA%3ASNTL%2C356%3ACA%3ASNTL&elements=SNWD%2CWTEQ%2CPRCP&duration=DAILY&beginDate=2026-12-14&endDate=2026-12-21",
+    "fetched_at": "2026-12-21T21:50:05.669560Z",
+    "quote": "428:CA:SNTL PRCP 2026-12-19=0 in, 2026-12-20=0.9 in",
+    "observed_at": "2026-12-21T00:00:00-08:00"
    }
   ],
   "missing": [],
   "forecast": {
    "kind": "forecast",
-   "statement": "NWS Today: Mostly Cloudy then Heavy Snow, high 41°F.",
+   "statement": "NWS This Afternoon: Light Snow Likely, high 24°F.",
    "source_name": "NWS forecast",
    "source_url": "https://api.weather.gov/gridpoints/STO/88,92/forecast",
-   "fetched_at": "2026-12-20T17:56:02.383149Z",
-   "quote": "Today: Mostly Cloudy then Heavy Snow, high 41°F",
-   "observed_at": "2026-12-20T09:00:00-08:00"
+   "fetched_at": "2026-12-21T21:50:15.400682Z",
+   "quote": "This Afternoon: Light Snow Likely, high 24°F",
+   "observed_at": "2026-12-21T13:00:00-08:00"
   }
  },
  {
   "trail_id": "donner-lake-rim-trail",
   "trail_name": "Donner Lake Rim Trail",
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "status": "snow",
   "claims": [
    {
     "kind": "snow",
-    "statement": "Snow likely above ~6,440 ft (trail tops out at 7,689 ft): Independence Creek SNOTEL (6,440 ft, 16 km away) reported 5 in of snow on Dec 19.",
+    "statement": "Snow likely above ~6,440 ft (trail tops out at 7,689 ft): Independence Creek SNOTEL (6,440 ft, 16 km away) reported 10 in of snow on Dec 20.",
     "source_name": "NRCS SNOTEL",
-    "source_url": "https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=540%3ACA%3ASNTL%2C340%3ANV%3ASNTL%2C539%3ACA%3ASNTL%2C541%3ACA%3ASNTL%2C428%3ACA%3ASNTL%2C652%3ANV%3ASNTL%2C834%3ACA%3ASNTL%2C1242%3ANV%3ASNTL%2C784%3ACA%3ASNTL%2C809%3ACA%3ASNTL%2C615%3ANV%3ASNTL%2C848%3ACA%3ASNTL%2C724%3ACA%3ASNTL%2C473%3ACA%3ASNTL%2C518%3ACA%3ASNTL%2C508%3ACA%3ASNTL%2C463%3ACA%3ASNTL%2C1050%3ACA%3ASNTL%2C1051%3ACA%3ASNTL%2C1067%3ACA%3ASNTL%2C1049%3ACA%3ASNTL%2C778%3ACA%3ASNTL%2C1331%3ACA%3ASNTL%2C356%3ACA%3ASNTL&elements=SNWD%2CWTEQ%2CPRCP&duration=DAILY&beginDate=2026-12-13&endDate=2026-12-20",
-    "fetched_at": "2026-12-20T17:55:56.562910Z",
-    "quote": "540:CA:SNTL 2026-12-19 SNWD=5 in, WTEQ=1 in",
+    "source_url": "https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=540%3ACA%3ASNTL%2C340%3ANV%3ASNTL%2C539%3ACA%3ASNTL%2C541%3ACA%3ASNTL%2C428%3ACA%3ASNTL%2C652%3ANV%3ASNTL%2C834%3ACA%3ASNTL%2C1242%3ANV%3ASNTL%2C784%3ACA%3ASNTL%2C809%3ACA%3ASNTL%2C615%3ANV%3ASNTL%2C848%3ACA%3ASNTL%2C724%3ACA%3ASNTL%2C473%3ACA%3ASNTL%2C518%3ACA%3ASNTL%2C508%3ACA%3ASNTL%2C463%3ACA%3ASNTL%2C1050%3ACA%3ASNTL%2C1051%3ACA%3ASNTL%2C1067%3ACA%3ASNTL%2C1049%3ACA%3ASNTL%2C778%3ACA%3ASNTL%2C1331%3ACA%3ASNTL%2C356%3ACA%3ASNTL&elements=SNWD%2CWTEQ%2CPRCP&duration=DAILY&beginDate=2026-12-14&endDate=2026-12-21",
+    "fetched_at": "2026-12-21T21:50:05.669560Z",
+    "quote": "540:CA:SNTL 2026-12-20 SNWD=10 in, WTEQ=1.4 in",
     "observed_at": null
    }
   ],
   "context": [
    {
     "kind": "precip",
-    "statement": "Little rain: 0.10 in on Dec 18–19 at Truckee #2 (SNOTEL, 5 km away).",
+    "statement": "Likely muddy: 0.60 in of precipitation on Dec 19–20 at Truckee #2 (SNOTEL, 5 km away).",
     "source_name": "NRCS SNOTEL",
-    "source_url": "https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=540%3ACA%3ASNTL%2C340%3ANV%3ASNTL%2C539%3ACA%3ASNTL%2C541%3ACA%3ASNTL%2C428%3ACA%3ASNTL%2C652%3ANV%3ASNTL%2C834%3ACA%3ASNTL%2C1242%3ANV%3ASNTL%2C784%3ACA%3ASNTL%2C809%3ACA%3ASNTL%2C615%3ANV%3ASNTL%2C848%3ACA%3ASNTL%2C724%3ACA%3ASNTL%2C473%3ACA%3ASNTL%2C518%3ACA%3ASNTL%2C508%3ACA%3ASNTL%2C463%3ACA%3ASNTL%2C1050%3ACA%3ASNTL%2C1051%3ACA%3ASNTL%2C1067%3ACA%3ASNTL%2C1049%3ACA%3ASNTL%2C778%3ACA%3ASNTL%2C1331%3ACA%3ASNTL%2C356%3ACA%3ASNTL&elements=SNWD%2CWTEQ%2CPRCP&duration=DAILY&beginDate=2026-12-13&endDate=2026-12-20",
-    "fetched_at": "2026-12-20T17:55:56.562910Z",
-    "quote": "834:CA:SNTL PRCP 2026-12-18=0.1 in, 2026-12-19=0 in",
-    "observed_at": "2026-12-20T00:00:00-08:00"
+    "source_url": "https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=540%3ACA%3ASNTL%2C340%3ANV%3ASNTL%2C539%3ACA%3ASNTL%2C541%3ACA%3ASNTL%2C428%3ACA%3ASNTL%2C652%3ANV%3ASNTL%2C834%3ACA%3ASNTL%2C1242%3ANV%3ASNTL%2C784%3ACA%3ASNTL%2C809%3ACA%3ASNTL%2C615%3ANV%3ASNTL%2C848%3ACA%3ASNTL%2C724%3ACA%3ASNTL%2C473%3ACA%3ASNTL%2C518%3ACA%3ASNTL%2C508%3ACA%3ASNTL%2C463%3ACA%3ASNTL%2C1050%3ACA%3ASNTL%2C1051%3ACA%3ASNTL%2C1067%3ACA%3ASNTL%2C1049%3ACA%3ASNTL%2C778%3ACA%3ASNTL%2C1331%3ACA%3ASNTL%2C356%3ACA%3ASNTL&elements=SNWD%2CWTEQ%2CPRCP&duration=DAILY&beginDate=2026-12-14&endDate=2026-12-21",
+    "fetched_at": "2026-12-21T21:50:05.669560Z",
+    "quote": "834:CA:SNTL PRCP 2026-12-19=0 in, 2026-12-20=0.6 in",
+    "observed_at": "2026-12-21T00:00:00-08:00"
    }
   ],
   "missing": [
@@ -774,65 +806,65 @@
   ],
   "forecast": {
    "kind": "forecast",
-   "statement": "NWS Today: Partly Sunny then Heavy Snow, high 42°F.",
+   "statement": "NWS This Afternoon: Light Snow Likely, high 24°F.",
    "source_name": "NWS forecast",
    "source_url": "https://api.weather.gov/gridpoints/REV/27,101/forecast",
-   "fetched_at": "2026-12-20T17:55:58.841055Z",
-   "quote": "Today: Partly Sunny then Heavy Snow, high 42°F",
-   "observed_at": "2026-12-20T09:00:00-08:00"
+   "fetched_at": "2026-12-21T21:50:08.189296Z",
+   "quote": "This Afternoon: Light Snow Likely, high 24°F",
+   "observed_at": "2026-12-21T13:00:00-08:00"
   }
  },
  {
   "trail_id": "sawtooth-trail",
   "trail_name": "Sawtooth Trail (Truckee)",
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "status": "snow",
   "claims": [
    {
     "kind": "snow",
-    "statement": "Snow likely above ~6,440 ft (trail tops out at 6,469 ft): Independence Creek SNOTEL (6,440 ft, 21 km away) reported 5 in of snow on Dec 19.",
+    "statement": "Snow likely above ~6,440 ft (trail tops out at 6,469 ft): Independence Creek SNOTEL (6,440 ft, 21 km away) reported 10 in of snow on Dec 20.",
     "source_name": "NRCS SNOTEL",
-    "source_url": "https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=540%3ACA%3ASNTL%2C340%3ANV%3ASNTL%2C539%3ACA%3ASNTL%2C541%3ACA%3ASNTL%2C428%3ACA%3ASNTL%2C652%3ANV%3ASNTL%2C834%3ACA%3ASNTL%2C1242%3ANV%3ASNTL%2C784%3ACA%3ASNTL%2C809%3ACA%3ASNTL%2C615%3ANV%3ASNTL%2C848%3ACA%3ASNTL%2C724%3ACA%3ASNTL%2C473%3ACA%3ASNTL%2C518%3ACA%3ASNTL%2C508%3ACA%3ASNTL%2C463%3ACA%3ASNTL%2C1050%3ACA%3ASNTL%2C1051%3ACA%3ASNTL%2C1067%3ACA%3ASNTL%2C1049%3ACA%3ASNTL%2C778%3ACA%3ASNTL%2C1331%3ACA%3ASNTL%2C356%3ACA%3ASNTL&elements=SNWD%2CWTEQ%2CPRCP&duration=DAILY&beginDate=2026-12-13&endDate=2026-12-20",
-    "fetched_at": "2026-12-20T17:55:56.562910Z",
-    "quote": "540:CA:SNTL 2026-12-19 SNWD=5 in, WTEQ=1 in",
+    "source_url": "https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=540%3ACA%3ASNTL%2C340%3ANV%3ASNTL%2C539%3ACA%3ASNTL%2C541%3ACA%3ASNTL%2C428%3ACA%3ASNTL%2C652%3ANV%3ASNTL%2C834%3ACA%3ASNTL%2C1242%3ANV%3ASNTL%2C784%3ACA%3ASNTL%2C809%3ACA%3ASNTL%2C615%3ANV%3ASNTL%2C848%3ACA%3ASNTL%2C724%3ACA%3ASNTL%2C473%3ACA%3ASNTL%2C518%3ACA%3ASNTL%2C508%3ACA%3ASNTL%2C463%3ACA%3ASNTL%2C1050%3ACA%3ASNTL%2C1051%3ACA%3ASNTL%2C1067%3ACA%3ASNTL%2C1049%3ACA%3ASNTL%2C778%3ACA%3ASNTL%2C1331%3ACA%3ASNTL%2C356%3ACA%3ASNTL&elements=SNWD%2CWTEQ%2CPRCP&duration=DAILY&beginDate=2026-12-14&endDate=2026-12-21",
+    "fetched_at": "2026-12-21T21:50:05.669560Z",
+    "quote": "540:CA:SNTL 2026-12-20 SNWD=10 in, WTEQ=1.4 in",
     "observed_at": null
    }
   ],
   "context": [
    {
     "kind": "precip",
-    "statement": "Little rain: 0.10 in on Dec 18–19 at Truckee #2 (SNOTEL, 1 km away).",
+    "statement": "Likely muddy: 0.60 in of precipitation on Dec 19–20 at Truckee #2 (SNOTEL, 1 km away).",
     "source_name": "NRCS SNOTEL",
-    "source_url": "https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=540%3ACA%3ASNTL%2C340%3ANV%3ASNTL%2C539%3ACA%3ASNTL%2C541%3ACA%3ASNTL%2C428%3ACA%3ASNTL%2C652%3ANV%3ASNTL%2C834%3ACA%3ASNTL%2C1242%3ANV%3ASNTL%2C784%3ACA%3ASNTL%2C809%3ACA%3ASNTL%2C615%3ANV%3ASNTL%2C848%3ACA%3ASNTL%2C724%3ACA%3ASNTL%2C473%3ACA%3ASNTL%2C518%3ACA%3ASNTL%2C508%3ACA%3ASNTL%2C463%3ACA%3ASNTL%2C1050%3ACA%3ASNTL%2C1051%3ACA%3ASNTL%2C1067%3ACA%3ASNTL%2C1049%3ACA%3ASNTL%2C778%3ACA%3ASNTL%2C1331%3ACA%3ASNTL%2C356%3ACA%3ASNTL&elements=SNWD%2CWTEQ%2CPRCP&duration=DAILY&beginDate=2026-12-13&endDate=2026-12-20",
-    "fetched_at": "2026-12-20T17:55:56.562910Z",
-    "quote": "834:CA:SNTL PRCP 2026-12-18=0.1 in, 2026-12-19=0 in",
-    "observed_at": "2026-12-20T00:00:00-08:00"
+    "source_url": "https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=540%3ACA%3ASNTL%2C340%3ANV%3ASNTL%2C539%3ACA%3ASNTL%2C541%3ACA%3ASNTL%2C428%3ACA%3ASNTL%2C652%3ANV%3ASNTL%2C834%3ACA%3ASNTL%2C1242%3ANV%3ASNTL%2C784%3ACA%3ASNTL%2C809%3ACA%3ASNTL%2C615%3ANV%3ASNTL%2C848%3ACA%3ASNTL%2C724%3ACA%3ASNTL%2C473%3ACA%3ASNTL%2C518%3ACA%3ASNTL%2C508%3ACA%3ASNTL%2C463%3ACA%3ASNTL%2C1050%3ACA%3ASNTL%2C1051%3ACA%3ASNTL%2C1067%3ACA%3ASNTL%2C1049%3ACA%3ASNTL%2C778%3ACA%3ASNTL%2C1331%3ACA%3ASNTL%2C356%3ACA%3ASNTL&elements=SNWD%2CWTEQ%2CPRCP&duration=DAILY&beginDate=2026-12-14&endDate=2026-12-21",
+    "fetched_at": "2026-12-21T21:50:05.669560Z",
+    "quote": "834:CA:SNTL PRCP 2026-12-19=0 in, 2026-12-20=0.6 in",
+    "observed_at": "2026-12-21T00:00:00-08:00"
    }
   ],
   "missing": [],
   "forecast": {
    "kind": "forecast",
-   "statement": "NWS Today: Partly Sunny then Snow, high 45°F.",
+   "statement": "NWS This Afternoon: Light Snow Likely, high 27°F.",
    "source_name": "NWS forecast",
    "source_url": "https://api.weather.gov/gridpoints/REV/30,98/forecast",
-   "fetched_at": "2026-12-20T17:56:00.205025Z",
-   "quote": "Today: Partly Sunny then Snow, high 45°F",
-   "observed_at": "2026-12-20T09:00:00-08:00"
+   "fetched_at": "2026-12-21T21:50:13.115874Z",
+   "quote": "This Afternoon: Light Snow Likely, high 27°F",
+   "observed_at": "2026-12-21T13:00:00-08:00"
   }
  },
  {
   "trail_id": "trt-brockway-to-martis-peak",
   "trail_name": "Tahoe Rim Trail: Brockway Summit to Martis Peak",
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "status": "snow",
   "claims": [
    {
     "kind": "snow",
-    "statement": "Snow likely above ~6,440 ft (trail tops out at 8,736 ft): Independence Creek SNOTEL (6,440 ft, 31 km away) reported 5 in of snow on Dec 19.",
+    "statement": "Snow likely above ~6,250 ft (trail tops out at 8,736 ft): Fallen Leaf SNOTEL (6,250 ft, 36 km away) reported 6 in of snow on Dec 20.",
     "source_name": "NRCS SNOTEL",
-    "source_url": "https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=540%3ACA%3ASNTL%2C340%3ANV%3ASNTL%2C539%3ACA%3ASNTL%2C541%3ACA%3ASNTL%2C428%3ACA%3ASNTL%2C652%3ANV%3ASNTL%2C834%3ACA%3ASNTL%2C1242%3ANV%3ASNTL%2C784%3ACA%3ASNTL%2C809%3ACA%3ASNTL%2C615%3ANV%3ASNTL%2C848%3ACA%3ASNTL%2C724%3ACA%3ASNTL%2C473%3ACA%3ASNTL%2C518%3ACA%3ASNTL%2C508%3ACA%3ASNTL%2C463%3ACA%3ASNTL%2C1050%3ACA%3ASNTL%2C1051%3ACA%3ASNTL%2C1067%3ACA%3ASNTL%2C1049%3ACA%3ASNTL%2C778%3ACA%3ASNTL%2C1331%3ACA%3ASNTL%2C356%3ACA%3ASNTL&elements=SNWD%2CWTEQ%2CPRCP&duration=DAILY&beginDate=2026-12-13&endDate=2026-12-20",
-    "fetched_at": "2026-12-20T17:55:56.562910Z",
-    "quote": "540:CA:SNTL 2026-12-19 SNWD=5 in, WTEQ=1 in",
+    "source_url": "https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=540%3ACA%3ASNTL%2C340%3ANV%3ASNTL%2C539%3ACA%3ASNTL%2C541%3ACA%3ASNTL%2C428%3ACA%3ASNTL%2C652%3ANV%3ASNTL%2C834%3ACA%3ASNTL%2C1242%3ANV%3ASNTL%2C784%3ACA%3ASNTL%2C809%3ACA%3ASNTL%2C615%3ANV%3ASNTL%2C848%3ACA%3ASNTL%2C724%3ACA%3ASNTL%2C473%3ACA%3ASNTL%2C518%3ACA%3ASNTL%2C508%3ACA%3ASNTL%2C463%3ACA%3ASNTL%2C1050%3ACA%3ASNTL%2C1051%3ACA%3ASNTL%2C1067%3ACA%3ASNTL%2C1049%3ACA%3ASNTL%2C778%3ACA%3ASNTL%2C1331%3ACA%3ASNTL%2C356%3ACA%3ASNTL&elements=SNWD%2CWTEQ%2CPRCP&duration=DAILY&beginDate=2026-12-14&endDate=2026-12-21",
+    "fetched_at": "2026-12-21T21:50:05.669560Z",
+    "quote": "473:CA:SNTL 2026-12-20 SNWD=6 in, WTEQ=0.6 in",
     "observed_at": null
    },
    {
@@ -840,7 +872,7 @@
     "statement": "Tahoe Rim Trail Association, BrockwaytoRose (updated Dec 17): “All Trail Segments are covered in snow, please prepare accordingly! Mt. Rose Ski Area SNOTEL data is available here .”",
     "source_name": "Tahoe Rim Trail Association",
     "source_url": "https://tahoerimtrail.org/current-trail-conditions/",
-    "fetched_at": "2026-12-20T17:56:08.856791Z",
+    "fetched_at": "2026-12-21T21:50:22.071415Z",
     "quote": "All Trail Segments are covered in snow, please prepare accordingly! Mt. Rose Ski Area SNOTEL data is available here .",
     "observed_at": null
    }
@@ -848,38 +880,38 @@
   "context": [
    {
     "kind": "precip",
-    "statement": "Little rain: 0.10 in on Dec 18–19 at Truckee #2 (SNOTEL, 11 km away).",
+    "statement": "Likely muddy: 0.60 in of precipitation on Dec 19–20 at Truckee #2 (SNOTEL, 11 km away).",
     "source_name": "NRCS SNOTEL",
-    "source_url": "https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=540%3ACA%3ASNTL%2C340%3ANV%3ASNTL%2C539%3ACA%3ASNTL%2C541%3ACA%3ASNTL%2C428%3ACA%3ASNTL%2C652%3ANV%3ASNTL%2C834%3ACA%3ASNTL%2C1242%3ANV%3ASNTL%2C784%3ACA%3ASNTL%2C809%3ACA%3ASNTL%2C615%3ANV%3ASNTL%2C848%3ACA%3ASNTL%2C724%3ACA%3ASNTL%2C473%3ACA%3ASNTL%2C518%3ACA%3ASNTL%2C508%3ACA%3ASNTL%2C463%3ACA%3ASNTL%2C1050%3ACA%3ASNTL%2C1051%3ACA%3ASNTL%2C1067%3ACA%3ASNTL%2C1049%3ACA%3ASNTL%2C778%3ACA%3ASNTL%2C1331%3ACA%3ASNTL%2C356%3ACA%3ASNTL&elements=SNWD%2CWTEQ%2CPRCP&duration=DAILY&beginDate=2026-12-13&endDate=2026-12-20",
-    "fetched_at": "2026-12-20T17:55:56.562910Z",
-    "quote": "834:CA:SNTL PRCP 2026-12-18=0.1 in, 2026-12-19=0 in",
-    "observed_at": "2026-12-20T00:00:00-08:00"
+    "source_url": "https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=540%3ACA%3ASNTL%2C340%3ANV%3ASNTL%2C539%3ACA%3ASNTL%2C541%3ACA%3ASNTL%2C428%3ACA%3ASNTL%2C652%3ANV%3ASNTL%2C834%3ACA%3ASNTL%2C1242%3ANV%3ASNTL%2C784%3ACA%3ASNTL%2C809%3ACA%3ASNTL%2C615%3ANV%3ASNTL%2C848%3ACA%3ASNTL%2C724%3ACA%3ASNTL%2C473%3ACA%3ASNTL%2C518%3ACA%3ASNTL%2C508%3ACA%3ASNTL%2C463%3ACA%3ASNTL%2C1050%3ACA%3ASNTL%2C1051%3ACA%3ASNTL%2C1067%3ACA%3ASNTL%2C1049%3ACA%3ASNTL%2C778%3ACA%3ASNTL%2C1331%3ACA%3ASNTL%2C356%3ACA%3ASNTL&elements=SNWD%2CWTEQ%2CPRCP&duration=DAILY&beginDate=2026-12-14&endDate=2026-12-21",
+    "fetched_at": "2026-12-21T21:50:05.669560Z",
+    "quote": "834:CA:SNTL PRCP 2026-12-19=0 in, 2026-12-20=0.6 in",
+    "observed_at": "2026-12-21T00:00:00-08:00"
    }
   ],
   "missing": [],
   "forecast": {
    "kind": "forecast",
-   "statement": "NWS Today: Partly Sunny then Snow, high 41°F.",
+   "statement": "NWS This Afternoon: Chance Light Snow, high 22°F.",
    "source_name": "NWS forecast",
    "source_url": "https://api.weather.gov/gridpoints/REV/35,97/forecast",
-   "fetched_at": "2026-12-20T17:56:01.432946Z",
-   "quote": "Today: Partly Sunny then Snow, high 41°F",
-   "observed_at": "2026-12-20T09:00:00-08:00"
+   "fetched_at": "2026-12-21T21:50:14.180158Z",
+   "quote": "This Afternoon: Chance Light Snow, high 22°F",
+   "observed_at": "2026-12-21T13:00:00-08:00"
   }
  },
  {
   "trail_id": "big-meadow-to-round-lake",
   "trail_name": "Big Meadow to Round Lake (TRT)",
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "status": "snow",
   "claims": [
    {
     "kind": "snow",
-    "statement": "Snow likely above ~7,560 ft (trail tops out at 8,117 ft): Rubicon #2 SNOTEL (7,560 ft, 26 km away) reported 12 in of snow on Dec 19.",
+    "statement": "Snow likely above ~6,250 ft (trail tops out at 8,117 ft): Fallen Leaf SNOTEL (6,250 ft, 17 km away) reported 6 in of snow on Dec 20.",
     "source_name": "NRCS SNOTEL",
-    "source_url": "https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=540%3ACA%3ASNTL%2C340%3ANV%3ASNTL%2C539%3ACA%3ASNTL%2C541%3ACA%3ASNTL%2C428%3ACA%3ASNTL%2C652%3ANV%3ASNTL%2C834%3ACA%3ASNTL%2C1242%3ANV%3ASNTL%2C784%3ACA%3ASNTL%2C809%3ACA%3ASNTL%2C615%3ANV%3ASNTL%2C848%3ACA%3ASNTL%2C724%3ACA%3ASNTL%2C473%3ACA%3ASNTL%2C518%3ACA%3ASNTL%2C508%3ACA%3ASNTL%2C463%3ACA%3ASNTL%2C1050%3ACA%3ASNTL%2C1051%3ACA%3ASNTL%2C1067%3ACA%3ASNTL%2C1049%3ACA%3ASNTL%2C778%3ACA%3ASNTL%2C1331%3ACA%3ASNTL%2C356%3ACA%3ASNTL&elements=SNWD%2CWTEQ%2CPRCP&duration=DAILY&beginDate=2026-12-13&endDate=2026-12-20",
-    "fetched_at": "2026-12-20T17:55:56.562910Z",
-    "quote": "724:CA:SNTL 2026-12-19 SNWD=12 in, WTEQ=5.3 in",
+    "source_url": "https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=540%3ACA%3ASNTL%2C340%3ANV%3ASNTL%2C539%3ACA%3ASNTL%2C541%3ACA%3ASNTL%2C428%3ACA%3ASNTL%2C652%3ANV%3ASNTL%2C834%3ACA%3ASNTL%2C1242%3ANV%3ASNTL%2C784%3ACA%3ASNTL%2C809%3ACA%3ASNTL%2C615%3ANV%3ASNTL%2C848%3ACA%3ASNTL%2C724%3ACA%3ASNTL%2C473%3ACA%3ASNTL%2C518%3ACA%3ASNTL%2C508%3ACA%3ASNTL%2C463%3ACA%3ASNTL%2C1050%3ACA%3ASNTL%2C1051%3ACA%3ASNTL%2C1067%3ACA%3ASNTL%2C1049%3ACA%3ASNTL%2C778%3ACA%3ASNTL%2C1331%3ACA%3ASNTL%2C356%3ACA%3ASNTL&elements=SNWD%2CWTEQ%2CPRCP&duration=DAILY&beginDate=2026-12-14&endDate=2026-12-21",
+    "fetched_at": "2026-12-21T21:50:05.669560Z",
+    "quote": "473:CA:SNTL 2026-12-20 SNWD=6 in, WTEQ=0.6 in",
     "observed_at": null
    },
    {
@@ -887,7 +919,7 @@
     "statement": "Tahoe Rim Trail Association, BMtoEcho (updated Dec 17): “All Trail Segments are covered in snow, please prepare accordingly! Expect below freezing nighttime temperatures with thin ice on alpine lakes. Carson Pass SNO…”",
     "source_name": "Tahoe Rim Trail Association",
     "source_url": "https://tahoerimtrail.org/current-trail-conditions/",
-    "fetched_at": "2026-12-20T17:56:08.856791Z",
+    "fetched_at": "2026-12-21T21:50:22.071415Z",
     "quote": "All Trail Segments are covered in snow, please prepare accordingly! Expect below freezing nighttime temperatures with thin ice on alpine lakes. Carson Pass SNOTEL data is available here",
     "observed_at": null
    }
@@ -895,32 +927,32 @@
   "context": [
    {
     "kind": "precip",
-    "statement": "Likely muddy: 0.30 in of precipitation on Dec 18–19 at Carson Pass (SNOTEL, 6 km away).",
+    "statement": "Likely muddy: 0.80 in of precipitation on Dec 19–20 at Carson Pass (SNOTEL, 6 km away).",
     "source_name": "NRCS SNOTEL",
-    "source_url": "https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=540%3ACA%3ASNTL%2C340%3ANV%3ASNTL%2C539%3ACA%3ASNTL%2C541%3ACA%3ASNTL%2C428%3ACA%3ASNTL%2C652%3ANV%3ASNTL%2C834%3ACA%3ASNTL%2C1242%3ANV%3ASNTL%2C784%3ACA%3ASNTL%2C809%3ACA%3ASNTL%2C615%3ANV%3ASNTL%2C848%3ACA%3ASNTL%2C724%3ACA%3ASNTL%2C473%3ACA%3ASNTL%2C518%3ACA%3ASNTL%2C508%3ACA%3ASNTL%2C463%3ACA%3ASNTL%2C1050%3ACA%3ASNTL%2C1051%3ACA%3ASNTL%2C1067%3ACA%3ASNTL%2C1049%3ACA%3ASNTL%2C778%3ACA%3ASNTL%2C1331%3ACA%3ASNTL%2C356%3ACA%3ASNTL&elements=SNWD%2CWTEQ%2CPRCP&duration=DAILY&beginDate=2026-12-13&endDate=2026-12-20",
-    "fetched_at": "2026-12-20T17:55:56.562910Z",
-    "quote": "1067:CA:SNTL PRCP 2026-12-18=0.3 in, 2026-12-19=0 in",
-    "observed_at": "2026-12-20T00:00:00-08:00"
+    "source_url": "https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=540%3ACA%3ASNTL%2C340%3ANV%3ASNTL%2C539%3ACA%3ASNTL%2C541%3ACA%3ASNTL%2C428%3ACA%3ASNTL%2C652%3ANV%3ASNTL%2C834%3ACA%3ASNTL%2C1242%3ANV%3ASNTL%2C784%3ACA%3ASNTL%2C809%3ACA%3ASNTL%2C615%3ANV%3ASNTL%2C848%3ACA%3ASNTL%2C724%3ACA%3ASNTL%2C473%3ACA%3ASNTL%2C518%3ACA%3ASNTL%2C508%3ACA%3ASNTL%2C463%3ACA%3ASNTL%2C1050%3ACA%3ASNTL%2C1051%3ACA%3ASNTL%2C1067%3ACA%3ASNTL%2C1049%3ACA%3ASNTL%2C778%3ACA%3ASNTL%2C1331%3ACA%3ASNTL%2C356%3ACA%3ASNTL&elements=SNWD%2CWTEQ%2CPRCP&duration=DAILY&beginDate=2026-12-14&endDate=2026-12-21",
+    "fetched_at": "2026-12-21T21:50:05.669560Z",
+    "quote": "1067:CA:SNTL PRCP 2026-12-19=0 in, 2026-12-20=0.8 in",
+    "observed_at": "2026-12-21T00:00:00-08:00"
    },
    {
     "kind": "precip",
-    "statement": "No measurable rain in the 47 h to 8:53am Dec 20 at South Lake Tahoe, Lake Tahoe Airport (NWS, 12 km away).",
+    "statement": "Likely muddy: 0.55 in of precipitation in the 48 h to 12:53pm Dec 21 at South Lake Tahoe, Lake Tahoe Airport (NWS, 12 km away).",
     "source_name": "NWS observations",
-    "source_url": "https://api.weather.gov/stations/KTVL/observations?start=2026-12-18T16%3A55%3A56Z",
-    "fetched_at": "2026-12-20T17:56:04.430190Z",
-    "quote": "KTVL: 36 routine METARs with AO2 from 181853Z to 201653Z; precipitation groups: none",
-    "observed_at": "2026-12-20T16:53:00Z"
+    "source_url": "https://api.weather.gov/stations/KTVL/observations?start=2026-12-19T20%3A50%3A05Z",
+    "fetched_at": "2026-12-21T21:50:17.007524Z",
+    "quote": "KTVL: 36 routine METARs with AO2 from 192153Z to 212053Z; precipitation groups: P0000@202253Z, P0000@202353Z, P0002@210053Z, P0000@210153Z, P0005@210253Z, P0007@210453Z, P0009@210545Z, P0001@210746Z, P0005@210848Z, P0010@210947Z, P0003@211250Z, P0007@211351Z, P0005@211446Z, P000…",
+    "observed_at": "2026-12-21T20:53:00Z"
    }
   ],
   "missing": [],
   "forecast": {
    "kind": "forecast",
-   "statement": "NWS Today: Partly Sunny then Heavy Snow, high 41°F.",
+   "statement": "NWS This Afternoon: Chance Light Snow, high 22°F.",
    "source_name": "NWS forecast",
    "source_url": "https://api.weather.gov/gridpoints/STO/94,66/forecast",
-   "fetched_at": "2026-12-20T17:56:02.807155Z",
-   "quote": "Today: Partly Sunny then Heavy Snow, high 41°F",
-   "observed_at": "2026-12-20T09:00:00-08:00"
+   "fetched_at": "2026-12-21T21:50:15.867675Z",
+   "quote": "This Afternoon: Chance Light Snow, high 22°F",
+   "observed_at": "2026-12-21T13:00:00-08:00"
   }
  }
 ]
